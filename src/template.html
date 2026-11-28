@@ -77,14 +77,14 @@ nav.top.dark a:hover,nav.top.dark a.on{color:var(--glow);border-bottom-color:var
 .mt i.on{background:var(--glow);box-shadow:0 0 8px rgba(244,182,72,.6)}
 .mt span{margin-left:6px}
 .fc h3{font-size:var(--fs-22);color:#fff;margin:6px 0 6px}
-.fc p{margin:0 0 12px;font-size:var(--fs-16);line-height:1.72;color:#c3d3e3;flex:1}
-.fk{display:flex;gap:4px 12px;align-items:baseline;flex-wrap:wrap;border-top:1px solid rgba(140,190,240,.16);padding-top:10px}
+.fc p{margin:0 0 12px;font-size:var(--fs-16);line-height:1.72;color:#c3d3e3}
+.fk{display:flex;flex-direction:column;align-items:flex-start;gap:2px;border-top:1px solid rgba(140,190,240,.16);padding-top:10px}
 .fk b{font-family:var(--serif);font-weight:900;font-size:var(--fs-29);color:var(--glow);white-space:nowrap;line-height:1.15}
-.fk span{font-size:var(--fs-14);color:#a9bdd0;flex:1;min-width:130px;line-height:1.5}
+.fk span{font-size:var(--fs-14);color:#a9bdd0;line-height:1.5}
 .fn{font-size:var(--fs-15);color:#bfe6ff;margin:10px 0 0;line-height:1.6}
 .fn em{font-style:normal;color:#8ea3b8;margin-right:8px;letter-spacing:.1em;font-size:var(--fs-13)}
 .fc .chips{margin-top:12px}
-.fno{margin-top:12px;font-size:var(--fs-14);color:#8ea3b8;border:1px dashed rgba(160,200,240,.28);border-radius:999px;padding:2px 12px;align-self:flex-start}
+.fno{margin-top:12px;font-size:var(--fs-14);color:#8ea3b8;border:1px dashed rgba(160,200,240,.28);border-radius:15px;padding:2px 12px;align-self:flex-start;text-wrap:balance}
 .fl{animation:flow 1.3s linear infinite}
 @keyframes flow{to{stroke-dashoffset:-24}}
 @keyframes blink{50%{opacity:.25}}
@@ -141,7 +141,7 @@ nav.top.dark a:hover,nav.top.dark a.on{color:var(--glow);border-bottom-color:var
 .th3 div{position:relative;padding:16px 0 0}
 .th3 div::before{content:"";position:absolute;left:0;top:0;width:36px;height:3px;border-radius:2px;background:#ff7a45}
 .th3 b{display:block;font-family:var(--serif);font-weight:900;font-size:var(--fs-34);color:#fff;line-height:1.15}
-.th3 span{font-size:var(--fs-15);color:#a9bdd0;line-height:1.6;display:block;margin-top:4px}
+.th3 span{font-size:var(--fs-15);color:#a9bdd0;line-height:1.6;display:block;margin-top:4px;text-wrap:balance}
 .hp{display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative}
 .hs{position:relative;padding:0 14px 0 0}
 .hs:not(:last-child)::after{content:"";position:absolute;right:0;top:44px;width:28px;height:3px;border-radius:2px;background:repeating-linear-gradient(90deg,#ff7a45 0 6px,transparent 6px 12px);background-size:24px 3px;animation:heat 1s linear infinite}
@@ -150,7 +150,7 @@ nav.top.dark a:hover,nav.top.dark a.on{color:var(--glow);border-bottom-color:var
 .hs svg{width:100%;height:64px;display:block;margin-bottom:6px}
 .hs h4{margin:0 0 4px;font-size:var(--fs-18);color:#fff;display:flex;gap:8px;align-items:center;font-family:var(--sans)}
 .hs h4 em{font-style:normal;flex:none;width:22px;height:22px;border-radius:50%;background:#ff7a45;color:#1a0d05;font-size:var(--fs-13);font-weight:700;display:grid;place-items:center}
-.hs p{margin:0 0 10px;font-size:var(--fs-15);line-height:1.65;color:#c3d3e3;flex:1}
+.hs p{margin:0 0 10px;font-size:var(--fs-15);line-height:1.65;color:#c3d3e3}
 .hs .hk b{font-family:var(--serif);font-weight:900;font-size:var(--fs-22);color:var(--glow);display:block;line-height:1.2}
 .hs .hk span{font-size:var(--fs-13);color:#a9bdd0;line-height:1.45;display:block}
 .hs .chips{margin-top:10px}
@@ -166,7 +166,7 @@ nav.top.dark a:hover,nav.top.dark a.on{color:var(--glow);border-bottom-color:var
 .hb b{font-variant-numeric:tabular-nums;color:#fff;text-align:right;font-weight:700}
 .th-tw{margin-top:22px;border:1px solid rgba(244,182,72,.35);border-radius:16px;padding:16px 20px;background:rgba(244,182,72,.06)}
 .th-tw h4{margin:0 0 8px;font-size:var(--fs-18);color:var(--glow);font-family:var(--sans)}
-.th-tw p{margin:3px 0;font-size:var(--fs-16);color:#d5e0ec;line-height:1.65}
+.th-tw p{margin:3px 0;font-size:var(--fs-16);color:#d5e0ec;line-height:1.65;max-width:40em}
 @media(prefers-reduced-motion:reduce){.hs::after{animation:none}}
 @media(min-width:701px) and (max-width:1020px){.hp{grid-template-columns:repeat(3,1fr);row-gap:16px}.th-g{grid-template-columns:1fr 1fr}}
 
@@ -176,10 +176,10 @@ nav.top.dark a:hover,nav.top.dark a.on{color:var(--glow);border-bottom-color:var
 #signal .kicker{font-size:var(--fs-14);color:#62d8ff}
 #signal h2{font-size:var(--fs-40);font-weight:900;color:#fff;margin-top:6px}
 #signal .sub{color:#a9bdd0;max-width:880px;margin:8px 0 22px;font-size:var(--fs-18)}
-#signal h3.th-h{font-size:var(--fs-22);color:#fff;margin:38px 0 4px;display:flex;align-items:center;gap:10px}
-#signal h3.th-h i{width:12px;height:12px;border-radius:50%;background:#62d8ff;box-shadow:0 0 12px #62d8ff;flex:none}
+#signal h3.th-h{font-size:var(--fs-22);color:#fff;margin:38px 0 4px;display:flex;align-items:flex-start;gap:10px}
+#signal h3.th-h i{width:12px;height:12px;border-radius:50%;background:#62d8ff;box-shadow:0 0 12px #62d8ff;flex:none;margin-top:.38em;margin-top:calc((1lh - 12px) / 2)}
 #signal h3.th-h.lz i{background:#ff6ec7;box-shadow:0 0 12px #ff6ec7}
-#signal .th-hs{color:#8ea3b8;font-size:var(--fs-15);margin:0 0 16px;max-width:900px}
+#signal .th-hs{color:#8ea3b8;font-size:var(--fs-15);margin:0 0 16px;max-width:40em}
 #signal .chip{background:rgba(255,255,255,.06);border-color:rgba(160,200,240,.28);color:#eaf2fb}
 #signal .chip b{color:var(--glow)}
 #signal .chip:hover{border-color:var(--glow);background:rgba(244,182,72,.12)}
@@ -237,7 +237,7 @@ section.ch{padding:54px 0 10px}
 .ch-head{display:flex;align-items:baseline;gap:14px;margin-bottom:6px}
 .ch-no{font-family:var(--serif);font-weight:900;font-size:var(--fs-17);color:#fff;background:var(--teal);border-radius:8px;padding:2px 10px}
 .ch-head h2{font-size:var(--fs-31);font-weight:900}
-.ch-sub{color:#3a3f4a;max-width:780px;margin:4px 0 18px}
+.ch-sub{color:#3a3f4a;max-width:40em;margin:4px 0 18px}
 h3.sec{font-size:var(--fs-22);margin:30px 0 10px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
@@ -251,6 +251,8 @@ h3.sec{font-size:var(--fs-22);margin:30px 0 10px}
 .split div{display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:var(--fs-15);white-space:nowrap}
 .splitk{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:var(--fs-15);color:#454a55}
 .splitk i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px}
+.split div b{font-weight:inherit}
+.splitk em{display:none;font-style:normal;font-weight:700;color:var(--ink)}
 .gen{display:grid;grid-template-columns:76px 1fr 1fr;gap:6px 14px;align-items:center;font-size:var(--fs-15)}
 .gen .h{font-size:var(--fs-14);color:var(--mute)}
 .gen .bar{height:18px;border-radius:5px;background:var(--teal);min-width:3px;display:inline-block;vertical-align:middle}
@@ -337,7 +339,7 @@ h3.sec{font-size:var(--fs-22);margin:30px 0 10px}
 .rl-p b{display:block;font-family:var(--serif);font-size:var(--fs-16);line-height:1.3}
 .rl-p span{display:block;font-size:var(--fs-15);color:#454a55}
 .rl-x{margin:0;font-size:var(--fs-15);color:#454a55;line-height:1.6;max-width:820px}
-.nb{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.nb{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
 .nb div{background:#f1ece2;border-radius:12px;padding:14px 16px}
 .nb b{display:block;font-size:var(--fs-29);line-height:1.2;color:var(--ink)}
 .nb span{display:block;font-size:var(--fs-15);color:#454a55;line-height:1.6;margin-top:6px}
@@ -378,7 +380,7 @@ h3.sec{font-size:var(--fs-22);margin:30px 0 10px}
 .rk-d{background:var(--card);border:1px solid var(--line);border-top:0;border-radius:0 0 12px 12px;padding:12px 16px 14px 44px;margin-bottom:6px;font-size:var(--fs-16)}
 .rk-d dl{display:grid;grid-template-columns:76px 1fr;gap:4px 12px;margin:0}
 .rk-d dt{color:var(--mute)}
-.rk-d dd{margin:0}
+.rk-d dd{margin:0;max-width:40em}
 .rk-d.v{padding:12px 16px 16px}
 .rk-s{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;margin:0 0 12px;font-size:var(--fs-15);color:#454a55}
 .rk-s b{font-family:var(--serif);font-weight:900;font-size:var(--fs-22);color:var(--teal)}
@@ -392,7 +394,7 @@ h3.sec{font-size:var(--fs-22);margin:30px 0 10px}
 .more-btn{font:inherit;font-size:var(--fs-15);margin:10px 0 0;border:1px dashed #b9b2a3;background:none;border-radius:10px;padding:8px 14px;cursor:pointer;color:var(--teal);width:100%}
 details.fold{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:10px 16px;margin-top:12px}
 details.fold summary{cursor:pointer;font-weight:700}
-details.fold p{font-size:var(--fs-16);color:#454a55;margin:8px 0 4px}
+details.fold p{font-size:var(--fs-16);color:#454a55;margin:8px 0 4px;max-width:40em}
 .lev{display:grid;grid-template-columns:190px 1fr;gap:14px 14px;align-items:center;font-size:var(--fs-15);padding-top:12px}
 .lev .trk{position:relative;height:26px}
 .lev .trk::before{content:"";position:absolute;left:0;right:0;top:12px;height:2px;background:#e4dfd5}
@@ -525,10 +527,10 @@ nav.top .wrap{zoom:var(--ui,1)}   /* 寬螢幕導覽列跟著介面縮放 */
 #story .rail button.on{color:#fff}
 #story .rail button.on i{background:var(--glow);border-color:var(--glow);box-shadow:0 0 10px var(--glow);transform:scale(1.25)}
 #story .rail li.gap{height:6px}
-#story.nogl .sticky{position:static;height:auto;padding:60px 0 40px}
+#story.nogl .sticky{position:static;height:auto;padding:60px 0 40px;padding-top:calc(60px + 52px * var(--ui,1))}
 #story.nogl #gl,#story.nogl .rail,#story.nogl .hint,#story.nogl .lbls,#story.nogl .cardbox{display:none}
 #story.nogl .hero{position:static;transform:none;margin:0 auto;max-width:1080px;padding:0 28px}
-#story #fb{display:none;max-width:1080px;margin:30px auto 0;padding:0 28px;grid-template-columns:repeat(2,1fr);gap:14px}
+#story #fb{display:none;max-width:1080px;margin:30px auto 0;padding:0 28px;grid-template-columns:repeat(2,1fr);gap:14px;zoom:var(--ui,1)}
 #story.nogl #fb{display:grid}
 #story #fb .in{background:rgba(18,34,54,.82);border:1px solid rgba(140,190,240,.22);border-radius:16px;padding:18px 20px}
 #story #fb h2{font-size:var(--fs-22);color:#fff;margin:4px 0 6px}
@@ -570,6 +572,43 @@ main.paper :where(a,button,summary):focus-visible{outline-color:var(--teal)}
 #story #fb{grid-template-columns:1fr;padding:0 16px}
 .chip,#story .chip{padding:5px 12px}
 .flt button{padding:7px 14px}
+}
+/* ===== 排版修正（2026-11-28，研究檔 35） ===== */
+/* 6a 玩家篇章「接下來幾年」：5 欄兩列，每格自己畫一段軌道線 */
+@media(min-width:701px){
+.tl{grid-template-columns:repeat(5,1fr);row-gap:22px}
+.tl::before{display:none}
+.tl div::after{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:var(--line)}
+.tl div::before{z-index:1}
+}
+/* 6b 發電 7 步：第二列 3 格置中 */
+@media(min-width:1021px){
+.hp.s7{display:flex;flex-wrap:wrap;justify-content:center;row-gap:18px}
+.hp.s7 .hs{flex:0 0 25%}
+}
+/* 10 前沿卡小圖的標記字（原本 11–12，畫面上約 10px） */
+#frontier .fc svg [font-size="11"] text{font-size:12.5px}
+#frontier .fc svg [font-size="12"] text{font-size:13.5px}
+/* 8 前沿大卡、章節副標行寬 */
+.fc.big p,.fc.big .fn,#frontier .sub,#solar .sub,#thermal .sub,#signal .sub{max-width:40em}
+@media(max-width:700px){
+/* 9 比例條：色段裡只留百分比太擠，手機改看圖例 */
+.split div{font-size:0}
+.splitk{flex-direction:column;gap:2px}
+.splitk em{display:inline}
+/* 10 訊號篇章的圖：手機上圖放寬、字放大一級（內容不變） */
+#signal .th-g.dgs .tcard .dg{width:calc(100% + 20px);margin:2px -10px 8px}
+#signal .dg [font-size="12"] text,#signal .dg [font-size="12.5"] text{font-size:14.2px}
+#signal .dg [font-size="13"] text,#signal .dg [font-size="13.5"] text,#signal .dg [font-size="14"] text,#signal .dg [font-size="14.5"] text{font-size:15px}
+#signal .dg text[font-size="12"],#signal .dg text[font-size="12.5"]{font-size:14.2px}
+#signal .dg text[font-size="13"],#signal .dg text[font-size="13.5"],#signal .dg text[font-size="14"],#signal .dg text[font-size="14.5"]{font-size:15px}
+#signal .dg text[font-size="15"],#signal .dg text[font-size="15.5"]{font-size:15.5px}
+.chip .mbt{font-size:13px}
+/* 11 可點的地方至少 44px */
+#signal details.more summary{display:flex;align-items:center;min-height:44px}
+details.fold summary{padding:7px 0}
+/* 13 宣德「目標約 5%」可以折行 */
+.rk-pct.sm{white-space:normal;font-size:var(--fs-14);line-height:1.2}
 }
 /*@VZCSS@*/
 </style>
@@ -718,21 +757,21 @@ main.paper :where(a,button,summary):focus-visible{outline-color:var(--teal)}
       <li>波導封住一段，會在特定頻率共振；把幾段這樣的空腔串起來，就能只放行某個頻率。所以毫米波的濾波器本身常就是一段特別加工的波導，叫波導濾波器。</li></ul>
       <div class="cap2">傳統衛星是每個頻道各接一個濾波器，頻道越多、濾波器越多。V3 回傳從 2 個頻段變 4 個；V3 高頻酬載模組每台用的昇達科元件，估從 8 顆增加到 30 顆。</div></details></div>
     <div class="tcard"><h4>V3 的容量從哪裡來</h4>
-      <svg class="dg" viewBox="0 0 380 252" role="img" aria-label="V3 跟上一代 V2 Mini 比：下行約 10 倍、上行約 22 倍、電波回傳 8 倍多、回傳上行頻寬 4.3 倍、雷射 3 個變 6 個">
+      <svg class="dg" viewBox="0 0 380 274" role="img" aria-label="V3 跟上一代 V2 Mini 比：下行約 10 倍、上行約 22 倍、電波回傳 8 倍多、回傳上行頻寬 4.3 倍、雷射 3 個變 6 個">
  <defs>
   <radialGradient id="a3bg" cx="30%" cy="20%" r="95%"><stop offset="0" stop-color="#13324f"/><stop offset="1" stop-color="#050b16"/></radialGradient>
   <linearGradient id="a3br" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1b6f96"/><stop offset="1" stop-color="#62d8ff"/></linearGradient>
   <filter id="a3gl" x="-20%" y="-80%" width="140%" height="260%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  </defs>
- <rect width="380" height="252" rx="14" fill="url(#a3bg)"/>
+ <rect width="380" height="274" rx="14" fill="url(#a3bg)"/>
  <text x="16" y="25" font-size="15" font-weight="700" fill="#fff">V3 比上一代 V2 Mini 多幾倍</text>
  <rect x="16" y="36" width="9" height="9" rx="2" fill="#9aabbd"/><text x="30" y="45" font-size="12.5" fill="#a9bdd0">灰色＝V2 Mini（1 倍）</text>
  <rect x="232" y="36" width="22" height="9" rx="3" fill="url(#a3br)"/><text x="259" y="45" font-size="12.5" fill="#a9bdd0">V3（設計值）</text>
- <text x="16" y="82" font-size="15" font-weight="700" fill="#eaf2fb">下行</text><text x="16" y="98" font-size="12.5" fill="#8ea3b8">V3 1 Tbps</text><rect x="150" y="78" width="75.0" height="12" rx="3" fill="url(#a3br)" filter="url(#a3gl)"/><rect x="150" y="78" width="7.5" height="12" rx="3" fill="#9aabbd"/><text x="233.0" y="89" font-size="14" font-weight="700" fill="#9fe8ff">約 10 倍</text>
- <text x="16" y="117" font-size="15" font-weight="700" fill="#eaf2fb">上行</text><text x="16" y="133" font-size="12.5" fill="#8ea3b8">V3 160 Gbps</text><rect x="150" y="113" width="165.0" height="12" rx="3" fill="url(#a3br)" filter="url(#a3gl)"/><rect x="150" y="113" width="7.5" height="12" rx="3" fill="#9aabbd"/><text x="323.0" y="124" font-size="14" font-weight="700" fill="#9fe8ff">約 22 倍</text>
- <text x="16" y="152" font-size="15" font-weight="700" fill="#eaf2fb">電波回傳</text><text x="16" y="168" font-size="12.5" fill="#8ea3b8">V3 1.2 Tbps</text><rect x="150" y="148" width="60.0" height="12" rx="3" fill="url(#a3br)" filter="url(#a3gl)"/><rect x="150" y="148" width="7.5" height="12" rx="3" fill="#9aabbd"/><text x="218.0" y="159" font-size="14" font-weight="700" fill="#9fe8ff">8 倍多</text>
- <text x="16" y="187" font-size="15" font-weight="700" fill="#eaf2fb">回傳上行頻寬</text><text x="16" y="203" font-size="12.5" fill="#8ea3b8">V3 60 GHz（含偏振）</text><rect x="150" y="183" width="32.2" height="12" rx="3" fill="url(#a3br)" filter="url(#a3gl)"/><rect x="150" y="183" width="7.5" height="12" rx="3" fill="#9aabbd"/><text x="190.2" y="194" font-size="14" font-weight="700" fill="#9fe8ff">4.3 倍</text>
- <text x="16" y="222" font-size="15" font-weight="700" fill="#eaf2fb">雷射</text><text x="16" y="238" font-size="12.5" fill="#8ea3b8">V3 6 個 × 400 Gbps</text><rect x="150" y="218" width="15.0" height="12" rx="3" fill="url(#a3br)" filter="url(#a3gl)"/><rect x="150" y="218" width="7.5" height="12" rx="3" fill="#9aabbd"/><text x="173.0" y="229" font-size="14" font-weight="700" fill="#9fe8ff">3 → 6 個</text>
+ <text x="16" y="84" font-size="15" font-weight="700" fill="#eaf2fb">下行</text><text x="16" y="100" font-size="12.5" fill="#8ea3b8">V3 1 Tbps</text><rect x="160" y="80" width="65" height="12" rx="3" fill="url(#a3br)" filter="url(#a3gl)"/><rect x="160" y="80" width="6.5" height="12" rx="3" fill="#9aabbd"/><text x="233" y="91" font-size="14" font-weight="700" fill="#9fe8ff">約 10 倍</text>
+ <text x="16" y="124" font-size="15" font-weight="700" fill="#eaf2fb">上行</text><text x="16" y="140" font-size="12.5" fill="#8ea3b8">V3 160 Gbps</text><rect x="160" y="120" width="143" height="12" rx="3" fill="url(#a3br)" filter="url(#a3gl)"/><rect x="160" y="120" width="6.5" height="12" rx="3" fill="#9aabbd"/><text x="311" y="131" font-size="14" font-weight="700" fill="#9fe8ff">約 22 倍</text>
+ <text x="16" y="164" font-size="15" font-weight="700" fill="#eaf2fb">電波回傳</text><text x="16" y="180" font-size="12.5" fill="#8ea3b8">V3 1.2 Tbps</text><rect x="160" y="160" width="52" height="12" rx="3" fill="url(#a3br)" filter="url(#a3gl)"/><rect x="160" y="160" width="6.5" height="12" rx="3" fill="#9aabbd"/><text x="220" y="171" font-size="14" font-weight="700" fill="#9fe8ff">8 倍多</text>
+ <text x="16" y="204" font-size="15" font-weight="700" fill="#eaf2fb">回傳上行頻寬</text><text x="16" y="220" font-size="12.5" fill="#8ea3b8">V3 60 GHz（含偏振）</text><rect x="160" y="200" width="27.9" height="12" rx="3" fill="url(#a3br)" filter="url(#a3gl)"/><rect x="160" y="200" width="6.5" height="12" rx="3" fill="#9aabbd"/><text x="195.9" y="211" font-size="14" font-weight="700" fill="#9fe8ff">4.3 倍</text>
+ <text x="16" y="244" font-size="15" font-weight="700" fill="#eaf2fb">雷射</text><text x="16" y="260" font-size="12.5" fill="#8ea3b8">V3 6 個 × 400 Gbps</text><rect x="160" y="240" width="13" height="12" rx="3" fill="url(#a3br)" filter="url(#a3gl)"/><rect x="160" y="240" width="6.5" height="12" rx="3" fill="#9aabbd"/><text x="181" y="251" font-size="14" font-weight="700" fill="#9fe8ff">3 → 6 個</text>
 </svg>
       <p class="sgtx">跟上一代 V2 Mini 比，V3 下行約 10 倍、上行約 22 倍；對地面的電波回傳和衛星之間的雷射兩條路也都加寬。</p>
       <details class="more"><summary>看細節</summary><ul>
@@ -747,7 +786,7 @@ main.paper :where(a,button,summary):focus-visible{outline-color:var(--teal)}
   <div class="hp lz" id="slz"></div>
   <div class="th-g dgs sgbr">
     <div class="tcard lz"><h4>接下來：雷射變成太空運算的網路</h4>
-      <svg class="dg" viewBox="0 0 380 252" role="img" aria-label="示意：地面 AI 資料中心的機櫃之間靠光模組和交換器串起來；太空運算衛星之間靠雷射串起來，可以想成同一件事">
+      <svg class="dg" viewBox="0 0 380 272" role="img" aria-label="示意：地面 AI 資料中心的機櫃之間靠光模組和交換器串起來；太空運算衛星之間靠雷射串起來，可以想成同一件事">
  <defs>
   <radialGradient id="a4bg" cx="50%" cy="45%" r="85%"><stop offset="0" stop-color="#2a1640"/><stop offset=".55" stop-color="#0e1428"/><stop offset="1" stop-color="#050b16"/></radialGradient>
   <linearGradient id="a4rk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a4a6b"/><stop offset="1" stop-color="#132538"/></linearGradient>
@@ -755,7 +794,7 @@ main.paper :where(a,button,summary):focus-visible{outline-color:var(--teal)}
   <linearGradient id="a4so" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3561a6"/><stop offset="1" stop-color="#142a52"/></linearGradient>
   <filter id="a4gl" x="-50%" y="-80%" width="200%" height="260%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  </defs>
- <rect width="380" height="252" rx="14" fill="url(#a4bg)"/>
+ <rect width="380" height="272" rx="14" fill="url(#a4bg)"/>
  <text x="16" y="25" font-size="15" font-weight="700" fill="#fff">地面 AI 資料中心</text>
  <g filter="url(#a4gl)" stroke="#62d8ff" stroke-width="2.2"><path class="pl" d="M70 62H104M128 62H150M232 62H254M278 62H312" stroke-dasharray="6 5"/></g>
  <g fill="url(#a4rk)" stroke="#62d8ff" stroke-opacity=".7"><rect x="16" y="40" width="54" height="44" rx="4"/><rect x="150" y="44" width="82" height="36" rx="4"/><rect x="312" y="40" width="54" height="44" rx="4"/></g>
@@ -774,9 +813,9 @@ main.paper :where(a,button,summary):focus-visible{outline-color:var(--teal)}
   <g transform="translate(330 192)"><rect x="-36" y="-5" width="20" height="10" fill="url(#a4so)" stroke="#5b85c4" stroke-width=".6"/><rect x="-16" y="-10" width="32" height="20" rx="3" fill="url(#a4bd)"/><rect x="16" y="-5" width="20" height="10" fill="url(#a4so)" stroke="#5b85c4" stroke-width=".6"/></g>
  </g>
  <g font-size="13" text-anchor="middle"><text x="50" y="220" fill="#c3d3e3">運算衛星</text><text x="118" y="184" fill="#ffb3e1">雷射</text><text x="190" y="220" fill="#c3d3e3">運算衛星</text><text x="262" y="184" fill="#ffb3e1">雷射</text><text x="330" y="220" fill="#c3d3e3">運算衛星</text></g>
- <text x="16" y="242" font-size="11.5" fill="#8ea3b8">Google 的設計：81 顆擠在半徑 1 公里內，相鄰約 100–200 公尺</text>
+ <text x="16" y="244" font-size="12.5" fill="#8ea3b8">Google 的設計：81 顆擠在半徑 1 公里內</text><text x="16" y="262" font-size="12.5" fill="#8ea3b8">相鄰約 100–200 公尺</text>
 </svg>
-      <p class="sgtx">衛星自己做運算時，衛星之間的雷射就是運算叢集的網路，可以想成地面 AI 資料中心裡，機櫃之間靠光模組和交換器串成一大群（scale out）。Google 的設計要每條鏈路約 10 Tbps 等級，比 Starlink V3 每條 400 Gbps 高得多，所以讓衛星貼近飛行；它的實驗台已做到單向 800 Gbps。</p>
+      <p class="sgtx">衛星自己做運算時，衛星之間的雷射就是運算叢集的網路，可以想成地面 AI 資料中心裡，機櫃之間靠光模組和交換器串成一大群（scale&nbsp;out）。Google 的設計要每條鏈路約 10 Tbps 等級，比 Starlink V3 每條 400 Gbps 高得多，所以讓衛星貼近飛行；它的實驗台已做到單向 800 Gbps。</p>
       <div class="sglk"><a href="#sg-mind">運算衛星更靠雷射</a><a href="#th-dc">太空資料中心怎麼散熱</a><a href="#nb-1m">100 萬顆運算衛星</a></div></div>
   </div>
   <div class="th-g">
@@ -884,8 +923,8 @@ main.paper :where(a,button,summary):focus-visible{outline-color:var(--teal)}
   <div class="grid2">
     <div class="card">
       <h3>全球衛星產業的錢在哪一段</h3>
-      <div class="split"><div style="width:54.5%;background:#a96812">地面設備 54.5%</div><div style="width:34.7%;background:#0e6e8c">衛星服務 34.7%</div><div style="width:10.8%;background:#2b6cb0">10.6%</div></div>
-      <div class="splitk"><span><i style="background:#a96812"></i>地面設備（終端、閘道站）</span><span><i style="background:#0e6e8c"></i>衛星服務</span><span><i style="background:#2b6cb0"></i>衛星製造＋發射</span></div>
+      <div class="split"><div style="width:54.5%;background:#a96812"><b>地面設備 </b>54.5%</div><div style="width:34.7%;background:#0e6e8c"><b>衛星服務 </b>34.7%</div><div style="width:10.8%;background:#2b6cb0">10.6%</div></div>
+      <div class="splitk"><span><i style="background:#a96812"></i>地面設備（終端、閘道站）<em> 54.5%</em></span><span><i style="background:#0e6e8c"></i>衛星服務<em> 34.7%</em></span><span><i style="background:#2b6cb0"></i>衛星製造＋發射<em> 10.6%</em></span></div>
       <div class="cap">2025 年約 3,030 億美元。造衛星和發射只占一成，地面設備超過一半。</div>
     </div>
     <div class="card">
@@ -1005,6 +1044,8 @@ main.paper :where(a,button,summary):focus-visible{outline-color:var(--teal)}
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
 <script>
+// 中文照詞斷行的入口（實作在檔尾的 module，載好之前什麼都不做）
+const BX=el=>{if(el&&window.bx)window.bx(el);};
 /*@CO@*/
 /*@CV@*/
 /*@VZJS@*/
@@ -1087,7 +1128,7 @@ const N=ST.length, PER=.9;
 // ?skip=1：不畫 3D，直接看下半頁
 if(Q.has('skip')){story.style.display='none';nav.classList.remove('dark');document.querySelector('main.paper').style.marginTop='52px';return;}
 if(Q.has('cam')){const v=Q.get('cam').split(',').map(Number);ST[Math.round(FS)].cam={t:[v[0],v[1],v[2]],az:v[3],pol:v[4],r:v[5]};}
-function fallback(){story.classList.add('nogl');nav.classList.remove('dark');$('#fb').innerHTML=ST.map((s,i)=>cardHTML(i,1).replace('<div class="in"',`<div class="in" data-fb="${s.id||''}"`)).join('');
+function fallback(){story.classList.add('nogl');nav.classList.remove('dark');$('#fb').innerHTML=ST.map((s,i)=>cardHTML(i,1).replace('<div class="in"',`<div class="in" data-fb="${s.id||''}"`)).join('');BX($('#fb'));
   $$('nav.top a[data-st]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const el=$(`#fb [data-fb="${a.dataset.st}"]`)||$('#fb');el.scrollIntoView({block:'start',behavior:RM?'auto':'smooth'});}));}
 let R=null;
 try{ if(!window.THREE||Q.has('nogl'))throw 0; R=new THREE.WebGLRenderer({canvas:cv,antialias:false,powerPreference:'high-performance',stencil:false}); if(!R.getContext())throw 0;}catch(e){fallback();return;}
@@ -1535,7 +1576,7 @@ function frame(now){
   if(BENCH&&bi>=0){gl.finish();const r=BR[bi];r.dt[bf]=dms;r.gp[bf]=performance.now()-t0;r.calls=Math.max(r.calls,R.info.render.calls);r.tris=Math.max(r.tris,R.info.render.triangles);if(++bf>=90){bf=0;bi++;document.title='B'+bi;if(bi>=BQ.length)benchDone();}}
   // 疊在上面的字
   hero.style.opacity=Math.max(0,1-p*2.2);hero.style.pointerEvents=p<.3?'auto':'none';hint.style.opacity=Math.max(0,1-p*4);
-  if(ai!==active){active=ai;cardEl.innerHTML=CARD[ai];for(let i=0;i<RB.length;i++)RB[i].classList.toggle('on',i===ai);navOn(ai);}
+  if(ai!==active){active=ai;cardEl.innerHTML=CARD[ai];BX(cardEl);for(let i=0;i<RB.length;i++)RB[i].classList.toggle('on',i===ai);navOn(ai);}
   const co=Math.min(1,Math.max(0,1.75-Math.abs(p-ai)*4.4));cardEl.style.opacity=ai?co:0;
   cardEl.style.transform=MOB()?`translateY(${(1-co)*26}px)`:`translateY(-50%) translateX(${(1-co)*34}px)`;cardEl.style.visibility=co>0&&ai?'visible':'hidden';
   for(let i=0;i<LB.length;i++){const l=LB[i],o=Math.max(0,1-Math.abs(p-l.st)*3.2);if(o<=0){if(l.o!==0){l.el.style.opacity=0;l.o=0;}continue;}
@@ -1761,6 +1802,7 @@ function draw(){
     h+='</div>';
   }
   $('#rk').innerHTML=h||'<p>這個分類沒有公司。</p>';
+  BX($('#rk'));
 }
 draw();
 $('#flt').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;F=b.dataset.f;$$('#flt button').forEach(x=>x.classList.toggle('on',x===b));draw();});
@@ -1768,13 +1810,13 @@ $('#rk').addEventListener('click',e=>{
   const m=e.target.closest('[data-more]'); if(m){OPEN[m.dataset.more]=true;draw();return;}
   const l=e.target.closest('[data-less]'); if(l){const id=l.dataset.less;OPEN[id]=false;draw();const t=$(`.tier[data-t="${id}"]`);if(t&&t.getBoundingClientRect().top<64)t.scrollIntoView({block:'start'});const b=$(`[data-more="${id}"]`);if(b)b.focus({preventScroll:true});return;}
   const r=e.target.closest('.rk-row'); if(!r)return;
-  const d=r.nextElementSibling,o=d.hidden; d.hidden=!o; r.setAttribute('aria-expanded',o);
+  const d=r.nextElementSibling,o=d.hidden; d.hidden=!o; r.setAttribute('aria-expanded',o); if(o)BX(d);
 });
 function go(code){
   F='all'; $$('#flt button').forEach(x=>x.classList.toggle('on',x.dataset.f==='all'));
   OPEN.t4=OPEN.t5=true; draw();
   const r=$(`.rk-row[data-c="${code}"]`); if(!r)return;
-  r.nextElementSibling.hidden=false; r.setAttribute('aria-expanded',true);
+  r.nextElementSibling.hidden=false; r.setAttribute('aria-expanded',true); BX(r.nextElementSibling);
   r.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); r.classList.add('hit'); setTimeout(()=>r.classList.remove('hit'),2600);
 }
 document.addEventListener('click',e=>{const c=e.target.closest('[data-go]');if(c)go(c.dataset.go);});
@@ -1792,6 +1834,60 @@ $('#deb').innerHTML=DEB.map(([t,u,d])=>`<div class="card"><h3>${t}</h3><div clas
 const pl=$$('nav.top a[href^="#"]:not([data-st])'), ps=pl.map(a=>$(a.getAttribute('href')));
 const io=new IntersectionObserver(es=>es.forEach(e=>pl.forEach(a=>{if(a.getAttribute('href')==='#'+e.target.id)a.classList.toggle('on',e.isIntersecting);})),{rootMargin:'-30% 0px -60% 0px'});
 ps.forEach(s=>s&&io.observe(s));
+</script>
+<script type="module">
+// 中文照詞斷行：BudouX 繁中模型找出片語邊界，插零寬空白，那一段文字改成只在片語之間換行（片語太長時照樣強制斷開）
+// 數字和單位之間改成不斷行空白。CDN 載不到就照原樣顯示
+const SKIP='svg,code,pre,script,style,textarea,select,nav,.rk-name,[data-nobx]';
+const HAN=/[\u3400-\u9fff\uf900-\ufaff\u3040-\u30ff]/;
+const CLOSE=/[，。、；：！？」』）〕】》〉…‥%％·・,.;:!?)\]}]/, OPEN=/[「『（〔【《〈([{]/;
+const NUMU=/(\d) (?=(?:[顆個倍年月日季億萬兆元美家條座台組次層度週天秒分時噸人位面道架艘公毫小戶片張支份項款種成%％°]|[kMGT]?(?:bps|Hz|W|B)\b|kg|km|mm|nm|dB))/g;
+// 模型偶爾把常見詞切開（低⏎軌、地面⏎站），這些詞中間不斷
+const KEEP=/低軌|高軌|衛星|營收|毛利率|毛利|淨利|星系|星座|雷射|天線|地面站|閘道站|閘道|砷化鎵|相位陣列|濾波器|多工器|放大器|交換器|波導|饋入件|終端|訂戶|軌道|入軌|推算|預估|估計|季增|季減|年增|年減|億元|萬顆|萬戶|供應商|出貨|量產|認證|頻段|頻譜|晶片|光纖|光模組|太陽能|電池|散熱|資料中心|伺服器|銅箔基板|基板|連接器|線束|模組|元件|零件|直連|用戶|訊號|電波|喇叭|回傳|審查|核准|期限|上一代|下一代|新一代|上半年|下半年|接住|前三季|第一季|第二季|第三季|第四季|美國|中國|台灣|太空|地面|手機/g;
+const ZW='\u200b', DONE=new WeakMap();
+let P=null;
+try{P=(await import('https://cdn.jsdelivr.net/npm/budoux@0.7.0/+esm')).loadDefaultTraditionalChineseParser();}catch(e){P=null;}
+if(P){
+  const ok=(a,b)=>a&&b&&!/\s/.test(a)&&!/\s/.test(b)&&!CLOSE.test(b)&&!OPEN.test(a)&&(HAN.test(a)||HAN.test(b));
+  const fix=seg=>{
+    if(seg.every(n=>DONE.get(n)===n.data))return HAN.test(seg.map(n=>n.data).join(''));
+    const parts=seg.map(n=>n.data.split(ZW).join('').replace(NUMU,'$1\u00a0')), s=parts.join(''), han=HAN.test(s);
+    let out=parts;
+    if(han){
+      const cuts=new Set();let k=0;for(const p of P.parse(s)){k+=p.length;cuts.add(k);}
+      for(const m of s.matchAll(KEEP))for(let j=m.index+1;j<m.index+m[0].length;j++)cuts.delete(j);
+      let g=0;out=parts.map(t=>{let o='';for(const ch of t){if(g>0&&cuts.has(g)&&ok(s[g-1],ch))o+=ZW;o+=ch;g+=ch.length;}return o;});
+    }
+    seg.forEach((n,i)=>{if(n.data!==out[i])n.data=out[i];DONE.set(n,n.data);});
+    return han;
+  };
+  window.bx=root=>{
+    if(!root||!root.isConnected)return;
+    const dc=new Map(), inl=el=>{let v=dc.get(el);if(v===undefined){const d=getComputedStyle(el).display;v=d==='inline'||d==='contents';dc.set(el,v);}return v;};
+    const roots=new Set(), tw=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
+    for(let n;(n=tw.nextNode());){
+      if(!/\S/.test(n.data))continue;
+      let e=n.parentElement;if(!e||e.closest(SKIP))continue;
+      while(e!==root&&e.parentElement&&inl(e))e=e.parentElement;
+      roots.add(e);
+    }
+    roots.forEach(r=>{
+      const segs=[];let cur=[];const cut=()=>{if(cur.length)segs.push(cur);cur=[];};
+      (function walk(el){for(const c of el.childNodes){
+        if(c.nodeType===3){cur.push(c);continue;}
+        if(c.nodeType!==1)continue;
+        if(c.tagName==='BR'||c.matches(SKIP)||!inl(c)){cut();continue;}
+        walk(c);}})(r);
+      cut();
+      let han=false;segs.forEach(sg=>{if(fix(sg))han=true;});
+      if(han&&r.style.wordBreak!=='keep-all'){r.style.wordBreak='keep-all';r.style.overflowWrap='anywhere';}
+    });
+  };
+  window.bx(document.body);
+  document.addEventListener('toggle',e=>{if(e.target.open)window.bx(e.target);},true);
+  // 複製時拿掉零寬空白
+  document.addEventListener('copy',e=>{const t=String(getSelection());if(!t.includes(ZW)||!e.clipboardData)return;e.clipboardData.setData('text/plain',t.split(ZW).join(''));e.preventDefault();});
+}
 </script>
 </body>
 </html>

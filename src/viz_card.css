@@ -16,7 +16,7 @@
 /* 標籤 */
 .vz-chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:4px}
 .vz-chips em{font-style:normal;font-size:14px;color:var(--vz-mut);margin-right:2px}
-.vz-chips span{background:var(--vz-paper);border:1px solid var(--vz-rule);border-radius:999px;padding:3px 10px;font-size:14px}
+.vz-chips span{background:var(--vz-paper);border:1px solid var(--vz-rule);border-radius:15px;padding:3px 10px;font-size:14px;max-width:100%;text-wrap:balance}
 .vz-chips span.vz-em{background:var(--vz-pri);border-color:var(--vz-pri);color:#fff}
 /* 條列 */
 .vz-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
@@ -29,11 +29,11 @@
 .vz-ring b{display:block;font-size:26px;color:var(--vz-pri);line-height:1.2}
 .vz-ring span{font-size:15px}
 /* 數字磚 */
-.vz-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}
-.vz-tile{background:#f3efe6;border-radius:8px;padding:8px 10px;min-width:0}
-.vz-tile span{display:block;font-size:14px;color:var(--vz-mut);line-height:1.4}
+.vz-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:8px}
+.vz-tile{background:#f3efe6;border-radius:8px;padding:8px 10px;min-width:0;display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0;align-content:start}
+.vz-tile span{display:block;font-size:14px;color:var(--vz-mut);line-height:1.4;align-self:end;text-wrap:balance}
 .vz-tile b{display:block;font-size:21px;color:var(--vz-ink);line-height:1.25;margin:2px 0;overflow-wrap:anywhere}
-.vz-tile small{display:block;font-size:14px;color:var(--vz-mut);line-height:1.4}
+.vz-tile small{display:block;font-size:14px;color:var(--vz-mut);line-height:1.4;text-wrap:pretty}
 /* 走勢 */
 .vz-series{width:100%;max-width:380px;height:auto;display:block}
 .vz-sv{font-family:'Noto Serif TC',serif;font-weight:700;font-size:15px;fill:var(--vz-ink)}
@@ -63,13 +63,15 @@
 .vz-tlr time{font-family:'Noto Serif TC',serif;font-weight:700;font-size:15px;color:var(--vz-pri)}
 .vz-tlr.vz-nod{grid-template-columns:1fr}
 .vz-tlr p{margin:0;font-size:15px}
+@container (min-width:820px) or (max-width:520px){.vz-tlr{grid-template-columns:1fr;gap:0}}
 /* 組成條 */
 .vz-mixbar{display:flex;height:16px;border-radius:4px;overflow:hidden;background:var(--vz-rule)}
 .vz-mixbar i{display:block;height:100%}
-.vz-mixleg{list-style:none;margin:6px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:3px 12px}
-.vz-mixleg li{display:flex;align-items:baseline;gap:6px;font-size:14px;min-width:0}
-.vz-mixleg li i{flex:none;width:10px;height:10px;border-radius:2px;align-self:center}
-.vz-mixleg li span{flex:1;min-width:0}
-.vz-mixleg li b{font-family:'Noto Serif TC',serif;flex:none}
+.vz-mixleg{list-style:none;margin:6px 0 0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.vz-mixleg li{display:grid;grid-template-columns:10px minmax(0,1fr) auto;column-gap:8px;align-items:baseline;font-size:14px;min-width:0;padding:2px 0}
+.vz-mixleg li+li{border-top:1px dashed var(--vz-rule)}
+.vz-mixleg li i{width:10px;height:10px;border-radius:2px;align-self:start;margin-top:.42em;margin-top:calc((1lh - 10px) / 2)}
+.vz-mixleg li span{min-width:0}
+.vz-mixleg li b{font-family:'Noto Serif TC',serif;text-align:right;font-variant-numeric:tabular-nums}
 /* 不一致 */
 @media (max-width:700px){.vz-card{padding:12px}.vz-grid{grid-template-columns:1fr}}

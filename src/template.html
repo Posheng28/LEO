@@ -48,6 +48,12 @@ nav.top a.me:hover small{color:var(--teal);text-decoration:underline}
 nav.top.dark a.me{color:#fff}
 nav.top.dark a.me small{color:#a9bdd0}
 nav.top.dark a.me:hover small{color:var(--glow)}
+/* 標誌下面：網頁跑不動時的備用連結（只在開場深色時出現，不改導覽列高度） */
+nav.top .nnote{position:absolute;top:100%;left:0;right:0;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+nav.top.dark .nnote{opacity:1;visibility:visible}
+nav.top .nnote p{zoom:var(--ui,1);max-width:1240px;margin:0 auto;padding:2px 28px 0;text-align:right;font-size:var(--fs-13);line-height:1.5;color:#a9bdd0;text-shadow:0 1px 3px rgba(0,0,0,.8)}
+nav.top .nnote a{pointer-events:auto;padding:0;border:0;white-space:nowrap;color:var(--glow);text-decoration:underline;text-underline-offset:2px;font-size:inherit}
+nav.top .nnote a:hover{color:#fff}
 
 /* ===== 3D 主場景 ===== */
 .kicker{font-size:var(--fs-15);letter-spacing:.32em;color:var(--glow);font-weight:700}
@@ -431,6 +437,7 @@ footer{padding:40px 0 60px;color:var(--mute);font-size:var(--fs-15)}
   nav.top a.me svg{width:26px;height:26px}
   nav.top a.me b{font-size:var(--fs-15)}
   nav.top a.me small{font-size:12px}
+  nav.top .nnote p{padding:2px 16px 0;font-size:12px}
   #frontier{padding:56px 0 84px}
   #thermal{padding:10px 0 90px}
   #thermal h2{font-size:var(--fs-29)}
@@ -566,7 +573,7 @@ main.paper :where(a,button,summary):focus-visible{outline-color:var(--teal)}
 .rk-row.hit{transition:none}
 }
 @media(max-width:700px){
-#story .hero{left:18px;right:18px;top:40px;transform:none;max-width:none}
+#story .hero{left:18px;right:18px;top:76px;transform:none;max-width:none}#story .hero .kicker{display:none}
 #story .hero h1{font-size:54px}
 #story .hero .lede{font-size:var(--fs-17);line-height:1.7}
 #story .hstats{gap:10px 20px;margin-top:16px}
@@ -635,7 +642,9 @@ details.fold summary{padding:7px 0}
   <span class="brand">低軌衛星</span>
   <a href="#story" data-st="net">總覽</a><a href="#story" data-st="s1">天空端</a><a href="#story" data-st="ut">地面端</a><a href="#story" data-st="d2c">手機直連</a><a href="#story" data-st="mesh">前沿技術</a><a href="#signal">訊號</a><a href="#solar">發電</a><a href="#thermal">散熱</a><a href="#scale">規模</a><a href="#launch">發射</a><a href="#players">玩家與時程</a><a href="#rank">台股排行</a><a href="#debate">分歧</a>
   <a class="me" href="mailto:zh100g15@gmail.com" aria-label="posheng，聯絡信箱 zh100g15@gmail.com"><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4.2 19.6A11.6 4.6 -24 0 0 26.6 9.4" fill="none" stroke="#f4b648" stroke-width="1.3" stroke-dasharray="2.2 2.4"/><text x="15" y="20.6" text-anchor="middle" font-family="Noto Serif TC,serif" font-weight="900" font-size="16" fill="currentColor">P</text><circle cx="25.4" cy="7.6" r="2.6" fill="#f4b648"/></svg><span><b>posheng</b><small>zh100g15@gmail.com</small></span></a>
-</div></nav>
+</div>
+<div class="nnote"><p>若網頁無正常運作，請點擊 <a href="https://posheng28.github.io/LEO/">https://posheng28.github.io/LEO/</a></p></div>
+</nav>
 
 <div id="story">
   <div class="sticky">

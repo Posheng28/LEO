@@ -32,12 +32,22 @@ nav.top{position:fixed;top:0;left:0;right:0;z-index:40;background:rgba(250,248,2
 nav.top .wrap{max-width:1240px;display:flex;gap:4px;align-items:center;overflow-x:auto;scrollbar-width:none}
 nav.top .wrap::-webkit-scrollbar{display:none}
 nav.top .brand{font-family:var(--serif);font-weight:900;margin-right:14px;white-space:nowrap;padding:12px 0;font-size:var(--fs-18)}
-nav.top a{color:var(--mute);text-decoration:none;font-size:var(--fs-16);padding:14px 11px;white-space:nowrap;border-bottom:2px solid transparent;cursor:pointer}
+nav.top a{color:var(--mute);text-decoration:none;font-size:var(--fs-16);padding:14px 9px;white-space:nowrap;border-bottom:2px solid transparent;cursor:pointer}
 nav.top a:hover,nav.top a.on{color:var(--teal);border-bottom-color:var(--teal)}
 nav.top.dark{background:linear-gradient(rgba(5,11,20,.82),rgba(5,11,20,0));border-bottom-color:transparent;backdrop-filter:none}
 nav.top.dark .brand{color:#fff}
 nav.top.dark a{color:#a9bdd0}
 nav.top.dark a:hover,nav.top.dark a.on{color:var(--glow);border-bottom-color:var(--glow)}
+/* 右上角：作者標誌與聯絡信箱 */
+nav.top a.me{margin-left:auto;flex:none;display:flex;align-items:center;gap:8px;padding:6px 0 6px 16px;border-bottom:0;color:var(--ink)}
+nav.top a.me svg{width:30px;height:30px;flex:none;display:block}
+nav.top a.me span{display:flex;flex-direction:column;line-height:1.15}
+nav.top a.me b{font-family:var(--serif);font-weight:900;font-size:var(--fs-17);letter-spacing:.02em}
+nav.top a.me small{font-size:var(--fs-13);color:var(--mute);letter-spacing:.02em}
+nav.top a.me:hover small{color:var(--teal);text-decoration:underline}
+nav.top.dark a.me{color:#fff}
+nav.top.dark a.me small{color:#a9bdd0}
+nav.top.dark a.me:hover small{color:var(--glow)}
 
 /* ===== 3D 主場景 ===== */
 .kicker{font-size:var(--fs-15);letter-spacing:.32em;color:var(--glow);font-weight:700}
@@ -415,6 +425,12 @@ footer{padding:40px 0 60px;color:var(--mute);font-size:var(--fs-15)}
   body{font-size:var(--fs-17)}
   .wrap{padding:0 16px}
   nav.top a{padding:12px 9px;font-size:var(--fs-15)}
+  /* 導覽列會左右滑，標誌固定在最右邊 */
+  nav.top a.me{position:sticky;right:0;gap:6px;padding:6px 0 6px 14px;background:linear-gradient(90deg,rgba(250,248,244,0),rgba(250,248,244,.97) 14px)}
+  nav.top.dark a.me{background:linear-gradient(90deg,rgba(5,11,20,0),rgba(5,11,20,.92) 14px)}
+  nav.top a.me svg{width:26px;height:26px}
+  nav.top a.me b{font-size:var(--fs-15)}
+  nav.top a.me small{font-size:12px}
   #frontier{padding:56px 0 84px}
   #thermal{padding:10px 0 90px}
   #thermal h2{font-size:var(--fs-29)}
@@ -694,6 +710,7 @@ details.fold summary{padding:7px 0}
 <nav class="top dark"><div class="wrap">
   <span class="brand">低軌衛星</span>
   <a href="#story" data-st="net">總覽</a><a href="#story" data-st="s1">天空端</a><a href="#story" data-st="ut">地面端</a><a href="#story" data-st="d2c">手機直連</a><a href="#story" data-st="mesh">前沿技術</a><a href="#signal">訊號</a><a href="#solar">發電</a><a href="#thermal">散熱</a><a href="#scale">規模</a><a href="#launch">發射</a><a href="#players">玩家與時程</a><a href="#rank">台股排行</a><a href="#debate">分歧</a>
+  <a class="me" href="mailto:zh100g15@gmail.com" aria-label="posheng，聯絡信箱 zh100g15@gmail.com"><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4.2 19.6A11.6 4.6 -24 0 0 26.6 9.4" fill="none" stroke="#f4b648" stroke-width="1.3" stroke-dasharray="2.2 2.4"/><text x="15" y="20.6" text-anchor="middle" font-family="Noto Serif TC,serif" font-weight="900" font-size="16" fill="currentColor">P</text><circle cx="25.4" cy="7.6" r="2.6" fill="#f4b648"/></svg><span><b>posheng</b><small>zh100g15@gmail.com</small></span></a>
 </div></nav>
 
 <div id="story">

@@ -44,6 +44,7 @@ nav.top.dark a:hover,nav.top.dark a.on{color:var(--glow);border-bottom-color:var
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{font:inherit;font-size:var(--fs-15);border:1px solid var(--line);background:#fff;border-radius:999px;padding:2px 11px;cursor:pointer;color:var(--ink);line-height:1.65}
 .chip b{color:var(--teal);font-weight:700;margin-left:5px}
+.chip .mbt{font-style:normal;font-size:.8em;opacity:.75;margin-left:4px}
 .chip:hover{border-color:var(--teal)}
 .chip.z{color:var(--mute);border-style:dashed}
 .chip.z b{color:var(--mute);font-weight:400}
@@ -125,12 +126,6 @@ nav.top.dark a:hover,nav.top.dark a.on{color:var(--glow);border-bottom-color:var
 .sc .ef{display:flex;align-items:center;gap:8px}
 .sc .ef i{display:block;height:12px;border-radius:3px;background:linear-gradient(90deg,#a9741a,#f4b648);flex:none}
 .sc p{margin:0;font-size:var(--fs-15);line-height:1.65;color:#c3d3e3}
-.ck{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:14px}
-.ck article{border:1px solid rgba(140,190,240,.2);border-radius:16px;padding:16px 18px;background:rgba(255,255,255,.03)}
-.ck q{display:block;quotes:"「" "」";font-family:var(--serif);font-weight:700;font-size:var(--fs-18);color:#fff;line-height:1.45}
-.ck em{display:inline-block;font-style:normal;font-size:var(--fs-13);font-weight:700;border-radius:999px;padding:1px 10px;margin:8px 0 6px;color:#1a0d05;background:#ff9a6b}
-.ck em.ok{background:#7fd6a8}.ck em.half{background:var(--glow)}
-.ck p{margin:0;font-size:var(--fs-15);line-height:1.65;color:#c3d3e3}
 @media(min-width:701px) and (max-width:1020px){.hp.s7{grid-template-columns:repeat(2,1fr)}.hp.s7 .hs:nth-child(2n)::after{display:none}.sc3{grid-template-columns:1fr}}
 #thermal{background:linear-gradient(#0c1c30,#0d1a2b 40%,#101827);color:#eaf2fb;padding:20px 0 120px;position:relative;z-index:1}
 #thermal .wrap{max-width:1200px}
@@ -203,6 +198,31 @@ nav.top.dark a:hover,nav.top.dark a.on{color:var(--glow);border-bottom-color:var
 #signal .hs svg .pl{animation:sgf 1.6s linear infinite}
 @keyframes sgf{to{stroke-dashoffset:-24}}
 #signal .th-g{margin-top:22px}
+#signal .tcard .dg{display:block;width:100%;height:auto;margin:2px 0 12px;border-radius:14px;box-shadow:0 0 0 1px rgba(98,216,255,.18),0 10px 30px rgba(0,0,0,.35)}
+#signal .dg text{font-family:var(--sans)}
+#signal .dg .pl{animation:sgf 1.6s linear infinite}
+#signal .tcard p.sgtx{margin:0;font-size:var(--fs-16);line-height:1.7;color:#d5e0ec}
+#signal .th-g.dgs{grid-template-columns:1fr;gap:18px}
+#signal .th-g.dgs .tcard{display:grid;grid-template-columns:minmax(0,540px) minmax(0,1fr);grid-template-rows:auto auto 1fr;grid-template-areas:"dg h" "dg p" "dg m";gap:6px 30px;align-content:start;align-items:start}
+#signal .th-g.dgs .tcard h4{grid-area:h;margin-top:8px}
+#signal .th-g.dgs .tcard .dg{grid-area:dg;margin:0}
+#signal .th-g.dgs .tcard p.sgtx{grid-area:p;font-size:var(--fs-17)}
+#signal .th-g.dgs .tcard details.more{grid-area:m}
+@media(max-width:1020px){#signal .th-g.dgs .tcard{grid-template-columns:1fr;grid-template-rows:none;grid-template-areas:"h" "dg" "p" "m"}#signal .th-g.dgs .tcard .dg{margin:2px 0 8px}}
+@media(max-width:700px){#signal .th-g.dgs .tcard{padding:16px 12px}#signal .th-g.dgs .tcard .dg{width:calc(100% + 12px);margin:2px -6px 8px}}
+#signal details.more{margin-top:10px;border-top:1px solid rgba(140,190,240,.18);padding-top:8px}
+#signal details.more summary{cursor:pointer;font-size:var(--fs-14);color:#9fe8ff;list-style:none}
+#signal details.more summary::-webkit-details-marker{display:none}
+#signal details.more summary::before{content:"＋ "}
+#signal details.more[open] summary::before{content:"－ "}
+#signal details.more ul{margin-top:6px}
+@media(prefers-reduced-motion:reduce){#signal .dg .pl{animation:none}}
+#signal .th-g.dgs.sgbr .tcard .sglk{grid-area:m}
+#signal .sglk{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+#signal .sglk a{font-size:var(--fs-15);color:#ffb3e1;border:1px solid rgba(255,110,199,.4);border-radius:999px;padding:4px 14px;text-decoration:none;background:rgba(255,110,199,.06)}
+#signal .sglk a::before{content:"→ "}
+#signal .sglk a:hover{background:rgba(255,110,199,.16)}
+#sg-mind,#th-dc,#nb-1m{scroll-margin-top:84px}
 #signal .rx{margin-top:12px;font-size:var(--fs-15);color:#a9bdd0;border-left:3px solid #62d8ff;padding:2px 0 2px 12px}
 #signal .rx.lz{border-color:#ff6ec7}
 @media(min-width:701px) and (max-width:1020px){#signal .hp{grid-template-columns:repeat(2,1fr)}#signal .hp .hs:nth-child(3n):not(:last-child)::after{display:block}#signal .hp .hs:nth-child(2n)::after{display:none}}
@@ -396,7 +416,7 @@ footer{padding:40px 0 60px;color:var(--mute);font-size:var(--fs-15)}
   #frontier{padding:56px 0 84px}
   #thermal{padding:10px 0 90px}
   #thermal h2{font-size:var(--fs-29)}
-  .th3,.hp,.hp.s7,.th-g,.sc3,.ck{grid-template-columns:1fr}
+  .th3,.hp,.hp.s7,.th-g,.sc3{grid-template-columns:1fr}
   #solar{padding:10px 0 70px}
   #solar h2{font-size:var(--fs-29)}
   #signal{padding:56px 0 20px}
@@ -572,7 +592,7 @@ main.paper :where(a,button,summary):focus-visible{outline-color:var(--teal)}
         <div><b>11,200<small>顆</small></b><span>Starlink 在軌衛星</span></div>
         <div><b>1,360<small>萬戶</small></b><span>Starlink 消費者訂戶</span></div>
         <div><b>10<small>倍</small></b><span>新一代單顆容量</span></div>
-        <div><b>2.2<small>倍</small></b><span>2028 年發射量對 2025 年</span></div>
+        <div><b>2<small>倍</small></b><span>2028 年 Starlink 可發顆數上限對 2025 年（估）</span></div>
       </div>
     </div>
     <div class="lbls" id="lbls"></div>
@@ -588,57 +608,196 @@ main.paper :where(a,button,summary):focus-visible{outline-color:var(--teal)}
   <h2>電波上下地面，雷射在天上接力</h2>
   <p class="sub">Starlink 衛星對你家的天線、對地面站，都用電波；衛星和衛星之間，用雷射把資料一站一站往下傳。兩條路用的零件大不相同，台股公司也各站一段。</p>
   <div class="th3">
-    <div><b>5 ＋ 3 ＋ 3</b><span>用 Falcon 9 發射的這一代，每顆衛星：5 面對用戶的相位陣列天線、3 面對地面站的回傳天線、3 個雷射。</span></div>
+    <div><b>5 ＋ 3 ＋ 3</b><span>現役 V2 Mini（用 Falcon 9 發射），每顆衛星：5 面對用戶的相位陣列天線、3 面對地面站的回傳天線、3 個雷射。</span></div>
     <div><b>4 個頻段</b><span>V3 的回傳天線，每面都支援 Ka、E、V、W 四個頻段，共 4 面，回傳容量 1.2 Tbps，是上一代的 8 倍多。</span></div>
     <div><b>6 × 400 Gbps</b><span>V3 每顆 6 個雷射，每個 400 Gbps；上一代是 3 個、最高 200 Gbps。全星系在軌的雷射超過 2.4 萬個（2025 年）。</span></div>
   </div>
 
   <h3 class="th-h"><i></i>電波那條路：衛星把資料送回地面站</h3>
-  <p class="th-hs">以對地面站的回傳天線為例，這段頻率最高，最能看出波導和濾波器的用處。下面是發射的順序，收訊號時倒過來走。</p>
+  <p class="th-hs">以對地面站的回傳天線為例，這段頻率最高，最能看出波導和濾波器的用處。下面是發射的順序，收訊號時倒過來走；衛星內部的線路沒有公開，這個順序是通用架構的示意。</p>
   <div class="hp" id="srf"></div>
   <div class="rx">收訊號：天線 → 饋入件 → 濾波器先擋掉頻道以外的頻率，包括自己發出去的強訊號 → 低雜訊放大器把微弱的訊號放大 → 數據機解回資料。</div>
-  <div class="th-g">
-    <div class="tcard"><h4>衛星上不只一種天線</h4><ul>
+  <div class="th-g dgs">
+    <div class="tcard"><h4>衛星上不只一種天線</h4>
+      <svg class="dg" viewBox="0 0 380 250" role="img" aria-label="示意：寬頻衛星用相位陣列對用戶、回傳天線對地面站、雷射連隔壁衛星；手機直連衛星另裝專用天線對手機">
+ <defs>
+  <radialGradient id="a1bg" cx="50%" cy="28%" r="85%"><stop offset="0" stop-color="#14345a"/><stop offset=".6" stop-color="#0a1830"/><stop offset="1" stop-color="#050b16"/></radialGradient>
+  <linearGradient id="a1gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d4a6e" stop-opacity=".85"/><stop offset="1" stop-color="#0a1a2b" stop-opacity="0"/></linearGradient>
+  <linearGradient id="a1bd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef4fa"/><stop offset="1" stop-color="#8296aa"/></linearGradient>
+  <linearGradient id="a1so" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3561a6"/><stop offset="1" stop-color="#142a52"/></linearGradient>
+  <linearGradient id="a1bm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#62d8ff" stop-opacity=".55"/><stop offset="1" stop-color="#62d8ff" stop-opacity=".05"/></linearGradient>
+  <linearGradient id="a1am" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4b648" stop-opacity=".5"/><stop offset="1" stop-color="#f4b648" stop-opacity=".04"/></linearGradient>
+  <filter id="a1gl" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ </defs>
+ <rect width="380" height="250" rx="14" fill="url(#a1bg)"/>
+ <g fill="#cfe6ff" opacity=".5"><circle cx="40" cy="96" r=".9"/><circle cx="250" cy="20" r=".8"/><circle cx="352" cy="118" r=".9"/><circle cx="112" cy="128" r=".7"/><circle cx="330" cy="30" r=".7"/></g>
+ <path d="M0 214Q190 192 380 214V250H0Z" fill="url(#a1gr)"/>
+ <path d="M0 214Q190 192 380 214" fill="none" stroke="#62d8ff" stroke-opacity=".35"/>
+ <!-- 雷射 -->
+ <g filter="url(#a1gl)" stroke="#ff6ec7" stroke-width="2" fill="none"><path class="pl" d="M122 66L44 36" stroke-dasharray="7 5"/><path class="pl" d="M182 66L280 66" stroke-dasharray="7 5"/></g>
+ <!-- 對用戶：多道細波束 -->
+ <path d="M134 86L40 208H80Z" fill="url(#a1bm)" opacity=".55"/>
+ <g stroke="#62d8ff" stroke-width="1.4" fill="none" filter="url(#a1gl)"><path class="pl" d="M136 86L48 206" stroke-dasharray="5 6"/><path class="pl" d="M140 86L62 206" stroke-dasharray="5 6"/><path class="pl" d="M144 86L76 206" stroke-dasharray="5 6"/></g>
+ <!-- 對地面站：回傳窄波束 -->
+ <path d="M174 90L203 200H217Z" fill="url(#a1bm)"/>
+ <path class="pl" d="M176 92L210 200" stroke="#9fe8ff" stroke-width="2.4" stroke-dasharray="8 5" fill="none" filter="url(#a1gl)"/>
+ <!-- 手機直連波束 -->
+ <path d="M296 84L292 200H330Z" fill="url(#a1am)"/>
+ <path class="pl" d="M302 86L311 196" stroke="#f4b648" stroke-width="2" stroke-dasharray="6 5" fill="none" filter="url(#a1gl)"/>
+ <!-- 隔壁衛星 -->
+ <g transform="translate(36 32)"><rect x="-22" y="-3" width="16" height="6" fill="url(#a1so)" stroke="#5b85c4" stroke-width=".6"/><rect x="-5" y="-5" width="14" height="10" rx="2" fill="url(#a1bd)"/></g>
+ <!-- 寬頻衛星 -->
+ <rect x="60" y="61" width="62" height="18" fill="url(#a1so)" stroke="#5b85c4" stroke-width=".8"/>
+ <g stroke="#5b85c4" stroke-width=".6"><path d="M75 61v18M90 61v18M105 61v18M60 70h62"/></g>
+ <rect x="122" y="58" width="60" height="24" rx="3" fill="url(#a1bd)"/>
+ <rect x="126" y="82" width="26" height="5" rx="1" fill="#62d8ff" filter="url(#a1gl)"/>
+ <path d="M166 84q10 8 18 2" stroke="#dfe8f1" stroke-width="3" fill="none"/>
+ <text x="152" y="50" text-anchor="middle" font-size="13.5" fill="#c3d3e3">寬頻衛星</text>
+ <!-- 手機直連衛星 -->
+ <rect x="282" y="58" width="36" height="16" rx="3" fill="url(#a1bd)"/>
+ <rect x="276" y="74" width="48" height="7" rx="1.5" fill="#f4b648" filter="url(#a1gl)"/>
+ <text x="304" y="50" text-anchor="middle" font-size="13.5" fill="#ffd27a">手機直連衛星</text>
+ <!-- 地面物件 -->
+ <g transform="translate(60 210)"><path d="M-14 -2L14 -7" stroke="#dfe8f1" stroke-width="4" stroke-linecap="round"/><path d="M0 -4V4" stroke="#8ea3b8" stroke-width="2"/></g>
+ <g transform="translate(212 210)"><path d="M-12 -12q12 16 24 0" stroke="#dfe8f1" stroke-width="3" fill="none"/><path d="M0 -4V4M-6 4h12" stroke="#8ea3b8" stroke-width="2"/></g>
+ <rect x="305" y="196" width="12" height="20" rx="2.5" fill="#1b2a3b" stroke="#f4b648" stroke-width="1.4"/>
+ <!-- 標籤 -->
+ <text x="72" y="42" font-size="14.5" font-weight="700" fill="#ff9fd9">雷射</text>
+ <text x="231" y="60" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ff9fd9">雷射</text>
+ <text x="6" y="124" font-size="15.5" font-weight="700" fill="#9fe8ff">相位陣列</text>
+ <text x="6" y="142" font-size="13.5" fill="#c3d3e3">對用戶</text>
+ <text x="6" y="159" font-size="13.5" fill="#a9bdd0">很多道波束</text>
+ <text x="222" y="128" font-size="15.5" font-weight="700" fill="#9fe8ff">回傳天線</text>
+ <text x="222" y="146" font-size="13.5" fill="#c3d3e3">對地面站</text>
+ <text x="222" y="163" font-size="13.5" fill="#a9bdd0">窄波束</text>
+ <text x="222" y="180" font-size="12.5" fill="#a9bdd0">上一代碟形</text>
+ <text x="372" y="18" text-anchor="end" font-size="12" fill="#8ea3b8">示意</text>
+ <g font-size="13.5" fill="#c3d3e3" text-anchor="middle"><text x="60" y="240">你家的天線</text><text x="212" y="240">地面站</text><text x="311" y="240">手機</text></g>
+</svg>
+      <p class="sgtx">對用戶用平板相位陣列，靠晶片轉波束、不用轉動；對地面站用回傳天線，上一代是碟形。手機直連靠另一種衛星的專用天線，衛星之間用雷射。</p>
+      <details class="more"><summary>看細節</summary><ul>
       <li><b>對用戶：相位陣列。</b>平板上排滿小天線單元，SpaceX 自己設計的晶片調整每個單元的訊號，不用轉動天線，就能把波束指向各地的用戶。V3 一顆有 2,048 個下行波束，上一代 192 個；餵訊號給相位陣列的數據機晶片，處理量約是上一代的 64 倍。</li>
       <li><b>對地面站：回傳天線。</b>上一代是碟形。這類天線通常用波導把放大器的大功率送到饋入件，再由碟面聚成窄波束。</li>
       <li><b>手機直連：</b>直連衛星另外裝專用的相位陣列天線，像太空裡的基地台，收到的訊號再經雷射送到全球。</li></ul>
-      <div class="cap2">Starlink 沒公開衛星內部的線路怎麼排；上面的順序是照 NASA、歐洲太空總署說明太空船通訊的通用架構整理的示意。</div></div>
-    <div class="tcard"><h4>頻率越高，零件越難做</h4><ul>
+      </details></div>
+    <div class="tcard"><h4>頻率越高，零件越難做</h4>
+      <svg class="dg" viewBox="0 0 380 266" role="img" aria-label="示意：頻率越高波導截面越小；頻段越多要分開的頻道越多，濾波器越多">
+ <defs>
+  <radialGradient id="a2bg" cx="50%" cy="20%" r="90%"><stop offset="0" stop-color="#13324f"/><stop offset="1" stop-color="#050b16"/></radialGradient>
+  <linearGradient id="a2mt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8eef5"/><stop offset=".5" stop-color="#9fb0c2"/><stop offset="1" stop-color="#5f7489"/></linearGradient>
+  <radialGradient id="a2in" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#62d8ff" stop-opacity=".75"/><stop offset="1" stop-color="#0a1a2b"/></radialGradient>
+  <radialGradient id="a2ia" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#f4b648" stop-opacity=".8"/><stop offset="1" stop-color="#1a1408"/></radialGradient>
+  <filter id="a2gl" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ </defs>
+ <rect width="380" height="266" rx="14" fill="url(#a2bg)"/>
+ <text x="16" y="25" font-size="15" font-weight="700" fill="#fff">頻率越高，波導越細</text>
+ <text x="364" y="25" text-anchor="end" font-size="12.5" fill="#f4b648">V3 新加 V、W</text>
+ <g filter="url(#a2gl)">
+  <rect x="26" y="50" width="64" height="32" rx="3" fill="url(#a2mt)"/><rect x="32" y="55" width="52" height="22" rx="1.5" fill="url(#a2in)"/>
+  <rect x="128" y="55" width="44" height="22" rx="2" fill="url(#a2mt)"/><rect x="133" y="58.5" width="34" height="15" rx="1" fill="url(#a2ia)"/>
+  <rect x="209" y="59" width="28" height="14" rx="2" fill="url(#a2mt)"/><rect x="212" y="61.5" width="22" height="9" rx="1" fill="url(#a2in)"/>
+  <rect x="280" y="60.5" width="23" height="11" rx="1.5" fill="url(#a2mt)"/><rect x="282.5" y="62.5" width="18" height="7" rx="1" fill="url(#a2ia)"/>
+ </g>
+ <g text-anchor="middle"><text x="58" y="105" font-size="15.5" font-weight="700" fill="#9fe8ff">Ka</text><text x="150" y="105" font-size="15.5" font-weight="700" fill="#ffd27a">V</text><text x="223" y="105" font-size="15.5" font-weight="700" fill="#9fe8ff">E</text><text x="294" y="105" font-size="15.5" font-weight="700" fill="#ffd27a">W</text>
+ <g font-size="12.5" fill="#a9bdd0"><text x="300" y="122">約 100 GHz</text></g></g>
+ <path d="M26 135H340" stroke="#62d8ff" stroke-opacity=".45" stroke-width="1.5"/><path d="M342 135l-8-4.5v9z" fill="#62d8ff" fill-opacity=".7"/>
+ <text x="16" y="153" font-size="13.5" fill="#8ea3b8">頻率越高，截面越小（比例示意）</text>
+ <path d="M10 165H370" stroke="#8ea3b8" stroke-opacity=".2"/>
+ <text x="16" y="186" font-size="15" font-weight="700" fill="#fff">V3 回傳頻段 2 → 4 個</text>
+ <text x="16" y="205" font-size="12.5" fill="#f4b648">V3 高頻酬載模組每台的昇達科元件 8 → 30 顆（估）</text>
+ <g>
+  <g filter="url(#a2gl)" stroke-width="1.3"><rect x="34" y="214" width="46" height="24" rx="6" fill="#173a55" stroke="#62d8ff"/><rect x="96" y="214" width="46" height="24" rx="6" fill="#173a55" stroke="#62d8ff"/><rect x="194" y="214" width="40" height="24" rx="6" fill="#173a55" stroke="#62d8ff"/><rect x="238" y="214" width="40" height="24" rx="6" fill="#173a55" stroke="#62d8ff"/><rect x="282" y="214" width="40" height="24" rx="6" fill="#2a2410" stroke="#f4b648"/><rect x="326" y="214" width="40" height="24" rx="6" fill="#2a2410" stroke="#f4b648"/></g>
+  <g font-size="14" font-weight="700" text-anchor="middle"><text x="57" y="231" fill="#9fe8ff">Ka</text><text x="119" y="231" fill="#9fe8ff">E</text><text x="214" y="231" fill="#9fe8ff">Ka</text><text x="258" y="231" fill="#9fe8ff">E</text><text x="302" y="231" fill="#ffd27a">V</text><text x="346" y="231" fill="#ffd27a">W</text></g>
+  <g font-size="13.5" fill="#c3d3e3" text-anchor="middle"><text x="88" y="258">上一代 2 個頻段</text><text x="280" y="258">V3 4 個頻段</text></g>
+ </g>
+</svg>
+      <p class="sgtx">頻率越高的頻段，可用頻寬越寬、能塞越多資料；一般電線在這種頻率損耗大，路長、功率大的地方多半改走波導，頻率越高管子越細。毫米波的濾波器，常就是一段特別加工的波導。</p>
+      <details class="more"><summary>看細節</summary><ul>
       <li>頻率越高的頻段，可用的頻寬越寬，一次能塞的資料越多。V3 回傳加進 V、W 頻段，W 頻段在 100 GHz 上下。</li>
       <li>一般電線在這種頻率損耗很大，路長一點、功率大一點的地方多半改走波導；波導的寬度要跟波長差不多，頻率越高，管子越細、加工越要精準。</li>
       <li>波導封住一段，會在特定頻率共振；把幾段這樣的空腔串起來，就能只放行某個頻率。所以毫米波的濾波器本身常就是一段特別加工的波導，叫波導濾波器。</li></ul>
-      <div class="cap2">傳統衛星是每個頻道各接一個濾波器，頻道越多、濾波器越多。V3 回傳從 2 個頻段變 4 個（Starlink 公布）；券商估 V3 高頻酬載模組每台用的昇達科元件，從 8 顆增加到 30 顆。</div></div>
-    <div class="tcard"><h4>V3 的容量從哪裡來</h4><ul>
+      <div class="cap2">傳統衛星是每個頻道各接一個濾波器，頻道越多、濾波器越多。V3 回傳從 2 個頻段變 4 個；V3 高頻酬載模組每台用的昇達科元件，估從 8 顆增加到 30 顆。</div></details></div>
+    <div class="tcard"><h4>V3 的容量從哪裡來</h4>
+      <svg class="dg" viewBox="0 0 380 252" role="img" aria-label="V3 跟上一代 V2 Mini 比：下行約 10 倍、上行約 22 倍、電波回傳 8 倍多、回傳上行頻寬 4.3 倍、雷射 3 個變 6 個">
+ <defs>
+  <radialGradient id="a3bg" cx="30%" cy="20%" r="95%"><stop offset="0" stop-color="#13324f"/><stop offset="1" stop-color="#050b16"/></radialGradient>
+  <linearGradient id="a3br" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1b6f96"/><stop offset="1" stop-color="#62d8ff"/></linearGradient>
+  <filter id="a3gl" x="-20%" y="-80%" width="140%" height="260%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ </defs>
+ <rect width="380" height="252" rx="14" fill="url(#a3bg)"/>
+ <text x="16" y="25" font-size="15" font-weight="700" fill="#fff">V3 比上一代 V2 Mini 多幾倍</text>
+ <rect x="16" y="36" width="9" height="9" rx="2" fill="#9aabbd"/><text x="30" y="45" font-size="12.5" fill="#a9bdd0">灰色＝V2 Mini（1 倍）</text>
+ <rect x="232" y="36" width="22" height="9" rx="3" fill="url(#a3br)"/><text x="259" y="45" font-size="12.5" fill="#a9bdd0">V3（設計值）</text>
+ <text x="16" y="82" font-size="15" font-weight="700" fill="#eaf2fb">下行</text><text x="16" y="98" font-size="12.5" fill="#8ea3b8">V3 1 Tbps</text><rect x="150" y="78" width="75.0" height="12" rx="3" fill="url(#a3br)" filter="url(#a3gl)"/><rect x="150" y="78" width="7.5" height="12" rx="3" fill="#9aabbd"/><text x="233.0" y="89" font-size="14" font-weight="700" fill="#9fe8ff">約 10 倍</text>
+ <text x="16" y="117" font-size="15" font-weight="700" fill="#eaf2fb">上行</text><text x="16" y="133" font-size="12.5" fill="#8ea3b8">V3 160 Gbps</text><rect x="150" y="113" width="165.0" height="12" rx="3" fill="url(#a3br)" filter="url(#a3gl)"/><rect x="150" y="113" width="7.5" height="12" rx="3" fill="#9aabbd"/><text x="323.0" y="124" font-size="14" font-weight="700" fill="#9fe8ff">約 22 倍</text>
+ <text x="16" y="152" font-size="15" font-weight="700" fill="#eaf2fb">電波回傳</text><text x="16" y="168" font-size="12.5" fill="#8ea3b8">V3 1.2 Tbps</text><rect x="150" y="148" width="60.0" height="12" rx="3" fill="url(#a3br)" filter="url(#a3gl)"/><rect x="150" y="148" width="7.5" height="12" rx="3" fill="#9aabbd"/><text x="218.0" y="159" font-size="14" font-weight="700" fill="#9fe8ff">8 倍多</text>
+ <text x="16" y="187" font-size="15" font-weight="700" fill="#eaf2fb">回傳上行頻寬</text><text x="16" y="203" font-size="12.5" fill="#8ea3b8">V3 60 GHz（含偏振）</text><rect x="150" y="183" width="32.2" height="12" rx="3" fill="url(#a3br)" filter="url(#a3gl)"/><rect x="150" y="183" width="7.5" height="12" rx="3" fill="#9aabbd"/><text x="190.2" y="194" font-size="14" font-weight="700" fill="#9fe8ff">4.3 倍</text>
+ <text x="16" y="222" font-size="15" font-weight="700" fill="#eaf2fb">雷射</text><text x="16" y="238" font-size="12.5" fill="#8ea3b8">V3 6 個 × 400 Gbps</text><rect x="150" y="218" width="15.0" height="12" rx="3" fill="url(#a3br)" filter="url(#a3gl)"/><rect x="150" y="218" width="7.5" height="12" rx="3" fill="#9aabbd"/><text x="173.0" y="229" font-size="14" font-weight="700" fill="#9fe8ff">3 → 6 個</text>
+</svg>
+      <p class="sgtx">跟上一代 V2 Mini 比，V3 下行約 10 倍、上行約 22 倍；對地面的電波回傳和衛星之間的雷射兩條路也都加寬。</p>
+      <details class="more"><summary>看細節</summary><ul>
       <li>下行 1 Tbps、上行 160 Gbps，分別是上一代的約 10 倍、22 倍。</li>
       <li>回傳上行可用的頻譜 60 GHz（頻率和偏振合計），是上一代的 4.3 倍。</li>
       <li>電波回傳 1.2 Tbps、6 個雷射，上下地面和天上接力都有更寬的路。</li></ul>
-      <div class="cap2">都是 Starlink 公布的設計值。V3 的回傳天線是什麼形狀，官方沒說。</div></div>
+      <div class="cap2">都是設計值；V3 的回傳天線形狀沒公布。</div></details></div>
   </div>
 
   <h3 class="th-h lz"><i></i>雷射那條路：衛星把資料傳給隔壁的衛星</h3>
   <p class="th-hs">星間雷射多半用看不見的近紅外光，常見約 1550 奈米，跟地面光纖網路同一個波段（Starlink 沒公布自己用哪個波長）。終端裡走的是光纖、光放大器和鏡片，衛星之間走真空，用不到電波那套金屬波導。</p>
   <div class="hp lz" id="slz"></div>
+  <div class="th-g dgs sgbr">
+    <div class="tcard lz"><h4>接下來：雷射變成太空運算的網路</h4>
+      <svg class="dg" viewBox="0 0 380 252" role="img" aria-label="示意：地面 AI 資料中心的機櫃之間靠光模組和交換器串起來；太空運算衛星之間靠雷射串起來，可以想成同一件事">
+ <defs>
+  <radialGradient id="a4bg" cx="50%" cy="45%" r="85%"><stop offset="0" stop-color="#2a1640"/><stop offset=".55" stop-color="#0e1428"/><stop offset="1" stop-color="#050b16"/></radialGradient>
+  <linearGradient id="a4rk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a4a6b"/><stop offset="1" stop-color="#132538"/></linearGradient>
+  <linearGradient id="a4bd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef4fa"/><stop offset="1" stop-color="#8296aa"/></linearGradient>
+  <linearGradient id="a4so" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3561a6"/><stop offset="1" stop-color="#142a52"/></linearGradient>
+  <filter id="a4gl" x="-50%" y="-80%" width="200%" height="260%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ </defs>
+ <rect width="380" height="252" rx="14" fill="url(#a4bg)"/>
+ <text x="16" y="25" font-size="15" font-weight="700" fill="#fff">地面 AI 資料中心</text>
+ <g filter="url(#a4gl)" stroke="#62d8ff" stroke-width="2.2"><path class="pl" d="M70 62H104M128 62H150M232 62H254M278 62H312" stroke-dasharray="6 5"/></g>
+ <g fill="url(#a4rk)" stroke="#62d8ff" stroke-opacity=".7"><rect x="16" y="40" width="54" height="44" rx="4"/><rect x="150" y="44" width="82" height="36" rx="4"/><rect x="312" y="40" width="54" height="44" rx="4"/></g>
+ <g fill="#62d8ff" opacity=".8"><rect x="24" y="48" width="38" height="5" rx="1"/><rect x="24" y="58" width="38" height="5" rx="1"/><rect x="24" y="68" width="38" height="5" rx="1"/><rect x="320" y="48" width="38" height="5" rx="1"/><rect x="320" y="58" width="38" height="5" rx="1"/><rect x="320" y="68" width="38" height="5" rx="1"/></g>
+ <g fill="#9fe8ff"><circle cx="164" cy="62" r="3"/><circle cx="178" cy="62" r="3"/><circle cx="192" cy="62" r="3"/><circle cx="206" cy="62" r="3"/><circle cx="220" cy="62" r="3"/></g>
+ <g fill="#f4b648" filter="url(#a4gl)"><rect x="104" y="56" width="24" height="12" rx="2"/><rect x="254" y="56" width="24" height="12" rx="2"/></g>
+ <g font-size="13" fill="#c3d3e3" text-anchor="middle"><text x="43" y="102">GPU 機櫃</text><text x="116" y="102">光模組</text><text x="191" y="102">交換器</text><text x="266" y="102">光模組</text><text x="339" y="102">GPU 機櫃</text></g>
+ <path d="M16 124H364" stroke="#8ea3b8" stroke-opacity=".25" stroke-dasharray="3 5"/>
+ <rect x="112" y="114" width="156" height="20" rx="10" fill="#0b1426" stroke="#ff6ec7" stroke-opacity=".55"/>
+ <text x="190" y="128" text-anchor="middle" font-size="12.5" fill="#ffb3e1">可以想成同一件事</text>
+ <text x="16" y="158" font-size="15" font-weight="700" fill="#fff">太空運算衛星</text>
+ <g filter="url(#a4gl)" stroke="#ff6ec7" stroke-width="2.4" fill="none"><path class="pl" d="M86 192H150M230 192H294" stroke-dasharray="8 5"/></g>
+ <g>
+  <g transform="translate(50 192)"><rect x="-36" y="-5" width="20" height="10" fill="url(#a4so)" stroke="#5b85c4" stroke-width=".6"/><rect x="-16" y="-10" width="32" height="20" rx="3" fill="url(#a4bd)"/><rect x="16" y="-5" width="20" height="10" fill="url(#a4so)" stroke="#5b85c4" stroke-width=".6"/></g>
+  <g transform="translate(190 192)"><rect x="-36" y="-5" width="20" height="10" fill="url(#a4so)" stroke="#5b85c4" stroke-width=".6"/><rect x="-16" y="-10" width="32" height="20" rx="3" fill="url(#a4bd)"/><rect x="16" y="-5" width="20" height="10" fill="url(#a4so)" stroke="#5b85c4" stroke-width=".6"/></g>
+  <g transform="translate(330 192)"><rect x="-36" y="-5" width="20" height="10" fill="url(#a4so)" stroke="#5b85c4" stroke-width=".6"/><rect x="-16" y="-10" width="32" height="20" rx="3" fill="url(#a4bd)"/><rect x="16" y="-5" width="20" height="10" fill="url(#a4so)" stroke="#5b85c4" stroke-width=".6"/></g>
+ </g>
+ <g font-size="13" text-anchor="middle"><text x="50" y="220" fill="#c3d3e3">運算衛星</text><text x="118" y="184" fill="#ffb3e1">雷射</text><text x="190" y="220" fill="#c3d3e3">運算衛星</text><text x="262" y="184" fill="#ffb3e1">雷射</text><text x="330" y="220" fill="#c3d3e3">運算衛星</text></g>
+ <text x="16" y="242" font-size="11.5" fill="#8ea3b8">Google 的設計：81 顆擠在半徑 1 公里內，相鄰約 100–200 公尺</text>
+</svg>
+      <p class="sgtx">衛星自己做運算時，衛星之間的雷射就是運算叢集的網路，可以想成地面 AI 資料中心裡，機櫃之間靠光模組和交換器串成一大群（scale out）。Google 的設計要每條鏈路約 10 Tbps 等級，比 Starlink V3 每條 400 Gbps 高得多，所以讓衛星貼近飛行；它的實驗台已做到單向 800 Gbps。</p>
+      <div class="sglk"><a href="#sg-mind">運算衛星更靠雷射</a><a href="#th-dc">太空資料中心怎麼散熱</a><a href="#nb-1m">100 萬顆運算衛星</a></div></div>
+  </div>
   <div class="th-g">
     <div class="tcard lz"><h4>雷射負責什麼</h4><ul>
       <li><b>海上：</b>船上的流量經雷射在天上繞到有陸地網路的地方再下來。</li>
       <li><b>手機直連：</b>直連衛星收到的語音、訊息，經雷射送到全球。</li>
-      <li><b>地面斷線：</b>光纖斷了、停電，衛星之間照樣接力。Starlink 舉過西班牙、葡萄牙大停電，以及阿拉斯加 Nome 海纜斷線時，用雷射繞到沒受影響的地面站的例子。</li>
-      <li>Starlink 說 V3 的雷射網，任兩點之間都有備援路徑。</li></ul></div>
+      <li><b>地面斷線：</b>光纖斷了、停電，衛星之間照樣接力。西班牙、葡萄牙大停電，以及阿拉斯加 Nome 海纜斷線時，衛星都靠雷射繞到沒受影響的地面站。</li>
+      <li>V3 的雷射網，任兩點之間都有備援路徑。</li></ul></div>
     <div class="tcard lz"><h4>雷射的限制</h4><ul>
       <li><b>要對得極準：</b>光束很細，指向偏差不到一度的一小部分，就可能完全打不中。</li>
       <li><b>怕雲：</b>雲裡的水氣會把雷射吃掉，有雲時就傳不了，地面站得蓋在少雲的地方或換站接。Starlink 對用戶和地面站用的是電波。</li>
-      <li><b>不用執照：</b>光的頻率目前沒有管制，電波頻率要向主管機關申請。</li></ul>
-      <div class="cap2">這三點出自 NASA 對雷射通訊的說明。</div></div>
-    <div class="tcard lz"><h4>運算衛星更靠雷射</h4><ul>
-      <li>SpaceX 的運算衛星 Starmind，美國主管機關的核准文件寫明：主要靠跟 Starlink 之間的雷射連線。</li>
+      <li><b>不用執照：</b>光的頻率目前沒有管制，電波頻率要向主管機關申請。</li></ul></div>
+    <div class="tcard lz" id="sg-mind"><h4>運算衛星更靠雷射</h4><ul>
+      <li>SpaceX 的運算衛星 Starmind，主要靠跟 Starlink 之間的雷射連線。</li>
       <li>電波只准拿來做備援與緊急的遙測、指令，雷射壞掉時才用。</li></ul>
       <div class="cap2">運算衛星自己不直接用電波對地面，一顆要配幾個雷射終端，SpaceX 還沒公布。</div></div>
   </div>
 
   <div class="th-tw"><h4>台股：兩條路上各站一段</h4>
-    <p><b>電波那條路</b>：穩懋代工相位陣列用的功率放大器與低雜訊放大器晶片；昇達科做濾波器、多工器、正交模態轉換器、波導元件，公司說衛星產品涵蓋 L 到 E 頻段，公司簡報把重點畫在衛星對地面站的回傳；衛星與天線用的電路板，華通做板子、台光電供板材。</p>
-    <p><b>雷射那條路</b>：萊德做光纖放大器裡的光纖被動元件，公司說雷射功率越大、放大器級數越多，用量跟著倍增；萊德說濾光片向統新、東典光電拿，用在終端哪個位置沒說。</p>
-    <p><b>還沒講清楚的</b>：昇達科被券商說切入「星間雷射用濾波器」，但公司官網列的全是微波元件，沒說這是光學還是電波用的零件。</p>
+    <p><b>電波那條路</b>：穩懋代工相位陣列用的功率放大器與低雜訊放大器晶片；昇達科做濾波器、多工器、正交模態轉換器、波導元件，衛星產品涵蓋 L 到 E 頻段，重點在衛星對地面站的回傳；衛星與天線用的電路板，華通做板子、台光電供板材。</p>
+    <p><b>雷射那條路</b>：萊德做光纖放大器裡的光纖被動元件，雷射功率越大、放大器級數越多，用量跟著倍增；萊德的濾光片向統新、東典光電拿。昇達科可能切入：星間鏈路產品已小量生產。</p>
     <div class="chips" data-codes="3105,3491,2313,2383,7717,6426" style="margin-top:10px"></div></div>
 </div></section>
 
@@ -666,7 +825,7 @@ main.paper :where(a,button,summary):focus-visible{outline-color:var(--teal)}
   <div class="th-g">
     <div class="tcard"><h4>一顆衛星要多少電</h4>
       <div class="hb2" id="spw"></div>
-      <div class="cap2">Starlink 的功率 SpaceX 沒公布：V2 Mini 是外部估算，V3 是券商說約兩倍。運算衛星三條是運算時的峰值功率，下一代是券商預期。其中 250 kW 那顆的太陽能板約 210 kW，要鋪 800 平方公尺上下，三個網球場大（推算）。</div></div>
+      <div class="cap2">Starlink 的功率沒公布：V2 Mini 與 V3（約兩倍）都是估計。運算衛星三條是運算時的峰值功率，下一代是預期值。其中 250 kW 那顆的太陽能板約 210 kW，要鋪 800 平方公尺上下，三個網球場大（推算）。</div></div>
     <div class="tcard"><h4>市場要放大幾倍</h4>
       <div class="hb2" id="smk"></div>
       <div class="cap2">刻度是對數，每長一截是十倍。斜紋是目標或申請，不是實績。</div></div>
@@ -677,12 +836,10 @@ main.paper :where(a,button,summary):focus-visible{outline-color:var(--teal)}
       <li>電池自己做，外面的廠商能賣的是設備與耗材，不是電池片（推論）。</li></ul>
       <div class="cap2">這筆訂單比 Singulus 2025 年全年營收（4,830 萬歐元）還大。確定的只有第一條線。</div></div>
   </div>
-  <h3 class="th-h">流傳的說法，查證之後</h3>
-  <div class="ck" id="sck"></div>
   <div class="th-tw"><h4>台股：還沒有一家有太空太陽能的實質營收</h4>
-    <p><b>出貨中</b>：全新的砷化鎵磊晶（公司把低軌衛星列在已量產的太陽能電池應用裡，券商說第三季開始專案出貨）、中美晶的太空用矽電池（記者轉述，小量）、統新的鍍膜代工（券商轉述），占各自營收都很小。統新另外做星間雷射通訊用的濾光片，那一塊算在衛星間通訊。</p>
-    <p><b>時程反覆</b>：宏捷科的砷化鎵太陽能電池。報導寫公司 8 月說專案推遲、2027 年回溫；9 月法說簡報改寫預計年底前開始量產；10 月報導寫客戶已下單、主要鎖定無人機，還沒有看到用在衛星。</p>
-    <p><b>洽詢中</b>：元晶。公司說有澳洲、歐洲、日本的衛星業者來接洽，今明兩年量都很小，2027 下半年才逐步上升。公司沒有提 SpaceX，「打進 SpaceX」只有法人與記者的說法。</p>
+    <p><b>出貨中</b>：全新的砷化鎵磊晶（低軌衛星是已量產的太陽能電池應用之一，第三季開始專案出貨）、中美晶的太空用矽電池（小量）、統新的鍍膜代工，占各自營收都很小。統新另外做星間雷射通訊用的濾光片，那一塊算在衛星間通訊。</p>
+    <p><b>時程反覆</b>：宏捷科的砷化鎵太陽能電池。8 月時專案推遲、預計 2027 年回溫；9 月改成預計年底前開始量產；10 月客戶已下單、主要鎖定無人機，還沒有看到用在衛星。</p>
+    <p><b>洽詢中</b>：元晶。有澳洲、歐洲、日本的衛星業者來接洽，今明兩年量都很小，2027 下半年才逐步上升；可能打進 SpaceX。</p>
     <p><b>只是被點名</b>：倉和（網版）、碩禾（銀漿）。倉和真正在成長的是美國地面太陽能電池廠的網版需求。</p>
     <div class="chips" data-codes="2455,5483,6426,8086,6443" style="margin-top:10px"></div></div>
 </div></section>
@@ -708,15 +865,15 @@ main.paper :where(a,button,summary):focus-visible{outline-color:var(--teal)}
     <div class="tcard"><h4>一平方公尺能丟多少熱</h4>
       <div class="hb"><span>0°C</span><i style="width:28%"></i><b>280 W</b><span>20°C</span><i style="width:38%"></i><b>380 W</b><span>60°C</span><i style="width:63%"></i><b>630 W</b><span>100°C</span><i style="width:99%"></i><b>990 W</b></div>
       <div class="cap2">單面、概算。比一台電暖器還少，所以功率一大，散熱板就得很大。</div></div>
-    <div class="tcard"><h4>太空資料中心是下一個難題</h4>
+    <div class="tcard" id="th-dc"><h4>太空資料中心是下一個難題</h4>
       <div class="hb"><span>太空站</span><i style="width:12%"></i><b>約 165</b><span>運算衛星</span><i style="width:99%"></i><b>約 1,400</b></div>
       <div class="cap2">每平方公尺散熱板要帶走的瓦數。SpaceX 規劃的運算衛星是國際太空站的八倍左右，單顆要 160 平方公尺的散熱器，還得用泵浦把冷卻液打過去。</div></div>
   </div>
   <div class="th-tw"><h4>台股：衛星本體的散熱件，證據還很少</h4>
     <p>雙鴻：衛星密閉艙內用的散熱模組樣品完成、測試認證中，還沒有營收；另在開發太空用的封閉式冷媒循環。</p>
-    <p>奇鋐：開發低溫熱管與熱輻射板，對象是太空資料中心；公司 4 月說量產還要兩三年，11 月券商轉述仍在樣品測試。</p>
-    <p>乙盛：主要出貨是地面終端的上蓋、下蓋與散熱片，靠空氣散熱。公司 11 月法說說衛星本體也有部分零組件由它供應、已有營收但量不大；哪些是散熱件沒有拆開。</p>
-    <p>昆桐：做衛星本體的金屬結構件，公司說應用包含熱控，沒有單獨的數字。</p>
+    <p>奇鋐：開發低溫熱管與熱輻射板，對象是太空資料中心；4 月時量產預計還要兩三年，11 月仍在樣品測試。</p>
+    <p>乙盛：主要出貨是地面終端的上蓋、下蓋與散熱片，靠空氣散熱。衛星本體也有部分零組件由它供應、已有營收但量不大；哪些是散熱件沒有拆開。</p>
+    <p>昆桐：做衛星本體的金屬結構件，應用包含熱控，沒有單獨的數字。</p>
     <p>聯德：出貨的是地面終端的散熱片，跟太空散熱是兩回事。</p>
     <div class="chips" data-codes="3324,3017,7965,5243,4912" style="margin-top:10px"></div></div>
 </div></section>
@@ -799,7 +956,7 @@ main.paper :where(a,button,summary):focus-visible{outline-color:var(--teal)}
     <div><b class="num">129,988</b><span>SpaceX 兩份申請相加（29,988＋100,000），不是核准數。</span></div>
     <div><b class="num">12,879</b><span>Amazon 三份申請相加（3,236＋4,538＋5,105）。</span></div>
     <div><b class="num">19.3 萬、33.7 萬</b><span>中國、盧安達向國際電信聯盟一次申報的顆數，是佔頻譜的位子，不代表訂單。</span></div>
-    <div><b class="num">100 萬</b><span>SpaceX 運算衛星星座的核准上限（2026 年 11 月）。第一顆期限 2033 年、2040 年前要全部發完，不是訂單。</span></div>
+    <div id="nb-1m"><b class="num">100 萬</b><span>SpaceX 運算衛星星座的核准上限（2026 年 11 月）。第一顆期限 2033 年、2040 年前要全部發完，不是訂單。</span></div>
   </div>
   <div class="inline" data-chips="o1">台股的營運與檢測：</div>
   <h3 class="sec">接下來幾年</h3>
@@ -808,7 +965,7 @@ main.paper :where(a,button,summary):focus-visible{outline-color:var(--teal)}
     <div><b>2026 年 11 月</b>Starship 再送 26 顆 V3，上面那一節第一次從軌道飛回、被發射塔接住</div>
     <div><b>2026 年 11 月</b>Vulcan 第一次幫 Amazon 發射失敗，40 顆全損</div>
     <div class="f"><b>2026 年底到 2027 年</b>V3 爬到工作軌道、開始服務；Amazon Leo 開始商轉</div>
-    <div class="f"><b>2027 上半年</b>V3 累計上看 1,000 顆（券商估）</div>
+    <div class="f"><b>2027 上半年</b>V3 累計上看 1,000 顆（估）</div>
     <div class="f"><b>2027 年</b>V3 與第二代直連衛星大量部署；地面站改版；終端內建小型基地台</div>
     <div class="f"><b>2028 年初</b>美國手機直連擴大服務</div>
     <div class="f"><b>2028 年 3 月</b>Amazon 最晚在這時恢復頻譜優先權（累計 1,616 顆可提前）</div>
@@ -826,12 +983,12 @@ main.paper :where(a,button,summary):focus-visible{outline-color:var(--teal)}
     <div class="cap"><span style="display:inline-block;width:12px;height:12px;border-radius:50%;border:3px solid var(--amber);vertical-align:-2px;margin-right:4px"></span>在這個零件的市占　<span style="display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--teal);vertical-align:-2px;margin:0 4px 0 12px"></span>這塊業務占自己營收</div>
   </div>
   <div class="flt" id="flt"></div>
-  <div class="rk-key"><span><i style="background:var(--teal)"></i>公司、券商或報導給的數字</span><span><i style="background:repeating-linear-gradient(135deg,var(--teal) 0 5px,#69a9bb 5px 9px)"></i>公司沒揭露，推算</span><span>├─┤ 各方估計的範圍</span><span><i style="background:repeating-linear-gradient(135deg,var(--teal) 0 5px,#69a9bb 5px 9px);opacity:.45"></i>公司沒拆出衛星的範圍；照推算值分組，組名不代表公司數字</span></div>
+  <div class="rk-key"><span><i style="background:var(--teal)"></i>有公布或估計的數字</span><span><i style="background:repeating-linear-gradient(135deg,var(--teal) 0 5px,#69a9bb 5px 9px)"></i>沒揭露，推算</span><span>├─┤ 估計範圍</span><span><i style="background:repeating-linear-gradient(135deg,var(--teal) 0 5px,#69a9bb 5px 9px);opacity:.45"></i>衛星沒拆出的範圍；照推算值分組，組名不是公布的數字</span></div>
   <div id="rk"></div>
   <details class="fold"><summary>有衛星題材、但找不到出貨證據的公司</summary>
-    <p><b>被歸進衛星概念，查不到衛星出貨：</b>聯亞、IET-KY、環宇-KY（只有券商在射頻代工的應用欄寫到衛星航太，公司沒提）、立積、訊芯-KY、台星科、京元電、華邦電、群聯（報導說太空級固態硬碟用在 NASA 探測任務與太空站，不是低軌星系）、光聖、亞光、先進光、今國光、金居（2026 年 3 月報導寫它的銅箔獲 SpaceX 指定採用，這句是記者敘述、不是董事長原話；公司 11 月法說簡報把衛星、閘道站、用戶終端列為銅箔應用，沒點名 SpaceX，也沒有出貨或營收數字）、臻鼎-KY、欣興、高技、定穎投控、博智、千附精密、晟田、寶一、駐龍、長榮航太、雷虎、茂迪、聯合再生、倉和、碩禾、國碩、台達電、佳世達、中磊、正文、明泰、神準、建漢、仲琦、瑞昱、雍智、笙科、良維、建舜電。</p>
-    <p><b>有過衛星相關出貨，但量極小或已經停了：</b>漢翔（報導說協助福衛八號的碳纖結構件）、康舒（2021 年供過 Starlink 第一代家用終端的電源，近年查不到新訂單）。</p>
-    <p><b>跟著太空題材上漲，業務不在衛星：</b>環球晶、台勝科、合晶、嘉晶（矽晶圓）；華星光、聯鈞、波若威、前鼎（光通訊，做的是資料中心；有文章把華星光、聯鈞跟光聖列進光通訊與星間鏈路族群，公司沒講過衛星出貨）；廣達、緯創、和碩（法人認為接的是 SpaceX 的算力機櫃，不是衛星；公司都沒有證實）；群翊（報導說封裝設備裝進 SpaceX 封裝衛星晶片的新廠，是設備、不是衛星零件）。</p>
+    <p><b>被歸進衛星概念，沒有公布衛星出貨：</b>聯亞、IET-KY、環宇-KY、立積、訊芯-KY、台星科、京元電、華邦電、群聯（太空級固態硬碟用在 NASA 探測任務與太空站，不是低軌星系）、光聖、亞光、先進光、今國光、金居（銅箔應用含衛星、閘道站、用戶終端，可能獲 SpaceX 指定採用；沒有出貨或營收數字）、臻鼎-KY、欣興、高技、定穎投控、博智、千附精密、晟田、寶一、駐龍、長榮航太、雷虎、茂迪、聯合再生、倉和、碩禾、國碩、台達電、佳世達、中磊、正文、明泰、神準、建漢、仲琦、瑞昱、雍智、笙科、良維、建舜電。</p>
+    <p><b>有過衛星相關出貨，但量極小或已經停了：</b>漢翔（協助福衛八號的碳纖結構件）、康舒（2021 年供過 Starlink 第一代家用終端的電源，近年沒有公布新訂單）。</p>
+    <p><b>跟著太空題材上漲，業務不在衛星：</b>環球晶、台勝科、合晶、嘉晶（矽晶圓）；華星光、聯鈞、波若威、前鼎（光通訊，做的是資料中心，沒有公布衛星出貨）；廣達、緯創、和碩（可能接 SpaceX 的算力機櫃，不是衛星）；群翊（封裝設備裝進 SpaceX 封裝衛星晶片的新廠，是設備、不是衛星零件）。</p>
     <p><b>還沒上市櫃的台灣衛星公司：</b>創未來（相位陣列終端、立方衛星）、芳興（立方衛星）、星相（相位陣列晶片）、濰元（地面天線模組）、円通（通訊酬載基頻模組）、正于微波與川升（天線與量測）、晉陞太空（火箭）、亞旭（終端組裝）。</p>
   </details>
 </div></section>
@@ -866,8 +1023,8 @@ const GTAG={sky:'天',gnd:'地',d2c:'機',lau:'射',ops:'營',geo:'傳'};
 const ST=[
  {id:'hero',nav:'開場',cam:{t:[0,2.5,0],az:1.02,pol:1.4,r:17.5},ox:-.19,my:-.2},
  {id:'net',nav:'總覽',eye:'總覽',t:'一張接在天上的網',d:'用戶的天線把資料往上送，衛星之間用雷射接力，最後由閘道站接進光纖。回程走同一條路的反方向。',keys:1,cam:{t:[1.5,-6.5,1],az:1.2,pol:1.5,r:46},ox:.15,my:.16},
- {id:'s1',seg:'s1',eye:'天空端',d:'整面天線由上千個小單元組成，用電子方式把波束打到地面，不用轉動。每個單元後面都要一組放大器晶片。',k:'4–5 倍',ks:'新一代每顆衛星的射頻晶片，約 7,500 顆 → 3.3 萬顆',cam:{t:[0,-.2,0],az:1.05,pol:2.5,r:7.2},an:[0,-.2,0],ox:.16,my:.17},
- {id:'s2',seg:'s2',eye:'天空端',d:'衛星對閘道站的回傳走更高的頻段。放大器出來的訊號先經濾波器挑出各自的頻道，再沿著波導送到天線發出去；收訊號時倒過來。',k:'8 → 30 顆',ks:'券商估：V3 高頻酬載模組每台用的元件',cam:{t:[2.3,-.5,.1],az:.35,pol:1.95,r:4.4},an:[2.3,-.55,.7],ox:.16,my:.17},
+ {id:'s1',seg:'s1',eye:'天空端',d:'整面天線由上千個小單元組成，用電子方式把波束打到地面，不用轉動。每個單元後面通常接一組放大器晶片。',k:'4–5 倍',ks:'寬頻衛星 V2 Mini → V3，每顆的射頻放大器晶片約 7,500 → 3.3 萬顆（估）',cam:{t:[0,-.2,0],az:1.05,pol:2.5,r:7.2},an:[0,-.2,0],ox:.16,my:.17},
+ {id:'s2',seg:'s2',eye:'天空端',d:'衛星對閘道站的回傳走更高的頻段。放大器出來的訊號先經濾波器挑出各自的頻道，再沿著波導送到天線發出去；收訊號時倒過來。',k:'8 → 30 顆',ks:'V3 高頻酬載模組每台用的元件（估）',cam:{t:[2.3,-.5,.1],az:.35,pol:1.95,r:4.4},an:[2.3,-.55,.7],ox:.16,my:.17},
  {id:'s3',seg:'s3',eye:'天空端',d:'衛星之間用雷射直接傳資料，不佔無線電頻譜。海上、沙漠沒有地面站，也能一顆接一顆送回去。',k:'3 → 6 個',ks:'每顆 Starlink 衛星的雷射終端：現役 3 個、單條最高 200 Gbps；新一代 V3 6 個、單條 400 Gbps',cam:{t:[1.5,.35,.9],az:1.05,pol:1.22,r:4.2},an:[1.75,.34,1.05],ox:.16,my:.17},
  {id:'s4',seg:'s4',eye:'天空端',d:'天線、射頻、運算都做在電路板上。要耐真空與冷熱循環，層數與材料等級一路往上。',k:'約 2 倍',ks:'新一代單顆電路板價值；手機直連衛星再加四到五成',e:1,cam:{t:[0,-.6,0],az:1.2,pol:2.12,r:8},an:[.9,-.55,.9],ox:.16,my:.17},
  {id:'s5',seg:'s5',eye:'天空端',d:'撐住所有零件的骨架與外殼。衛星越做越大，加工精度與公差的要求跟著提高。',k:'800 → 1,800 kg',ks:'單顆衛星重量',e:.6,extra:['s9'],cam:{t:[0,-.2,0],az:2.05,pol:1.38,r:8},an:[-1.6,.05,1.3],ox:.16,my:.17},
@@ -876,7 +1033,7 @@ const ST=[
  {id:'s8',seg:'s8',eye:'天空端',d:'離子推進器把氣體電離後噴出，負責升軌、避碰與退役。氣瓶已有台廠出貨；散熱還在送樣。',cam:{t:[-2.2,.2,-.3],az:-1.9,pol:1.28,r:6.2},an:[-2.3,0,0],ox:.16,my:.17},
  {id:'ut',nav:'地面端',eye:'地面端',t:'用戶終端',d:'一戶一台的碟型天線加路由器。量大、價格壓得低，是台廠衛星營收的大宗。',blocks:['u1','u2','u3','u5','u4'],e2:1,cam:{t:[3.3,-13.7,2],az:1.15,pol:1.4,r:6.6},ox:.17,my:.17},
  {id:'gw',eye:'地面端',t:'閘道站',d:'把衛星流量接進光纖的地面站。單顆衛星容量變大後，回傳改用更高的頻段，設備跟著升級。',blocks:['g1','g2'],cam:{t:[-7,-13.6,-3],az:1.75,pol:1.42,r:9.5},ox:.17,my:.17},
- {id:'d2c',nav:'手機直連',eye:'手機直連',t:'不換手機也能連衛星',d:'手機天線小、功率低，所以把難題丟給衛星：裝一面超大的天線，用電信商的低頻段直接跟一般手機通訊。',k:'2,600 → 15,000 顆',ks:'直連衛星的射頻晶片，第一代到第二代',blocks:['d1','d2'],cam:{t:[10.4,-10.3,5.7],az:1.0,pol:1.52,r:20},ox:.17,my:.2},
+ {id:'d2c',nav:'手機直連',eye:'手機直連',t:'不換手機也能連衛星',d:'手機天線小、功率低，所以把難題丟給衛星：裝一面超大的天線，用電信商的低頻段直接跟一般手機通訊。',k:'2,600 → 15,000 顆',ks:'直連衛星 Mobile V1 → V2，每顆的射頻晶片（估）',blocks:['d1','d2'],cam:{t:[10.4,-10.3,5.7],az:1.0,pol:1.52,r:20},ox:.17,my:.2},
  {id:'mesh',nav:'前沿技術',eye:'前沿技術',t:'雷射把整個星系織成一張網',seg:'s3',d:'每顆衛星帶三個雷射終端（新一代 V3 增加到六個），跟前後左右的鄰居互連。資料可以在天上轉好幾手，再找一個方便的閘道站落地。',k:'24,000 個以上',ks:'Starlink 在軌的雷射終端；V3 單條鏈路 400 Gbps',cam:{t:[0,-200,0],az:1.25,pol:1.12,r:1010},ox:.17,my:.2},
 ];
 // 第三版（Blender 模型）的鏡位：cam、an（標記圈位置）、e／e2（拆解）、ox／my／dy（讓開卡片）。文字仍以上面的 ST 為準
@@ -904,7 +1061,7 @@ const MOB=()=>innerWidth<=700;
 function chipsOf(seg,max){
   const cos=CO.filter(c=>c.seg.includes(seg)).sort((a,b)=>b.p-a.p);
   const show=max?cos.slice(0,max):cos;
-  return show.map(c=>`<button class="chip${c.st==='dev'?' z':''}" data-go="${c.c}">${c.n}<b>${c.st==='dev'?'未量產':pctTxt(c)}</b></button>`).join('')+(cos.length>show.length?`<span class="more">＋${cos.length-show.length} 家</span>`:'');
+  return show.map(c=>`<button class="chip${c.st==='dev'?' z':''}" data-go="${c.c}">${c.n}${c.mb&&c.mb.includes(seg)?'<i class="mbt">可能</i>':''}<b>${c.st==='dev'?'未量產':pctTxt(c)}</b></button>`).join('')+(cos.length>show.length?`<span class="more">＋${cos.length-show.length} 家</span>`:'');
 }
 function cardHTML(i,full){
   const s=ST[i]; if(i===0)return '';
@@ -1405,6 +1562,7 @@ requestAnimationFrame(frame);
     vleo:`<circle cx="160" cy="190" r="110" fill="#0c2a44" stroke="#4fb6e8" stroke-width="1.3"/><circle cx="160" cy="190" r="168" fill="none" stroke="#6f879e" stroke-width="1" stroke-dasharray="2 6"/><circle cx="160" cy="190" r="132" fill="none" stroke="#f4b648" stroke-width="1.4"/>`+sg(160,60,.9)+sg(96,40,.7)+`<path class="fl" d="M160 66 L160 82" stroke="#f4b648" stroke-width="2" stroke-dasharray="3 5" fill="none"/>`,
     dc:`<rect x="52" y="28" width="60" height="62" rx="2" fill="#2f6fd0" stroke="#8fc0ff" stroke-width=".8"/><path d="M72 28v62M92 28v62M52 49h60M52 70h60" stroke="#0b2046"/><rect x="208" y="28" width="60" height="62" rx="2" fill="#2f6fd0" stroke="#8fc0ff" stroke-width=".8"/><path d="M228 28v62M248 28v62M208 49h60M208 70h60" stroke="#0b2046"/><rect x="124" y="36" width="72" height="46" rx="5" fill="#1b2a3b" stroke="#9cc3e6"/><g fill="#4fe0b5">`+[0,1,2].map(r=>[0,1,2,3,4].map(c=>`<rect class="bk" style="animation-delay:${(r*5+c)*.13}s" x="${132+c*12}" y="${44+r*11}" width="7" height="5"/>`).join('')).join('')+`</g><path d="M112 59h12M196 59h12" stroke="#b5c4d4" stroke-width="2"/><rect x="136" y="88" width="48" height="22" rx="2" fill="#e8eef5" opacity=".85"/><path d="M142 88v22M152 88v22M162 88v22M172 88v22" stroke="#9fb0c2"/>`,
     rocket:ea+`<path d="M160 14 C172 30 174 52 172 84 H148 C146 52 148 30 160 14Z" fill="#dfe8f1"/><path d="M148 70 L136 92 H148Z M172 70 L184 92 H172Z" fill="#9fb0c2"/><circle cx="160" cy="44" r="5" fill="#2f6fd0"/><path class="bk" d="M152 86 L160 112 L168 86Z" fill="#f4b648"/><path class="fl" d="M214 96 C238 70 238 44 220 24" fill="none" stroke="#4fe0b5" stroke-width="2" stroke-dasharray="3 7"/><path d="M220 24 l-2 10 M220 24 l9 4" stroke="#4fe0b5" stroke-width="2" fill="none"/>`,
+    payload:`<g><path d="M24 6C29 12 30 20 30 30V96H18V30C18 20 19 12 24 6Z" fill="#e8eef5"/><path d="M18 84l-6 14h6zM30 84l6 14h-6z" fill="#9fb0c2"/><path d="M160 -2C168 6 170 16 170 26V100H150V26C150 16 152 6 160 -2Z" fill="#c9d4df"/><path d="M150 88l-8 14h8zM170 88l8 14h-8z" fill="#9fb0c2"/><rect x="40" y="40" width="7" height="7" rx="1.5" fill="#62d8ff" opacity=".9"/><rect x="50" y="40" width="7" height="7" rx="1.5" fill="#62d8ff" opacity=".9"/><rect x="60" y="40" width="7" height="7" rx="1.5" fill="#62d8ff" opacity=".9"/><rect x="70" y="40" width="7" height="7" rx="1.5" fill="#62d8ff" opacity=".9"/><rect x="80" y="40" width="7" height="7" rx="1.5" fill="#62d8ff" opacity=".9"/><rect x="90" y="40" width="7" height="7" rx="1.5" fill="#62d8ff" opacity=".9"/><rect x="100" y="40" width="7" height="7" rx="1.5" fill="#62d8ff" opacity=".9"/><rect x="110" y="40" width="7" height="7" rx="1.5" fill="#62d8ff" opacity=".9"/><rect x="120" y="40" width="7" height="7" rx="1.5" fill="#62d8ff" opacity=".9"/><rect x="40" y="50" width="7" height="7" rx="1.5" fill="#62d8ff" opacity=".9"/><rect x="50" y="50" width="7" height="7" rx="1.5" fill="#62d8ff" opacity=".9"/><rect x="60" y="50" width="7" height="7" rx="1.5" fill="#62d8ff" opacity=".9"/><rect x="70" y="50" width="7" height="7" rx="1.5" fill="#62d8ff" opacity=".9"/><rect x="80" y="50" width="7" height="7" rx="1.5" fill="#62d8ff" opacity=".9"/><rect x="90" y="50" width="7" height="7" rx="1.5" fill="#62d8ff" opacity=".9"/><rect x="100" y="50" width="7" height="7" rx="1.5" fill="#62d8ff" opacity=".9"/><rect x="110" y="50" width="7" height="7" rx="1.5" fill="#62d8ff" opacity=".9"/><rect x="120" y="50" width="7" height="7" rx="1.5" fill="#62d8ff" opacity=".9"/><rect x="40" y="60" width="7" height="7" rx="1.5" fill="#62d8ff" opacity=".9"/><rect x="50" y="60" width="7" height="7" rx="1.5" fill="#62d8ff" opacity=".9"/><rect x="60" y="60" width="7" height="7" rx="1.5" fill="#62d8ff" opacity=".9"/><rect x="70" y="60" width="7" height="7" rx="1.5" fill="#62d8ff" opacity=".9"/><rect x="80" y="60" width="7" height="7" rx="1.5" fill="#62d8ff" opacity=".9"/><rect x="90" y="60" width="7" height="7" rx="1.5" fill="#62d8ff" opacity=".9"/><rect x="100" y="60" width="7" height="7" rx="1.5" fill="#62d8ff" opacity=".9"/><rect x="110" y="60" width="7" height="7" rx="1.5" fill="#62d8ff" opacity=".9"/><rect x="120" y="60" width="7" height="7" rx="1.5" fill="#62d8ff" opacity=".9"/><rect x="182" y="12" width="9" height="9" rx="2" fill="#f4b648"/><rect x="194" y="12" width="9" height="9" rx="2" fill="#f4b648"/><rect x="206" y="12" width="9" height="9" rx="2" fill="#f4b648"/><rect x="218" y="12" width="9" height="9" rx="2" fill="#f4b648"/><rect x="230" y="12" width="9" height="9" rx="2" fill="#f4b648"/><rect x="242" y="12" width="9" height="9" rx="2" fill="#f4b648"/><rect x="254" y="12" width="9" height="9" rx="2" fill="#f4b648"/><rect x="266" y="12" width="9" height="9" rx="2" fill="#f4b648"/><rect x="278" y="12" width="9" height="9" rx="2" fill="#f4b648"/><rect x="290" y="12" width="9" height="9" rx="2" fill="#f4b648"/><rect x="182" y="24" width="9" height="9" rx="2" fill="#f4b648"/><rect x="194" y="24" width="9" height="9" rx="2" fill="#f4b648"/><rect x="206" y="24" width="9" height="9" rx="2" fill="#f4b648"/><rect x="218" y="24" width="9" height="9" rx="2" fill="#f4b648"/><rect x="230" y="24" width="9" height="9" rx="2" fill="#f4b648"/><rect x="242" y="24" width="9" height="9" rx="2" fill="#f4b648"/><rect x="254" y="24" width="9" height="9" rx="2" fill="#f4b648"/><rect x="266" y="24" width="9" height="9" rx="2" fill="#f4b648"/><rect x="278" y="24" width="9" height="9" rx="2" fill="#f4b648"/><rect x="290" y="24" width="9" height="9" rx="2" fill="#f4b648"/><rect x="182" y="36" width="9" height="9" rx="2" fill="#f4b648"/><rect x="194" y="36" width="9" height="9" rx="2" fill="#f4b648"/><rect x="206" y="36" width="9" height="9" rx="2" fill="#f4b648"/><rect x="218" y="36" width="9" height="9" rx="2" fill="#f4b648"/><rect x="230" y="36" width="9" height="9" rx="2" fill="#f4b648"/><rect x="242" y="36" width="9" height="9" rx="2" fill="#f4b648"/><rect x="254" y="36" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="266" y="36" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="278" y="36" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="290" y="36" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="182" y="48" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="194" y="48" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="206" y="48" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="218" y="48" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="230" y="48" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="242" y="48" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="254" y="48" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="266" y="48" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="278" y="48" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="290" y="48" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="182" y="60" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="194" y="60" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="206" y="60" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="218" y="60" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="230" y="60" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="242" y="60" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="254" y="60" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="266" y="60" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="278" y="60" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="290" y="60" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="182" y="72" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="194" y="72" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="206" y="72" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="218" y="72" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="230" y="72" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="242" y="72" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="254" y="72" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="266" y="72" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="278" y="72" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><rect x="290" y="72" width="9" height="9" rx="2" fill="none" stroke="#f4b648" stroke-opacity=".55"/><g style="font-family:var(--sans)" font-weight="700" font-size="13" text-anchor="middle"><text x="84" y="88" fill="#9fe8ff">約 27 顆</text><text x="241" y="98" fill="#ffd27a">最多 60 顆</text></g><g style="font-family:var(--sans)" font-size="11" text-anchor="middle" fill="#a9bdd0"><text x="24" y="114">Falcon 9</text><text x="84" y="104">V2 Mini</text><text x="160" y="114">Starship</text><text x="247" y="113">V3，目前一次 26 顆</text></g></g>`,
     term:ea+`<rect x="118" y="62" width="70" height="8" rx="3" fill="#e8eef5" transform="rotate(-14 153 66)"/><path d="M153 70 V108" stroke="#b5c4d4" stroke-width="3"/><path d="M140 110 H166" stroke="#b5c4d4" stroke-width="3" stroke-linecap="round"/>`+fl('M150 56 L176 6','#f4b648')+`<g fill="none" stroke="#4fe0b5" stroke-width="2" stroke-linecap="round"><path class="bk" d="M214 92 a14 14 0 0 1 20 0"/><path class="bk" style="animation-delay:.3s" d="M207 84 a24 24 0 0 1 34 0"/><path class="bk" style="animation-delay:.6s" d="M200 76 a34 34 0 0 1 48 0"/></g><circle cx="224" cy="100" r="3" fill="#4fe0b5"/>`,
     chip:`<rect x="124" y="28" width="72" height="62" rx="6" fill="#15191f" stroke="#9cc3e6"/><rect x="140" y="42" width="40" height="34" rx="3" fill="#143654" stroke="#62d8ff"/><g stroke="#d9a441" stroke-width="2">`+[0,1,2,3,4].map(i=>`<path d="M${134+i*13} 28v-10M${134+i*13} 90v10M124 ${36+i*11}h-10M196 ${36+i*11}h10"/>`).join('')+`</g><g stroke="#ff86ad" stroke-width="1.6" class="bk"><path d="M40 20 L112 46"/><path d="M36 60 L110 60"/><path d="M40 100 L112 74"/></g>`,
   };
@@ -1413,7 +1571,7 @@ requestAnimationFrame(frame);
   $('#ft').innerHTML=(typeof FT==='undefined'?[]:FT).map(f=>`<article class="fc${f.big?' big':''}"><svg viewBox="0 -4 320 128" preserveAspectRatio="xMidYMid meet" aria-hidden="true">${IC[f.ic]||''}</svg>
     <div class="mt">${[1,2,3,4].map(i=>`<i${i<=f.m?' class="on"':''}></i>`).join('')}<span>${ML[f.m]}</span></div><h3>${f.t}</h3><p>${f.d}</p>
     ${f.k?`<div class="fk"><b>${f.k}</b><span>${f.ks}</span></div>`:''}${f.nx?`<div class="fn"><em>下一步</em>${f.nx}</div>`:''}
-    ${f.no?`<div class="fno">${f.no}</div>`:''}${f.co&&f.co.length?`<div class="chips">${f.co.filter(c=>by[c]).map(c=>`<button class="chip${by[c].st==='dev'?' z':''}" data-go="${c}">${by[c].n}<b>${by[c].st==='dev'?'未量產':pctTxt(by[c])}</b></button>`).join('')}</div>`:''}</article>`).join('');
+    ${f.no?`<div class="fno">${f.no}</div>`:''}${f.co&&f.co.length?`<div class="chips">${f.co.filter(c=>by[c]).map(c=>`<button class="chip${by[c].st==='dev'?' z':''}" data-go="${c}">${by[c].n}${f.mb&&f.mb.includes(c)?'<i class="mbt">可能</i>':''}<b>${by[c].st==='dev'?'未量產':pctTxt(by[c])}</b></button>`).join('')}</div>`:''}</article>`).join('');
 })();
 
 /* ================= 衛星怎麼散熱 ================= */
@@ -1460,14 +1618,14 @@ requestAnimationFrame(frame);
   const RF=[
    {t:'數據機晶片',ic:'chip',d:'把要傳的資料變成電波訊號。2024 年改良的上一代，回傳天線由 SpaceX 自己設計的雙頻晶片 Doppio 驅動。'},
    {t:'功率放大器',ic:'amp',d:'把訊號放大，才送得到幾百到上千公里外的地面站。收訊號那端換成低雜訊放大器，把微弱的訊號放大，自己加進去的雜訊盡量少。回傳這段的放大器誰做，沒有公開。'},
-   {t:'濾波器、多工器',ic:'flt',d:'每個頻道只放行自己的頻率，再把幾個頻道合到同一條路上，互不干擾。',k:'8 → 30 顆',ks:'券商估 V3 高頻酬載模組每台用的昇達科元件',co:['3491']},
+   {t:'濾波器、多工器',ic:'flt',d:'每個頻道只放行自己的頻率，再把幾個頻道合到同一條路上，互不干擾。',k:'8 → 30 顆',ks:'V3 高頻酬載模組每台用的昇達科元件（估）',co:['3491']},
    {t:'波導',ic:'wg',d:'空心的金屬管。頻率高到幾十 GHz，一般電線損耗太大，改走波導損耗小，也扛得住大功率。',co:['3491']},
    {t:'饋入件',ic:'horn',d:'波導的出口，像喇叭一樣把電波噴向碟面。正交模態轉換器讓兩種偏振方向的電波共用同一個喇叭：發射時合進去，收訊號時分開。',co:['3491']},
    {t:'回傳天線',ic:'dish',d:'把電波聚成很窄的波束射向地面站。上一代是 Ka、E 雙頻碟形天線 3 面，V3 改成 Ka、E、V、W 四頻 4 面。',k:'1.2 Tbps',ks:'V3 一顆衛星的電波回傳容量，上一代的 8 倍多'},
   ];
   const LZ=[
    {t:'光數據機',ic:'om',d:'把資料變成光訊號。NASA 的實驗衛星，直接拿地面光纖網路的現成收發器來用。'},
-   {t:'光纖放大器',ic:'fa',d:'把雷射放大到瓦級才射得遠。萊德說功率越大，放大器要串越多級，裡面的光纖元件跟著變多。',k:'級數 × 元件數',ks:'萊德舉例：一級若用 3 個元件，兩級 6 個、三級 9 個',co:['7717']},
+   {t:'光纖放大器',ic:'fa',d:'把雷射放大到瓦級才射得遠。功率越大，放大器要串越多級，裡面的光纖元件跟著變多。',k:'級數 × 元件數',ks:'例如一級若用 3 個元件，兩級 6 個、三級 9 個',co:['7717']},
    {t:'望遠鏡',ic:'tel',d:'把光束放大成粗而平行的光再射出去，散開的角度就小；口徑越大散得越少，同樣距離下對方收到的光越強。'},
    {t:'指向與追蹤',ic:'pt',d:'先靠整顆衛星轉向或雲台對準大方向，再用快速擺動的小鏡子抵消抖動，把光點鎖在對方的望遠鏡上。'},
    {t:'對方接收',ic:'pd',d:'對方的望遠鏡把光收進來，光偵測器把光變回電訊號，再由光數據機解回資料。'},
@@ -1494,10 +1652,10 @@ const PL=[
  {n:'AST SpaceMobile',o:'手機直連',ap:['—'],ok:['248'],on:['12','另有 1 顆 2022 年的測試星'],bar:[12,248],mk:[124,'2030/8 要 124'],
   dl:'2030 年 8 月前 124 顆、2033 年 8 月前 248 顆',st:'與 AT&T、Verizon 試營運；台廠有廌家、事欣科、昇達科。',
   la:[['SpaceX','Falcon 9，4 次（含 2022 年的測試星）',4,0,0,'sx'],['印度 ISRO','LVM3，1 次',1,0,0],['Blue Origin','New Glenn，1 次，失敗',0,0,1]],
-  lx:['Blue Origin 那次（2026 年 4 月）把衛星送錯軌道、整顆報廢，火箭停飛到 2027 年初。','現在只能靠 SpaceX，一次裝 3 顆；SpaceX 自己也做手機直連，是它最直接的對手。','已運到發射場的 3 顆在等 SpaceX 排日期；再下一批 3 顆排 2027 年第一季初改搭 Blue Origin。','在軌目標：原本說 2026 年 45 到 60 顆，現在是 2027 年中約 45 顆。','公司說要自己做火箭 Blacklift，引擎向 Firefly 買，目標 2028 年底開始發射。']},
+  lx:['Blue Origin 那次（2026 年 4 月）把衛星送錯軌道、整顆報廢，火箭停飛到 2027 年初。','現在只能靠 SpaceX，一次裝 3 顆；SpaceX 自己也做手機直連，是它最直接的對手。','已運到發射場的 3 顆在等 SpaceX 排日期；再下一批 3 顆排 2027 年第一季初改搭 Blue Origin。','在軌目標：原本說 2026 年 45 到 60 顆，現在是 2027 年中約 45 顆。','要自己做火箭 Blacklift，引擎向 Firefly 買，目標 2028 年底開始發射。']},
  {n:'OneWeb',o:'Eutelsat',ap:['6,372','第二代，原申請 47,844'],ok:['720','第一代'],on:['654'],bar:[654,720],
   st:'第二代曾申請 47,844 顆，後來自己縮到 6,372。第一代已建置完成，做企業與政府；中華電是台灣代理。',
-  la:[['俄羅斯 Soyuz','13 次，2022 年中斷',13,0,0],['SpaceX','Falcon 9，5 次',5,0,0,'sx'],['印度 ISRO','LVM3，2 次',2,0,0],['歐洲火箭','Ariane 6、MaiaSpace，換代衛星用；公司沒公布次數，報導說約 12 次',0,12,0]],
+  la:[['俄羅斯 Soyuz','13 次，2022 年中斷',13,0,0],['SpaceX','Falcon 9，5 次',5,0,0,'sx'],['印度 ISRO','LVM3，2 次',2,0,0],['歐洲火箭','Ariane 6、MaiaSpace，換代衛星用；約 12 次（估）',0,12,0]],
   lx:['2022 年俄羅斯取消發射，36 顆衛星卡在哈薩克，改找 SpaceX 和印度補完。','換代衛星改用歐洲火箭，其中 MaiaSpace 的火箭還沒飛過。']},
  {n:'Telesat Lightspeed',o:'加拿大',ap:['—'],ok:['225','規劃；2026 年加拿大國防合約加碼'],on:['0'],bar:[0,225],
   st:'北極等高緯度地區 2028 年第一季底開始服務，全球延到 2028 年第二季底。',
@@ -1505,7 +1663,7 @@ const PL=[
   lx:['全部押在 SpaceX 一家，還沒發過。','前 2 顆測試星 2027 年中搭別人的 Falcon 9，第一批 15 顆量產星約 2027 年 9 月。']},
  {n:'國網、千帆',o:'中國',ap:['12,992','國網；千帆超過 1.5 萬（向國際電信聯盟申報）'],ok:['—','不公開'],on:['約 240','國網；千帆 274'],
   st:'國網向國際電信聯盟申報 12,992 顆、千帆超過 1.5 萬顆；在軌國網約 240、千帆 274。多數用中國自己的供應鏈；台廠裡萊德說中國衛星入軌也會帶來貢獻，沒有講客戶與金額。',
-  lt:'只用中國火箭，券商說以長征六號甲、長征八號甲為主',lx:['2025 年兩個星系合計發射 19 次；券商估全部建完約要 2,050 次。']},
+  lt:'只用中國火箭，以長征六號甲、長征八號甲為主',lx:['2025 年兩個星系合計發射 19 次；估全部建完約要 2,050 次。']},
 ];
 // 誰幫它發射：la＝[名稱, 說明, 已發射次數, 已簽還沒飛次數, 失敗次數, 'sx'＝SpaceX]；lt＝不畫點時的一句話；lx＝卡點
 const laP=([n,s,f,p,x,c])=>`<div class="la-p${c?' '+c:''}"><b>${n}</b><small>${s}</small><div class="la-d" role="img" aria-label="${n}：已發射 ${f} 次${x?`，失敗 ${x} 次`:''}${p?`，已簽約還沒飛 ${p} 次`:''}">${'<i></i>'.repeat(f)}${'<i class="x"></i>'.repeat(x)}${'<i class="o"></i>'.repeat(p)}</div></div>`;
@@ -1514,7 +1672,7 @@ const laHTML=p=>`<div class="cs-la"><h4>誰幫它發射</h4>${p.la?`<div class="
 const LB=[['SpaceX',170,'sx'],['中國',92,'cn'],['Rocket Lab',18],['Arianespace',7],['ULA',6],['印度',5],['Blue Origin',2]];
 $('#lb').innerHTML=LB.map(([n,v,c])=>`<span>${n}</span><span class="b"><i${c?` class="${c}"`:''} style="width:${(v/170*86).toFixed(1)}%"></i><em>${v}</em></span>`).join('');
 const RC=[
- {n:'SpaceX',o:'美國，馬斯克創辦',r:'Falcon 9；Starship 試飛中',t:17,tx:'約 17 公噸（回收時，券商估）',w:'Starlink、AST、Amazon、OneWeb、Telesat、美國國防星系',s:'2025 年發 170 次，自己也是最大的星系營運商。',c:'sx'},
+ {n:'SpaceX',o:'美國，馬斯克創辦',r:'Falcon 9；Starship 試飛中',t:17,tx:'約 17 公噸（回收時，估）',w:'Starlink、AST、Amazon、OneWeb、Telesat、美國國防星系',s:'2025 年發 170 次，自己也是最大的星系營運商。',c:'sx'},
  {n:'ULA',o:'美國，波音與洛克希德馬丁合資',r:'Atlas V 退役中；Vulcan',t:27.2,tx:'約 27 公噸',w:'Amazon',s:'Vulcan 飛 5 次：2 次固體助推器噴嘴出問題（衛星都有入軌）；2026 年 11 月第一節推力不足，40 顆 Amazon 衛星全損，調查中。'},
  {n:'Arianespace',o:'歐洲，總部在法國',r:'Ariane 6',t:21.6,tx:'約 22 公噸',w:'Amazon、OneWeb',s:'2025 年發 7 次。'},
  {n:'Blue Origin',o:'美國，貝佐斯的私人公司',r:'New Glenn',t:45,tx:'45 公噸',w:'Amazon（還沒飛）、AST（1 次，失敗）',s:'2026 年 4 月送錯軌道、5 月發射台爆炸，預計 2027 年初復飛。'},
@@ -1546,7 +1704,7 @@ $('#lev').innerHTML=LEV.map(([n,a,b,ta,tb])=>`<div class="nm">${n}</div><div cla
   const chip=c=>by[c]?`<button class="chip${by[c].st==='dev'?' z':''}" data-go="${c}">${by[c].n}<b>${by[c].st==='dev'?'未量產':pctTxt(by[c])}</b></button>`:'';
   // 三種電池：ef＝太空效率（畫條用的中間值，滿格 35%）
   const SC=[
-   {n:'砷化鎵多接面',tag:'傳統衛星的主流',ef:31,eft:'29.5–32%',efs:'剛做好時',c:'約 100 美元',cap:'約 2–10 MW',caps:'各方說法不一',d:'效率最高、最耐輻射，但貴，全世界一年做不了多少。原料鎵、鍺的供應受中國出口管制。'},
+   {n:'砷化鎵多接面',tag:'傳統衛星的主流',ef:31,eft:'29.5–32%',efs:'剛做好時',c:'約 100 美元',cap:'約 2–10 MW',caps:'估計範圍',d:'效率最高、最耐輻射，但貴，全世界一年做不了多少。原料鎵、鍺的供應受中國出口管制。'},
    {n:'矽',tag:'Starlink 已大量使用',on:1,ef:16.5,eft:'約 14–19%',efs:'公開的太空實測',c:'約 0.5 美元',cap:'GW 級',caps:'沿用地面產線',d:'SpaceX 沒公開用的是哪一種矽電池。HJT 是其中一種做法：製程溫度低，可以做得很薄、很輕。'},
    {n:'鈣鈦礦疊層',tag:'驗證中',q:1,ef:27.5,eft:'27.5%',efs:'實驗室小片',c:'未知',cap:'示範',caps:'',d:'效率追得上砷化鎵，但在太空能撐多久，還沒有長期的在軌數據。'},
   ];
@@ -1575,14 +1733,6 @@ $('#lev').innerHTML=LEV.map(([n,a,b,ta,tb])=>`<div class="nm">${n}</div><div cla
   // 市場量級（GW／年），對數刻度 0.01～1000
   const MK=[['現在的太空需求',.02,'約 0.02 GW'],['SpaceX 2027 年底目標（運算功率）',1,'1 GW','t'],['德州電池廠申請',10,'10 GW','t'],['馬斯克說的目標',100,'100 GW','t'],['地面太陽能一年',664,'約 660 GW','g']];
   $('#smk').innerHTML=MK.map(([n,v,t,c])=>`<div><span>${n}</span><b>${t}</b><i${c?` class="${c}"`:''} style="width:${((Math.log10(v)+2)/5*100).toFixed(1)}%"></i></div>`).join('');
-  const CK=[
-   ['SpaceX 訂了年產能 100 GW 的 HJT 設備','half','部分對','確定的只有第一條線。設備商原文寫的是「支援超過 100 GW 的生產設備」，沒寫每年、也沒寫期限；「每年 100 GW」是馬斯克的說法。'],
-   ['HJT 在太空的效率有 20–24%','','對不上','那是地面的數字。太空裡公開實測的矽電池約 14–19%。'],
-   ['用到壽命末期還保留 95%','','查不到出處','最接近的是實驗室數據：照射後在 80°C 光照下修復到 97%。其他來源估 7 年剩 76%，也有人說 5 年只剩五到六成。'],
-   ['HJT 最耐輻射','','說太滿','耐不耐輻射主要看晶片是 P 型還是 N 型、做得多薄，沒有看到 HJT 與其他做法的正面對照。'],
-   ['台股受益：元晶、倉和','','只是被點名','名單出自一份券商報告，報告只列名、沒寫供什麼。元晶自己說的是有衛星業者來接洽、量還很小；倉和的網版是地面產品，沒有任何太空的說法。'],
-  ];
-  $('#sck').innerHTML=CK.map(([q,c,v,t])=>`<article><q>${q}</q><em${c?` class="${c}"`:''}>${v}</em><p>${t}</p></article>`).join('');
   $$('#solar [data-codes]').forEach(el=>el.innerHTML=el.dataset.codes.split(',').map(chip).join(''));
 })();
 let F='all'; const OPEN={t4:false,t5:false};
@@ -1597,7 +1747,7 @@ function row(c,i){
   const g=grpOf(c), est=c.q==='c'?' est':'', geo=c.geo?' geo':'';
   const bar=c.st==='dev'?'':c.nd?`<span class="f est nd" style="left:${c.lo}%;width:${c.hi-c.lo}%"></span>`:`<span class="f${geo}${est}" style="width:${c.p}%"></span>${c.hi&&c.hi-(c.lo||0)>=2?`<span class="r" style="left:${c.lo||0}%;width:${c.hi-(c.lo||0)}%"></span>`:''}`;
   return `<button class="rk-row" data-c="${c.c}" aria-expanded="false"><span class="rk-no">${i}</span><span class="rk-name">${c.n}<small>${c.c}・${c.m}</small>${D?'<span class="has-d">細節</span>':''}<span class="tags">${g.map(x=>`<span class="tg ${x}" title="${GRP[x]}">${GTAG[x]}</span>`).join('')}</span></span><span class="rk-bar">${bar}</span><span class="rk-pct${c.p<5||c.nd?' sm':''}">${pctTxt(c)}</span></button>
-  <div class="rk-d${D?' v':''}" hidden>${D?`<p class="rk-s"><b>${pctTxt(c)}</b>${c.per?`<span>${c.per}${c.q==='c'?'・推算':''}</span>`:''}<span>${c.seg.map(s=>SEG[s].t).join('、')}</span></p>${vizCardHTML(c.c)}`:`<dl><dt>做什麼</dt><dd>${c.d}</dd>${c.cu?`<dt>客戶</dt><dd>${c.cu}</dd>`:''}${c.per?`<dt>占比</dt><dd>${pctTxt(c)}${!c.nd&&c.hi&&c.lo!=null&&c.hi!==c.lo?`（範圍 ${c.lo}–${c.hi}%）`:''}，${c.per}${c.q==='c'?'；公司沒有單獨揭露，由相關部門或產品線推算':''}</dd>`:''}<dt>位置</dt><dd>${c.seg.map(s=>SEG[s].t).join('、')}</dd>${c.w?`<dt>留意</dt><dd>${c.w}</dd>`:''}</dl>`}${laWho(c)}</div>`;
+  <div class="rk-d${D?' v':''}" hidden>${D?`<p class="rk-s"><b>${pctTxt(c)}</b>${c.per?`<span>${c.per}${c.q==='c'?'・推算':''}</span>`:''}<span>${c.seg.map(s=>SEG[s].t+(c.mb&&c.mb.includes(s)?'（可能）':'')).join('、')}</span></p>${vizCardHTML(c.c)}`:`<dl><dt>做什麼</dt><dd>${c.d}</dd>${c.cu?`<dt>客戶</dt><dd>${c.cu}</dd>`:''}${c.per?`<dt>占比</dt><dd>${pctTxt(c)}${!c.nd&&c.hi&&c.lo!=null&&c.hi!==c.lo?`（範圍 ${c.lo}–${c.hi}%）`:''}，${c.per}${c.q==='c'?'；公司沒有單獨揭露，由相關部門或產品線推算':''}</dd>`:''}<dt>位置</dt><dd>${c.seg.map(s=>SEG[s].t+(c.mb&&c.mb.includes(s)?'（可能）':'')).join('、')}</dd>${c.w?`<dt>留意</dt><dd>${c.w}</dd>`:''}</dl>`}${laWho(c)}</div>`;
 }
 function draw(){
   const list=CO.filter(c=>F==='all'||grpOf(c).includes(F)).sort((a,b)=>b.p-a.p);

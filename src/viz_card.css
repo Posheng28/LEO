@@ -10,10 +10,6 @@
 @container (max-width:819px){.vz-sec+.vz-sec{border-top:1px solid var(--vz-rule);padding-top:12px}}
 .vz-h{margin:0;font-size:14px;font-weight:700;color:var(--vz-pri);letter-spacing:.06em}
 /* 數字性質：實色＝有人給數字，斜紋＝推算（跟排行榜的長條同一套語意） */
-.vz-conf{display:inline-block;margin-left:8px;padding:1px 9px;border-radius:999px;border:1px solid transparent;font-size:13px;font-weight:700;line-height:1.6;letter-spacing:0;vertical-align:1px;white-space:nowrap}
-.vz-conf-a{background:var(--vz-pri);border-color:var(--vz-pri);color:#fff}
-.vz-conf-b{background:#e3eef2;border-color:#e3eef2;color:#0b5a73}
-.vz-conf-c{background:repeating-linear-gradient(135deg,#e3eef2 0 4px,var(--vz-bg) 4px 8px);border:1px dashed var(--vz-pri);color:#0b5a73}
 .vz-t{font-size:14px;font-weight:700;color:var(--vz-mut);margin-bottom:6px}
 .vz-note{font-size:14px;color:var(--vz-mut);margin-top:6px}
 .vz-num{font-family:'Noto Serif TC',serif;font-weight:700}
@@ -76,6 +72,4 @@
 .vz-mixleg li span{flex:1;min-width:0}
 .vz-mixleg li b{font-family:'Noto Serif TC',serif;flex:none}
 /* 不一致 */
-.vz-gap{display:flex;flex-direction:column;gap:2px;background:#f8ecd6;border-radius:8px;padding:8px 12px;font-size:14px}
-.vz-gap b{color:#8a5410;font-size:14px}
 @media (max-width:700px){.vz-card{padding:12px}.vz-grid{grid-template-columns:1fr}}

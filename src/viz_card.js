@@ -69,15 +69,8 @@
     return '<div class="vz-blk">'+title(b)+'<div class="vz-tl">'+rows.map(function(r){
       return '<div class="vz-tlr'+(r.d?'':' vz-nod')+'">'+(r.d?'<time>'+esc(r.d)+'</time>':'')+'<p>'+esc(r.t)+'</p></div>';}).join('')+'</div></div>';
   }
-  function gap(b){return '<div class="vz-gap"><b>數字不一致</b><span>'+esc(b.t)+'</span></div>';}
-  var K={chips:chips,list:list,ring:ring,stats:stats,series:series,road:road,mix:mix,tl:tl,gap:gap};
+  var K={chips:chips,list:list,ring:ring,stats:stats,series:series,road:road,mix:mix,tl:tl};
 
-  // 數字性質小標籤：公司資料／券商或報導＝有人給數字（實色），推算＝斜紋；樣式 vz-conf、vz-conf-a/b/c
-  function confTag(c){
-    if(!c)return '';
-    var m={'公司資料':'a','券商或報導':'b','推算':'c'}[c]||'b';
-    return '<span class="vz-conf vz-conf-'+m+'" title="數字性質">'+esc(c)+'</span>';
-  }
   function sec(name,blocks,tag){
     if(!blocks||!blocks.length)return '';
     var st=blocks.filter(function(b){return b.k==='stats';}),rest=blocks.filter(function(b){return b.k!=='stats';});
@@ -86,6 +79,6 @@
   window.vizCardHTML=function(code){
     var d=(typeof CV!=='undefined')&&CV[code];
     if(!d)return '';
-    return '<div class="vz-card"><div class="vz-grid">'+sec('產品與客戶',d.pc)+sec('量化數字',d.q,confTag(d.conf))+sec('接下來看與風險',d.nr)+'</div></div>';
+    return '<div class="vz-card"><div class="vz-grid">'+sec('產品與客戶',d.pc)+sec('量化數字',d.q)+sec('接下來看與風險',d.nr)+'</div></div>';
   };
 })();

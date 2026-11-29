@@ -857,7 +857,7 @@ details.fold summary{padding:7px 0}
     <div class="tcard lz" id="sg-mind"><h4>運算衛星更靠雷射</h4><ul>
       <li>SpaceX 的運算衛星 Starmind，主要靠跟 Starlink 之間的雷射連線。</li>
       <li>電波只准拿來做備援與緊急的遙測、指令，雷射壞掉時才用。</li></ul>
-      <div class="cap2">運算衛星自己不直接用電波對地面，一顆要配幾個雷射終端，SpaceX 還沒公布。</div></div>
+      <div class="cap2">一顆要配幾個雷射終端，SpaceX 還沒公布。</div></div>
   </div>
 
   <div class="th-tw"><h4>台股：兩條路上各站一段</h4>
@@ -1051,7 +1051,8 @@ details.fold summary{padding:7px 0}
   <div class="rk-key"><span><i style="background:var(--teal)"></i>有公布或估計的數字</span><span><i style="background:repeating-linear-gradient(135deg,var(--teal) 0 5px,#69a9bb 5px 9px)"></i>沒揭露，推算</span><span>├─┤ 估計範圍</span><span><i style="background:repeating-linear-gradient(135deg,var(--teal) 0 5px,#69a9bb 5px 9px);opacity:.45"></i>衛星沒拆出的範圍；照推算值分組，組名不是公布的數字</span></div>
   <div id="rk"></div>
   <details class="fold"><summary>有衛星題材、但找不到出貨證據的公司</summary>
-    <p><b>被歸進衛星概念，沒有公布衛星出貨：</b>聯亞、IET-KY、環宇-KY、立積、訊芯-KY、台星科、京元電、華邦電、群聯（太空級固態硬碟用在 NASA 探測任務與太空站，不是低軌星系）、光聖、亞光、先進光、今國光、金居（銅箔應用含衛星、閘道站、用戶終端，可能獲 SpaceX 指定採用；沒有出貨或營收數字）、臻鼎-KY、欣興、高技、定穎投控、博智、千附精密、晟田、寶一、駐龍、長榮航太、雷虎、茂迪、聯合再生、倉和、碩禾、國碩、台達電、佳世達、中磊、正文、明泰、神準、建漢、仲琦、瑞昱、雍智、笙科、良維、建舜電。</p>
+    <p><b>被歸進衛星概念，沒有公布衛星出貨：</b>聯亞、IET-KY、環宇-KY、立積、訊芯-KY、台星科、京元電、華邦電、群聯（太空級固態硬碟用在 NASA 探測任務與太空站，不是低軌星系）、光聖、亞光、先進光、今國光、臻鼎-KY、欣興、高技、定穎投控、博智、千附精密、晟田、寶一、駐龍、長榮航太、雷虎、茂迪、聯合再生、倉和、碩禾、國碩、台達電、佳世達、中磊、正文、明泰、神準、建漢、仲琦、瑞昱、雍智、笙科、良維、建舜電。</p>
+    <p><b>可能有出貨，但衛星沒有單獨數字：</b>金居（可能是 SpaceX 指定銅箔料號的主要供應商，地面終端板用 RG311／RG312、衛星板用 HVLP2；伺服器加低軌相關銅箔合計約占營收七到八成）。</p>
     <p><b>有過衛星相關出貨，但量極小或已經停了：</b>漢翔（協助福衛八號的碳纖結構件）、康舒（2021 年供過 Starlink 第一代家用終端的電源，近年沒有公布新訂單）。</p>
     <p><b>跟著太空題材上漲，業務不在衛星：</b>環球晶、台勝科、合晶、嘉晶（矽晶圓）；華星光、聯鈞、波若威、前鼎（光通訊，做的是資料中心，沒有公布衛星出貨）；廣達、緯創、和碩（可能接 SpaceX 的算力機櫃，不是衛星）；群翊（封裝設備裝進 SpaceX 封裝衛星晶片的新廠，是設備、不是衛星零件）。</p>
     <p><b>還沒上市櫃的台灣衛星公司：</b>創未來（相位陣列終端、立方衛星）、芳興（立方衛星）、星相（相位陣列晶片）、濰元（地面天線模組）、円通（通訊酬載基頻模組）、正于微波與川升（天線與量測）、晉陞太空（火箭）、亞旭（終端組裝）。</p>
@@ -1772,7 +1773,7 @@ $('#lev').innerHTML=LEV.map(([n,a,b,ta,tb])=>`<div class="nm">${n}</div><div cla
   // 三種電池：ef＝太空效率（畫條用的中間值，滿格 35%）
   const SC=[
    {n:'砷化鎵多接面',tag:'傳統衛星的主流',ef:31,eft:'29.5–32%',efs:'剛做好時',c:'約 100 美元',cap:'約 2–10 MW',caps:'估計範圍',d:'效率最高、最耐輻射，但貴，全世界一年做不了多少。原料鎵、鍺的供應受中國出口管制。'},
-   {n:'矽',tag:'Starlink 已大量使用',on:1,ef:16.5,eft:'約 14–19%',efs:'公開的太空實測',c:'約 0.5 美元',cap:'GW 級',caps:'沿用地面產線',d:'SpaceX 沒公開用的是哪一種矽電池。HJT 是其中一種做法：製程溫度低，可以做得很薄、很輕。'},
+   {n:'矽',tag:'Starlink 已大量使用',on:1,ef:16.5,eft:'約 14–19%',efs:'公開的太空實測',c:'約 0.5 美元',cap:'GW 級',caps:'沿用地面產線',d:'SpaceX 沒公開 Starlink 用的是哪一種矽電池；中美晶的太空用 PERC 電池 2026 年 5 月時已小量出貨，主要賣到美國、客戶不只一家，可能包含 SpaceX。HJT 是其中一種做法：製程溫度低，可以做得很薄、很輕。'},
    {n:'鈣鈦礦疊層',tag:'驗證中',q:1,ef:27.5,eft:'27.5%',efs:'實驗室小片',c:'未知',cap:'示範',caps:'',d:'效率追得上砷化鎵，但在太空能撐多久，還沒有長期的在軌數據。'},
   ];
   $('#sc3').innerHTML=SC.map(x=>`<article class="sc${x.on?' on':''}"><h4>${x.n}<small${x.q?' class="q"':''}>${x.tag}</small></h4><dl><dt>太空效率</dt><dd><span class="ef"><i style="width:${(x.ef/35*120).toFixed(0)}px"></i>${x.eft}</span><small>${x.efs}</small></dd><dt>每瓦電池</dt><dd>${x.c}</dd><dt>全球年產能</dt><dd>${x.cap}${x.caps?`<small>${x.caps}</small>`:''}</dd></dl><p>${x.d}</p></article>`).join('');
@@ -1849,7 +1850,7 @@ document.addEventListener('click',e=>{const c=e.target.closest('[data-go]');if(c
 // 驗證用：?open=1 展開第一家；?open=3491,7965 展開指定代號
 {const o=new URLSearchParams(location.search).get('open');if(o!==null){OPEN.t4=OPEN.t5=true;draw();(o&&o!=='1'?o.split(','):[$('.rk-row').dataset.c]).forEach(c=>{const r=$(`.rk-row[data-c="${c}"]`);if(r)r.nextElementSibling.hidden=false;});}}
 const DEB=[
- ['SpaceX 自己做多少','驗證門檻高，打進去就不容易被換掉','約八成零組件自製，外包的份額隨時可能收回'],
+ ['SpaceX 自己做多少','驗證門檻高，打進去就不容易被換掉','自製比例高，外包的份額隨時可能收回'],
  ['換代空窗多長','V3 一次能送 60 顆，放量後追得很快','2026 年第三季部署量年減 18.8%，零件廠出貨跟著停'],
  ['Starship 進度','兩次入軌共放出 52 顆 V3，上面那一節也第一次被發射塔接回','進度比原先預期慢；V3 還在爬升、沒開始服務，也沒有第二種火箭可用'],
  ['Amazon 追不追得上','有雲端與企業客戶當通路，衛星產能不是問題','火箭不夠，Vulcan 第一次幫它發射就失敗，已錯過半數期限'],

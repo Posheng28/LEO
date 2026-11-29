@@ -80,27 +80,44 @@ nav.top .nnote a:hover{color:#fff}
 #frontier .kicker{font-size:var(--fs-14)}
 #frontier h2{font-size:var(--fs-40);font-weight:900;color:#fff;margin-top:6px}
 #frontier .sub{color:#a9bdd0;max-width:820px;margin:8px 0 14px;font-size:var(--fs-18)}
-.mkey{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:var(--fs-14);color:#8ea3b8;margin:0 0 22px}
-.mkey b{color:var(--glow);font-weight:700;margin-right:6px}
-.ft{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.fc{background:linear-gradient(160deg,rgba(20,38,60,.9),rgba(9,19,32,.94));border:1px solid rgba(140,190,240,.2);border-radius:18px;padding:0 20px 18px;display:flex;flex-direction:column;overflow:hidden;transition:border-color .25s}
-.fc:hover{border-color:rgba(244,182,72,.55)}
-.fc.big{grid-column:span 2}
-.fc svg{display:block;width:calc(100% + 40px);margin:0 -20px 12px;height:118px;background:radial-gradient(120% 140% at 50% 0%,#12283f,#07111c 75%)}
-.fc.big svg{height:150px}
-.mt{display:flex;align-items:center;gap:6px;font-size:var(--fs-14);color:var(--glow);letter-spacing:.1em;font-weight:700}
-.mt i{width:20px;height:5px;border-radius:3px;background:rgba(160,200,240,.2)}
-.mt i.on{background:var(--glow);box-shadow:0 0 8px rgba(244,182,72,.6)}
-.mt span{margin-left:6px}
-.fc h3{font-size:var(--fs-22);color:#fff;margin:6px 0 6px}
-.fc p{margin:0 0 12px;font-size:var(--fs-16);line-height:1.72;color:#c3d3e3}
-.fk{display:flex;flex-direction:column;align-items:flex-start;gap:2px;border-top:1px solid rgba(140,190,240,.16);padding-top:10px}
-.fk b{font-family:var(--serif);font-weight:900;font-size:var(--fs-29);color:var(--glow);white-space:nowrap;line-height:1.15}
-.fk span{font-size:var(--fs-14);color:#a9bdd0;line-height:1.5}
-.fn{font-size:var(--fs-15);color:#bfe6ff;margin:10px 0 0;line-height:1.6}
-.fn em{font-style:normal;color:#8ea3b8;margin-right:8px;letter-spacing:.1em;font-size:var(--fs-13)}
-.fc .chips{margin-top:12px}
-.fno{margin-top:12px;font-size:var(--fs-14);color:#8ea3b8;border:1px dashed rgba(160,200,240,.28);border-radius:15px;padding:2px 12px;align-self:flex-start;text-wrap:balance}
+.ftb{border:1px solid rgba(140,190,240,.2);border-radius:18px;overflow:hidden;background:linear-gradient(170deg,rgba(18,36,58,.92),rgba(7,15,27,.96))}
+.frh,.fr summary{display:grid;grid-template-columns:112px minmax(0,1.25fr) 208px minmax(0,1.4fr) minmax(0,1.3fr) 16px;column-gap:20px;align-items:center}
+.frh{padding:12px 20px 10px;font-size:var(--fs-14);color:#8ea3b8}
+.frh .st{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;text-align:center}
+.fr{border-top:1px solid rgba(140,190,240,.14)}
+.fr summary{padding:11px 20px;cursor:pointer;list-style:none;transition:background .2s}
+.fr summary::-webkit-details-marker{display:none}
+.fr summary:hover,.fr[open] summary{background:rgba(98,216,255,.06)}
+.fr summary:focus-visible{outline:2px solid var(--glow);outline-offset:-3px;border-radius:10px}
+.fr .ic{display:block;width:112px;height:46px;border-radius:9px;background:radial-gradient(120% 140% at 50% 0%,#12283f,#07111c 75%)}
+.fr h3{font-size:var(--fs-19);color:#fff;margin:0;line-height:1.35}
+.fr .s{display:block;font-size:var(--fs-15);color:#a9bdd0;line-height:1.45}
+.fr .tk{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;align-items:center}
+.fr .tk i{height:8px;border-radius:4px;background:rgba(160,200,240,.15)}
+.fr .tk i.on{background:linear-gradient(90deg,#a9741a,#f4b648)}
+.fr .tk i.on.e{box-shadow:0 1px 10px rgba(244,182,72,.55)}
+.fr .tk span{grid-column:1/-1;display:none;font-size:var(--fs-14);color:var(--glow);font-weight:700}
+.fr .k b{display:block;font-family:var(--serif);font-weight:900;font-size:var(--fs-22);color:#fff;line-height:1.2;white-space:nowrap}
+.fr .k span{display:block;font-size:var(--fs-14);color:#8ea3b8;line-height:1.4}
+.fr .tw{font-size:var(--fs-15);color:#d5e0ec;line-height:1.45}
+.fr .tw .fnb{white-space:nowrap}
+.fr .tw em{font-style:normal;color:#8ea3b8;display:block;font-size:var(--fs-14)}
+.fr .cv{width:10px;height:10px;border-right:2px solid #8ea3b8;border-bottom:2px solid #8ea3b8;transform:rotate(45deg) translate(-3px,-3px);transition:transform .25s;justify-self:end}
+.fr[open] .cv{transform:rotate(225deg) translate(-3px,-3px)}
+.frd{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr) minmax(0,1fr);gap:20px 30px;padding:8px 20px 24px}
+.frd>svg{display:block;width:100%;height:auto;border-radius:14px;background:radial-gradient(120% 140% at 50% 0%,#15304b,#07111c 78%)}
+.frd h4{margin:0 0 6px;font-size:var(--fs-16);color:#fff;font-family:var(--sans);font-weight:700}
+.frd ul{margin:0;padding:0;list-style:none}
+.frd li{position:relative;padding:3px 0 3px 15px;font-size:var(--fs-16);line-height:1.6;color:#c3d3e3}
+.frd li::before{content:"";position:absolute;left:0;top:.82em;width:6px;height:6px;border-radius:50%;background:#62d8ff}
+.frd .nx li::before{background:var(--glow)}
+.frc{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;border-top:1px solid rgba(140,190,240,.14);padding-top:14px}
+.frc h4{margin:0 6px 0 0}
+.frc button{display:inline-flex;align-items:baseline;gap:8px;font:inherit;font-size:var(--fs-15);color:#eaf2fb;background:rgba(255,255,255,.06);border:1px solid rgba(160,200,240,.28);border-radius:999px;padding:5px 14px;cursor:pointer}
+.frc button:hover{border-color:var(--glow);background:rgba(244,182,72,.12)}
+.frc button span{color:#a9bdd0}
+.frc button b{color:#cfe1f2;font-weight:700;font-variant-numeric:tabular-nums}
+.frc .nt{font-size:var(--fs-14);color:#8ea3b8;flex-basis:100%}
 .fl{animation:flow 1.3s linear infinite}
 @keyframes flow{to{stroke-dashoffset:-24}}
 @keyframes blink{50%{opacity:.25}}
@@ -182,7 +199,7 @@ nav.top .nnote a:hover{color:#fff}
 .hs .chips{margin-top:10px}
 .th-g{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
 .tcard{background:linear-gradient(160deg,rgba(20,38,60,.9),rgba(9,19,32,.94));border:1px solid rgba(140,190,240,.2);border-radius:18px;padding:18px 20px}
-.tcard h4{margin:0 0 10px;font-size:var(--fs-19);color:#fff;font-family:var(--serif)}
+.tcard h4,.tcard h3{margin:0 0 10px;font-size:var(--fs-19);color:#fff;font-family:var(--serif)}
 .tcard ul{margin:0;padding:0;list-style:none}
 .tcard li{font-size:var(--fs-16);line-height:1.65;color:#c3d3e3;padding:5px 0 5px 16px;position:relative}
 .tcard li::before{content:"";position:absolute;left:0;top:.95em;width:6px;height:6px;border-radius:50%;background:#ff7a45}
@@ -230,7 +247,7 @@ nav.top .nnote a:hover{color:#fff}
 :is(#signal,#ceramic) .tcard p.sgtx{margin:0;font-size:var(--fs-16);line-height:1.7;color:#d5e0ec}
 :is(#signal,#ceramic) .th-g.dgs{grid-template-columns:1fr;gap:18px}
 :is(#signal,#ceramic) .th-g.dgs .tcard{display:grid;grid-template-columns:minmax(0,540px) minmax(0,1fr);grid-template-rows:auto auto 1fr;grid-template-areas:"dg h" "dg p" "dg m";gap:6px 30px;align-content:start;align-items:start}
-:is(#signal,#ceramic) .th-g.dgs .tcard h4{grid-area:h;margin-top:8px}
+:is(#signal,#ceramic) .th-g.dgs .tcard :is(h3,h4){grid-area:h;margin-top:8px}
 :is(#signal,#ceramic) .th-g.dgs .tcard .dg{grid-area:dg;margin:0}
 :is(#signal,#ceramic) .th-g.dgs .tcard p.sgtx{grid-area:p;font-size:var(--fs-17)}
 :is(#signal,#ceramic) .th-g.dgs .tcard details.more{grid-area:m}
@@ -435,7 +452,7 @@ details.fold p{font-size:var(--fs-16);color:#454a55;margin:8px 0 4px}
 .deb .pp i.u{background:var(--teal)}.deb .pp i.dn{background:var(--red)}
 footer{padding:40px 0 60px;color:var(--mute);font-size:var(--fs-15)}
 
-@media(min-width:701px) and (max-width:1020px){.ft{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:701px) and (max-width:1020px){.frh,.fr summary{grid-template-columns:minmax(0,1.4fr) 170px minmax(0,1.1fr) 16px}.frh>span:first-child,.fr .ic,.frh>span:nth-child(5),.fr .tw{display:none}.frd{grid-template-columns:1fr 1fr}.frd>svg{grid-column:1/-1;max-width:520px}}
 /* ===== 手機 ===== */
 @media(max-width:700px){
   body{font-size:var(--fs-17)}
@@ -468,9 +485,15 @@ footer{padding:40px 0 60px;color:var(--mute);font-size:var(--fs-15)}
   .hs .box{margin-right:0}
   .hs:not(:last-child)::after{right:auto;left:26px;top:auto;bottom:0;width:3px;height:22px;background:repeating-linear-gradient(180deg,#ff7a45 0 6px,transparent 6px 12px);background-size:3px 24px;animation:none}
   #frontier h2{font-size:var(--fs-29)}
-  .ft{grid-template-columns:1fr}
-  .fc.big{grid-column:auto}
-  .fc.big svg{height:118px}
+  .frh{display:none}
+  .fr:first-of-type{border-top:0}
+  .fr summary{grid-template-columns:minmax(0,1fr) 16px;row-gap:8px;padding:15px 14px}
+  .fr .ic,.fr .tw{display:none}
+  .fr .tk,.fr .k{grid-column:1/-1}
+  .fr .cv{grid-row:1;grid-column:2}
+  .fr .tk span{display:block;order:-1;grid-column:1/-1}
+  .fr .k{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+  .frd{grid-template-columns:1fr;padding:4px 14px 20px;gap:14px}
   main.paper::before{top:-18px;height:18px;border-radius:18px 18px 0 0}
   section.ch{padding:38px 0 6px}
   .ch-head h2{font-size:var(--fs-26)}
@@ -622,8 +645,7 @@ main.paper :where(a,button,summary):focus-visible{outline-color:var(--teal)}
 .hp.s7 .hs{flex:0 0 25%}
 }
 /* 10 前沿卡小圖的標記字（原本 11–12，畫面上約 10px） */
-#frontier .fc svg [font-size="11"] text{font-size:12.5px}
-#frontier .fc svg [font-size="12"] text{font-size:13.5px}
+#frontier .frd svg [font-size="12"] text{font-size:13.5px}
 /* 8 前沿大卡、章節副標行寬 */
 #frontier .sub,#solar .sub,#thermal .sub,#ceramic .sub,#signal .sub{max-width:none}
 @media(max-width:700px){
@@ -881,9 +903,8 @@ details.fold summary{padding:7px 0}
 <section id="frontier"><div class="wrap">
   <div class="kicker">前沿技術</div>
   <h2>接下來三年，衛星會變成什麼樣</h2>
-  <p class="sub">每一項技術走到哪、會多用哪些零件、台股誰沾得上。</p>
-  <div class="mkey"><span><b>1 格</b>還在紙上</span><span><b>2 格</b>上太空驗證中</span><span><b>3 格</b>小量部署</span><span><b>4 格</b>已經量產</span></div>
-  <div class="ft" id="ft"></div>
+  <p class="sub">十項技術做到哪一步、台股有誰。點一列看細節。</p>
+  <div class="ftb" id="ft"></div>
 </div></section>
 
 <section id="solar"><div class="wrap">
@@ -965,7 +986,7 @@ details.fold summary{padding:7px 0}
     <div><b>+30%</b><span>氮化鋁粉大廠德山的產能增幅，2028 年 4 月投產，為了 AI 與半導體。</span></div>
   </div>
   <div class="th-g dgs">
-    <div class="tcard"><h4>數位晶片外殼：有機款變多</h4>
+    <div class="tcard"><h3>數位晶片外殼：有機款變多</h3>
       <svg class="dg" viewBox="0 0 380 250" role="img" aria-label="示意：AMD 兩顆不同系列的太空晶片。陶瓷款基板 4.35 毫米、37 層，有機款基板 1.45 毫米、16 層">
   <defs>
    <radialGradient id="c1bg" cx="50%" cy="22%" r="90%"><stop offset="0" stop-color="#2a2430"/><stop offset=".55" stop-color="#121a2c"/><stop offset="1" stop-color="#070d18"/></radialGradient>
@@ -1002,7 +1023,7 @@ details.fold summary{padding:7px 0}
       </svg>
       <p class="sgtx">AMD 的有機款較輕、較薄，2025 年 3 月時認證到 7 年任務，更長的壽命還在評估。壽命要求更高的任務，仍有陶瓷款可用。</p>
     </div>
-    <div class="tcard"><h4>放大器底下的散熱片：導熱差很多</h4>
+    <div class="tcard"><h3>放大器底下的散熱片：導熱差很多</h3>
       <svg class="dg" viewBox="0 0 380 320" role="img" aria-label="各種基板的導熱能力，單位 W/mK，對數刻度：低溫共燒陶瓷 2 到 3，氧化鋁 14 到 24，氮化矽約 90，氮化鋁 150 到 240，鑽石最高 1,600">
   <defs>
    <radialGradient id="c2bg" cx="50%" cy="10%" r="95%"><stop offset="0" stop-color="#3a2420"/><stop offset=".5" stop-color="#141b2c"/><stop offset="1" stop-color="#070d18"/></radialGradient>
@@ -1045,7 +1066,7 @@ details.fold summary{padding:7px 0}
       </svg>
       <p class="sgtx">放大器底下的散熱片常用陶瓷。鑽石底材的放大器已裝上低軌衛星；封裝件比較，通道溫度比碳化矽底材的低 65–70°C。</p>
     </div>
-    <div class="tcard"><h4>濾波器和小天線：用陶瓷縮小</h4>
+    <div class="tcard"><h3>濾波器和小天線：用陶瓷縮小</h3>
       <svg class="dg" viewBox="0 0 380 250" role="img" aria-label="示意：金屬腔體濾波器與陶瓷濾波器的大小對比，以及璟德的 Ka 頻段低溫共燒陶瓷天線陣列（未出貨）：發射 8.8 毫米見方、接收 13.2 毫米見方">
   <defs>
    <radialGradient id="c3bg" cx="50%" cy="20%" r="90%"><stop offset="0" stop-color="#12324f"/><stop offset=".55" stop-color="#0b1a2f"/><stop offset="1" stop-color="#050b16"/></radialGradient>
@@ -1176,7 +1197,7 @@ details.fold summary{padding:7px 0}
     <div><b>2026 年 11 月</b>Starship 再送 26 顆 V3，上面那一節第一次從軌道飛回、被發射塔接住</div>
     <div><b>2026 年 11 月</b>Vulcan 第一次幫 Amazon 發射失敗，40 顆全損</div>
     <div class="f"><b>2026 年底到 2027 年</b>V3 爬到工作軌道、開始服務；Amazon Leo 開始商轉</div>
-    <div class="f"><b>2027 上半年</b>V3 累計上看 1,000 顆（估）</div>
+    <div class="f"><b>2027 年年中</b>SpaceX 預計 V3 有幾百顆</div>
     <div class="f"><b>2027 年</b>V3 與第二代直連衛星大量部署；地面站改版；終端內建小型基地台</div>
     <div class="f"><b>2028 年初</b>美國手機直連擴大服務</div>
     <div class="f"><b>2028 年 3 月</b>Amazon 最晚在這時恢復頻譜優先權（累計 1,616 顆可提前）</div>
@@ -1780,12 +1801,19 @@ requestAnimationFrame(frame);
     term:ea+`<rect x="118" y="62" width="70" height="8" rx="3" fill="#e8eef5" transform="rotate(-14 153 66)"/><path d="M153 70 V108" stroke="#b5c4d4" stroke-width="3"/><path d="M140 110 H166" stroke="#b5c4d4" stroke-width="3" stroke-linecap="round"/>`+fl('M150 56 L176 6','#f4b648')+`<g fill="none" stroke="#4fe0b5" stroke-width="2" stroke-linecap="round"><path class="bk" d="M214 92 a14 14 0 0 1 20 0"/><path class="bk" style="animation-delay:.3s" d="M207 84 a24 24 0 0 1 34 0"/><path class="bk" style="animation-delay:.6s" d="M200 76 a34 34 0 0 1 48 0"/></g><circle cx="224" cy="100" r="3" fill="#4fe0b5"/>`,
     chip:`<rect x="124" y="28" width="72" height="62" rx="6" fill="#15191f" stroke="#9cc3e6"/><rect x="140" y="42" width="40" height="34" rx="3" fill="#143654" stroke="#62d8ff"/><g stroke="#d9a441" stroke-width="2">`+[0,1,2,3,4].map(i=>`<path d="M${134+i*13} 28v-10M${134+i*13} 90v10M124 ${36+i*11}h-10M196 ${36+i*11}h10"/>`).join('')+`</g><g stroke="#ff86ad" stroke-width="1.6" class="bk"><path d="M40 20 L112 46"/><path d="M36 60 L110 60"/><path d="M40 100 L112 74"/></g>`,
   };
-  const ML=['','還在紙上','驗證中','小量部署','已量產'];
+  const ML=['','規劃中','試驗中','小量部署','已量產'];
   const by=Object.fromEntries(CO.map(c=>[c.c,c]));
-  $('#ft').innerHTML=(typeof FT==='undefined'?[]:FT).map(f=>`<article class="fc${f.big?' big':''}"><svg viewBox="0 -4 320 128" preserveAspectRatio="xMidYMid meet" aria-hidden="true">${IC[f.ic]||''}</svg>
-    <div class="mt">${[1,2,3,4].map(i=>`<i${i<=f.m?' class="on"':''}></i>`).join('')}<span>${ML[f.m]}</span></div><h3>${f.t}</h3><p>${f.d}</p>
-    ${f.k?`<div class="fk"><b>${f.k}</b><span>${f.ks}</span></div>`:''}${f.nx?`<div class="fn"><em>下一步</em>${f.nx}</div>`:''}
-    ${f.no?`<div class="fno">${f.no}</div>`:''}${f.co&&f.co.length?`<div class="chips">${f.co.filter(c=>by[c]).map(c=>`<button class="chip${by[c].st==='dev'?' z':''}" data-go="${c}">${by[c].n}${f.mb&&f.mb.includes(c)?'<i class="mbt">可能</i>':''}<b>${by[c].st==='dev'?'未量產':pctTxt(by[c])}</b></button>`).join('')}</div>`:''}</article>`).join('');
+  const ico=f=>`viewBox="0 -4 320 128" preserveAspectRatio="xMidYMid meet" aria-hidden="true">${IC[f.ic]||''}</svg>`;
+  const li=a=>a.map(x=>`<li>${x}</li>`).join('');
+  $('#ft').innerHTML=`<div class="frh" aria-hidden="true"><span></span><span>技術</span><span class="st"><span>規劃</span><span>試驗</span><span>小量</span><span>量產</span></span><span>改變多少</span><span>台股</span><span></span></div>`+
+  (typeof FT==='undefined'?[]:FT).slice().sort((x,y)=>y.m-x.m).map(f=>{
+    const co=f.co.filter(c=>by[c[0]]), sure=co.filter(c=>!(f.mb||[]).includes(c[0])), nm=(sure.length?sure:co).map(c=>by[c[0]].n);
+    const tw=co.length?`${f.cl?`<em>${f.cl}</em>`:''}${nm.slice(0,co.length>3?2:3).join('、')}${co.length>3?`<span class="fnb"> 等 ${co.length} 家</span>`:''}`:(f.no||'');
+    return `<details class="fr"><summary><svg class="ic" ${ico(f)}<div><h3>${f.t}</h3><span class="s">${f.s}</span></div>
+    <div class="tk" role="img" aria-label="成熟度：${ML[f.m]}"><span>${ML[f.m]}</span>${[1,2,3,4].map(i=>`<i class="${i<=f.m?'on':''}${i===f.m?' e':''}"></i>`).join('')}</div>
+    <div class="k"><b>${f.k}</b><span>${f.ks}</span></div><div class="tw">${tw}</div><i class="cv"></i></summary>
+    <div class="frd"><svg ${ico(f)}<div><h4>重點</h4><ul>${li(f.b)}</ul></div>${f.nx.length?`<div class="nx"><h4>接下來</h4><ul>${li(f.nx)}</ul></div>`:'<div></div>'}
+    ${co.length?`<div class="frc"><h4>${f.cl||'台股'}</h4>${co.map(([c,r])=>`<button data-go="${c}">${by[c].n}<span>${r}</span><b>${by[c].st==='dev'?'未量產':pctTxt(by[c])}</b></button>`).join('')}<span class="nt">百分比是衛星（含火箭）占整家公司營收，不是這項技術的比重${f.no?'。'+f.no:''}</span></div>`:f.no?`<div class="frc"><span class="nt">${f.no}</span></div>`:''}</div></details>`;}).join('');
 })();
 
 /* ================= 衛星怎麼散熱 ================= */
@@ -1860,7 +1888,7 @@ const PL=[
   dl:'2028 年 12 月前第二代 7,500 顆、2031 年 12 月前 15,000 顆',st:['訂戶 1,360 萬；照現在的發射速度碰得到期限，需求主要來自衛星約五年要汰換。','2026 年 11 月 25 日美國主管機關另外部分核准 SpaceX 的運算衛星星座 Starmind，最多 100 萬顆，資料靠雷射跟 Starlink 連線；高度 500–1,002 公里（600 公里以上的要另外補交太空垃圾處理計畫才能發），Amazon、Viasat 等的反對被駁回；第一顆期限 2033 年，2040 年前要全部發完，不算在上面的核准數裡。'],
   lt:'自己的 Falcon 9，不用向別人買',lx:['2025 年 Falcon 9 發了 165 次，七成多是送自己的 Starlink。','新一代 V3 太重，只有 Starship 載得動。2026 年 9 月、11 月兩次試飛共放上 52 顆，還在爬升，還沒開始服務。']},
  {n:'Amazon Leo',o:'原名 Kuiper',ap:['5,105','手機直連，審查中'],ok:['7,736','第一代 3,232＋第二代 4,504'],on:['約 430','已發射的量產星'],bar:[430,7736],mk:[3232,'2029/7/30 第一代 3,232'],hot:1,
-  dl:'<b>2029 年 7 月 30 日前第一代 3,232 顆全數，主管機關明講不放寬</b>',st:'2026 年 7 月的半數期限沒達成（要 1,616 顆），顆數沒被砍，但裁定保證金沒收、之後發的衛星暫時失去頻譜優先權；卡在火箭不夠，2026 年第三季只發射 29 顆。',
+  dl:'<b>2029 年 7 月 30 日前第一代 3,232 顆全數，主管機關明講不放寬</b>',st:['2026 年 7 月的半數期限沒達成（要 1,616 顆），顆數沒被砍，但裁定保證金沒收、之後發的衛星暫時失去頻譜優先權；卡在火箭不夠，2026 年第三季只發射 29 顆。','用戶終端分三種大小，最快 1 Gbps。'],
   la:[['ULA','Atlas V 飛 8 次，已用完；Vulcan 第 1 次失敗，還有 37 次',8,37,1],['Arianespace','Ariane 6 飛 4 次，還有 20 次',4,20,0],['SpaceX','Falcon 9 飛 3 次，還有 10 次',3,10,0,'sx'],['Blue Origin','New Glenn 約 24 到 27 次，各來源不一；還沒飛過',0,24,0]],
   lx:['2026 年 7 月之後四個多月沒有發射：Atlas V 用完，Vulcan 和 New Glenn 都出事停飛。','11 月 15 日 Vulcan 第一次幫它發射，第一節推力不足，40 顆全部損失，Vulcan 停下來調查；11 月 24 日 Ariane 6 接著發射 36 顆，成功。','推算：四家合約加起來運力夠，少了 New Glenn 就不夠；而且每個月要發 2 到 3 次才趕得上期限，之前平均一個月不到 1 次。']},
  {n:'AST SpaceMobile',o:'手機直連',ap:['—'],ok:['248'],on:['12','另有 1 顆 2022 年的測試星'],bar:[12,248],mk:[124,'2030/8 要 124'],
@@ -2016,7 +2044,7 @@ const HAN=/[\u3400-\u9fff\uf900-\ufaff\u3040-\u30ff]/;
 const CLOSE=/[，。、；：！？」』）〕】》〉…‥%％·・,.;:!?)\]}]/, OPEN=/[「『（〔【《〈([{]/;
 const NUMU=/(\d) (?=(?:[顆個倍年月日季億萬兆元美家條座台組次層度週天秒分時噸人位面道架艘公毫小戶片張支份項款種成%％°]|[kMGT]?(?:bps|Hz|W|B)\b|kg|km|mm|nm|dB))/g;
 // 模型偶爾把常見詞切開（低⏎軌、地面⏎站），這些詞中間不斷
-const KEEP=/已出貨|還沒出貨|有機款|陶瓷款|散熱片|低溫共燒陶瓷|陶瓷|低軌|高軌|衛星|營收|毛利率|毛利|淨利|星系|星座|雷射|天線|地面站|閘道站|閘道|砷化鎵|相位陣列|濾波器|多工器|放大器|交換器|波導|饋入件|終端|訂戶|軌道|入軌|推算|預估|估計|季增|季減|年增|年減|億元|萬顆|萬戶|供應商|出貨|量產|認證|頻段|頻譜|晶片|光纖|光模組|太陽能|電池|散熱|資料中心|伺服器|銅箔基板|基板|連接器|線束|模組|元件|零件|直連|用戶|訊號|電波|喇叭|回傳|審查|核准|期限|上一代|下一代|新一代|上半年|下半年|接住|前三季|第一季|第二季|第三季|第四季|美國|中國|台灣|太空|地面|手機/g;
+const KEEP=/兩成|已出貨|還沒出貨|有機款|陶瓷款|散熱片|低溫共燒陶瓷|陶瓷|低軌|高軌|衛星|營收|毛利率|毛利|淨利|星系|星座|雷射|天線|地面站|閘道站|閘道|砷化鎵|相位陣列|濾波器|多工器|放大器|交換器|波導|饋入件|終端|訂戶|軌道|入軌|推算|預估|估計|季增|季減|年增|年減|億元|萬顆|萬戶|供應商|出貨|量產|認證|頻段|頻譜|晶片|光纖|光模組|太陽能|電池|散熱|資料中心|伺服器|銅箔基板|基板|連接器|線束|模組|元件|零件|直連|用戶|訊號|電波|喇叭|回傳|審查|核准|期限|上一代|下一代|新一代|上半年|下半年|接住|前三季|第一季|第二季|第三季|第四季|美國|中國|台灣|太空|地面|手機/g;
 const ZW='\u200b', DONE=new WeakMap();
 let P=null;
 try{P=(await import('https://cdn.jsdelivr.net/npm/budoux@0.7.0/+esm')).loadDefaultTraditionalChineseParser();}catch(e){P=null;}

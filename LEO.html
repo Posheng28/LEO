@@ -143,7 +143,17 @@ nav.top .nnote a:hover{color:#fff}
 .sc .ef i{display:block;height:12px;border-radius:3px;background:linear-gradient(90deg,#a9741a,#f4b648);flex:none}
 .sc p{margin:0;font-size:var(--fs-15);line-height:1.65;color:#c3d3e3}
 @media(min-width:701px) and (max-width:1020px){.hp.s7{grid-template-columns:repeat(2,1fr)}.hp.s7 .hs:nth-child(2n)::after{display:none}.sc3{grid-template-columns:1fr}}
-#thermal{background:linear-gradient(#0c1c30,#0d1a2b 40%,#101827);color:#eaf2fb;padding:20px 0 120px;position:relative;z-index:1}
+#thermal{background:linear-gradient(#0c1c30,#0d1a2b 40%,#101827);color:#eaf2fb;padding:20px 0 60px;position:relative;z-index:1}
+#ceramic{background:linear-gradient(#101827,#0e1728 45%,#0b1322);color:#eaf2fb;padding:20px 0 120px;position:relative;z-index:1}
+#ceramic .wrap{max-width:1200px}
+#ceramic .kicker{font-size:var(--fs-14);color:var(--glow)}
+#ceramic h2{font-size:var(--fs-40);font-weight:900;color:#fff;margin-top:6px}
+#ceramic .sub{color:#a9bdd0;margin:8px 0 22px;font-size:var(--fs-18)}
+#ceramic .chip{background:rgba(255,255,255,.06);border-color:rgba(160,200,240,.28);color:#eaf2fb}
+#ceramic .chip b{color:var(--glow)}
+#ceramic .chip:hover{border-color:var(--glow);background:rgba(244,182,72,.12)}
+#ceramic .chip.z,#ceramic .chip.z b{color:#8ea3b8}
+#ceramic .th3 div::before{background:var(--glow)}
 #thermal .wrap{max-width:1200px}
 #thermal .kicker{font-size:var(--fs-14);color:#ff9a6b}
 #thermal h2{font-size:var(--fs-40);font-weight:900;color:#fff;margin-top:6px}
@@ -213,27 +223,27 @@ nav.top .nnote a:hover{color:#fff}
 #signal .hp .hs:nth-child(3n)::after{display:none}
 #signal .hs svg .pl{animation:sgf 1.6s linear infinite}
 @keyframes sgf{to{stroke-dashoffset:-24}}
-#signal .th-g{margin-top:22px}
-#signal .tcard .dg{display:block;width:100%;height:auto;margin:2px 0 12px;border-radius:14px;box-shadow:0 0 0 1px rgba(98,216,255,.18),0 10px 30px rgba(0,0,0,.35)}
-#signal .dg text{font-family:var(--sans)}
-#signal .dg .pl{animation:sgf 1.6s linear infinite}
-#signal .tcard p.sgtx{margin:0;font-size:var(--fs-16);line-height:1.7;color:#d5e0ec}
-#signal .th-g.dgs{grid-template-columns:1fr;gap:18px}
-#signal .th-g.dgs .tcard{display:grid;grid-template-columns:minmax(0,540px) minmax(0,1fr);grid-template-rows:auto auto 1fr;grid-template-areas:"dg h" "dg p" "dg m";gap:6px 30px;align-content:start;align-items:start}
-#signal .th-g.dgs .tcard h4{grid-area:h;margin-top:8px}
-#signal .th-g.dgs .tcard .dg{grid-area:dg;margin:0}
-#signal .th-g.dgs .tcard p.sgtx{grid-area:p;font-size:var(--fs-17)}
-#signal .th-g.dgs .tcard details.more{grid-area:m}
-@media(max-width:1020px){#signal .th-g.dgs .tcard{grid-template-columns:1fr;grid-template-rows:none;grid-template-areas:"h" "dg" "p" "m"}#signal .th-g.dgs .tcard .dg{margin:2px 0 8px}}
-@media(max-width:700px){#signal .th-g.dgs .tcard{padding:16px 12px}#signal .th-g.dgs .tcard .dg{width:calc(100% + 12px);margin:2px -6px 8px}}
-#signal details.more{margin-top:10px;border-top:1px solid rgba(140,190,240,.18);padding-top:8px}
-#signal details.more summary{cursor:pointer;font-size:var(--fs-14);color:#9fe8ff;list-style:none}
-#signal details.more summary::-webkit-details-marker{display:none}
-#signal details.more summary::before{content:"＋ "}
-#signal details.more[open] summary::before{content:"－ "}
-#signal details.more ul{margin-top:6px}
-@media(prefers-reduced-motion:reduce){#signal .dg .pl{animation:none}}
-#signal .th-g.dgs.sgbr .tcard .sglk{grid-area:m}
+:is(#signal,#ceramic) .th-g{margin-top:22px}
+:is(#signal,#ceramic) .tcard .dg{display:block;width:100%;height:auto;margin:2px 0 12px;border-radius:14px;box-shadow:0 0 0 1px rgba(98,216,255,.18),0 10px 30px rgba(0,0,0,.35)}
+:is(#signal,#ceramic) .dg text{font-family:var(--sans)}
+:is(#signal,#ceramic) .dg .pl{animation:sgf 1.6s linear infinite}
+:is(#signal,#ceramic) .tcard p.sgtx{margin:0;font-size:var(--fs-16);line-height:1.7;color:#d5e0ec}
+:is(#signal,#ceramic) .th-g.dgs{grid-template-columns:1fr;gap:18px}
+:is(#signal,#ceramic) .th-g.dgs .tcard{display:grid;grid-template-columns:minmax(0,540px) minmax(0,1fr);grid-template-rows:auto auto 1fr;grid-template-areas:"dg h" "dg p" "dg m";gap:6px 30px;align-content:start;align-items:start}
+:is(#signal,#ceramic) .th-g.dgs .tcard h4{grid-area:h;margin-top:8px}
+:is(#signal,#ceramic) .th-g.dgs .tcard .dg{grid-area:dg;margin:0}
+:is(#signal,#ceramic) .th-g.dgs .tcard p.sgtx{grid-area:p;font-size:var(--fs-17)}
+:is(#signal,#ceramic) .th-g.dgs .tcard details.more{grid-area:m}
+@media(max-width:1020px){:is(#signal,#ceramic) .th-g.dgs .tcard{grid-template-columns:1fr;grid-template-rows:none;grid-template-areas:"h" "dg" "p" "m"}:is(#signal,#ceramic) .th-g.dgs .tcard .dg{margin:2px 0 8px}}
+@media(max-width:700px){:is(#signal,#ceramic) .th-g.dgs .tcard{padding:16px 12px}:is(#signal,#ceramic) .th-g.dgs .tcard .dg{width:calc(100% + 12px);margin:2px -6px 8px}}
+:is(#signal,#ceramic) details.more{margin-top:10px;border-top:1px solid rgba(140,190,240,.18);padding-top:8px}
+:is(#signal,#ceramic) details.more summary{cursor:pointer;font-size:var(--fs-14);color:#9fe8ff;list-style:none}
+:is(#signal,#ceramic) details.more summary::-webkit-details-marker{display:none}
+:is(#signal,#ceramic) details.more summary::before{content:"＋ "}
+:is(#signal,#ceramic) details.more[open] summary::before{content:"－ "}
+:is(#signal,#ceramic) details.more ul{margin-top:6px}
+@media(prefers-reduced-motion:reduce){:is(#signal,#ceramic) .dg .pl{animation:none}}
+:is(#signal,#ceramic) .th-g.dgs.sgbr .tcard .sglk{grid-area:m}
 #signal .sglk{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 #signal .sglk a{font-size:var(--fs-15);color:#ffb3e1;border:1px solid rgba(255,110,199,.4);border-radius:999px;padding:4px 14px;text-decoration:none;background:rgba(255,110,199,.06)}
 #signal .sglk a::before{content:"→ "}
@@ -248,7 +258,7 @@ nav.top .nnote a:hover{color:#fff}
 main.paper{background:var(--paper);position:relative;z-index:2;padding-top:8px}
 main.paper::before{content:"";position:absolute;left:0;right:0;top:-26px;height:26px;background:var(--paper);border-radius:26px 26px 0 0}
 @media(min-width:900px){main.paper{zoom:calc(1.08*var(--ui,1))}}
-#frontier .wrap,#thermal .wrap{zoom:var(--ui,1)}
+#frontier .wrap,#thermal .wrap,#ceramic .wrap{zoom:var(--ui,1)}
 section.ch{padding:54px 0 10px}
 .ch-head{display:flex;align-items:baseline;gap:14px;margin-bottom:6px}
 .ch-no{font-family:var(--serif);font-weight:900;font-size:var(--fs-17);color:#fff;background:var(--teal);border-radius:8px;padding:2px 10px}
@@ -439,7 +449,9 @@ footer{padding:40px 0 60px;color:var(--mute);font-size:var(--fs-15)}
   nav.top a.me small{font-size:12px}
   nav.top .nnote p{padding:2px 16px 0;font-size:12px}
   #frontier{padding:56px 0 84px}
-  #thermal{padding:10px 0 90px}
+  #thermal{padding:10px 0 50px}
+  #ceramic{padding:10px 0 90px}
+  #ceramic h2{font-size:var(--fs-29)}
   #thermal h2{font-size:var(--fs-29)}
   .th3,.hp,.hp.s7,.th-g,.sc3{grid-template-columns:1fr}
   #solar{padding:10px 0 70px}
@@ -613,22 +625,22 @@ main.paper :where(a,button,summary):focus-visible{outline-color:var(--teal)}
 #frontier .fc svg [font-size="11"] text{font-size:12.5px}
 #frontier .fc svg [font-size="12"] text{font-size:13.5px}
 /* 8 前沿大卡、章節副標行寬 */
-.fc.big p,.fc.big .fn,#frontier .sub,#solar .sub,#thermal .sub,#signal .sub{max-width:40em}
+.fc.big p,.fc.big .fn,#frontier .sub,#solar .sub,#thermal .sub,#ceramic .sub,#signal .sub{max-width:40em}
 @media(max-width:700px){
 /* 9 比例條：色段裡只留百分比太擠，手機改看圖例 */
 .split div{font-size:0}
 .splitk{flex-direction:column;gap:2px}
 .splitk em{display:inline}
 /* 10 訊號篇章的圖：手機上圖放寬、字放大一級（內容不變） */
-#signal .th-g.dgs .tcard .dg{width:calc(100% + 20px);margin:2px -10px 8px}
-#signal .dg [font-size="12"] text,#signal .dg [font-size="12.5"] text{font-size:14.2px}
-#signal .dg [font-size="13"] text,#signal .dg [font-size="13.5"] text,#signal .dg [font-size="14"] text,#signal .dg [font-size="14.5"] text{font-size:15px}
-#signal .dg text[font-size="12"],#signal .dg text[font-size="12.5"]{font-size:14.2px}
-#signal .dg text[font-size="13"],#signal .dg text[font-size="13.5"],#signal .dg text[font-size="14"],#signal .dg text[font-size="14.5"]{font-size:15px}
-#signal .dg text[font-size="15"],#signal .dg text[font-size="15.5"]{font-size:15.5px}
+:is(#signal,#ceramic) .th-g.dgs .tcard .dg{width:calc(100% + 20px);margin:2px -10px 8px}
+:is(#signal,#ceramic) .dg [font-size="12"] text,:is(#signal,#ceramic) .dg [font-size="12.5"] text{font-size:14.2px}
+:is(#signal,#ceramic) .dg [font-size="13"] text,:is(#signal,#ceramic) .dg [font-size="13.5"] text,:is(#signal,#ceramic) .dg [font-size="14"] text,:is(#signal,#ceramic) .dg [font-size="14.5"] text{font-size:15px}
+:is(#signal,#ceramic) .dg text[font-size="12"],:is(#signal,#ceramic) .dg text[font-size="12.5"]{font-size:14.2px}
+:is(#signal,#ceramic) .dg text[font-size="13"],:is(#signal,#ceramic) .dg text[font-size="13.5"],:is(#signal,#ceramic) .dg text[font-size="14"],:is(#signal,#ceramic) .dg text[font-size="14.5"]{font-size:15px}
+:is(#signal,#ceramic) .dg text[font-size="15"],:is(#signal,#ceramic) .dg text[font-size="15.5"]{font-size:15.5px}
 .chip .mbt{font-size:13px}
 /* 11 可點的地方至少 44px */
-#signal details.more summary{display:flex;align-items:center;min-height:44px}
+:is(#signal,#ceramic) details.more summary{display:flex;align-items:center;min-height:44px}
 details.fold summary{padding:7px 0}
 /* 13 宣德「目標約 5%」可以折行 */
 .rk-pct.sm{white-space:normal;font-size:var(--fs-14);line-height:1.2}
@@ -716,7 +728,7 @@ details.fold summary{padding:7px 0}
 
 <nav class="top dark"><div class="wrap">
   <span class="brand">低軌衛星</span>
-  <a href="#story" data-st="net">總覽</a><a href="#story" data-st="s1">天空端</a><a href="#story" data-st="ut">地面端</a><a href="#story" data-st="d2c">手機直連</a><a href="#story" data-st="mesh">前沿技術</a><a href="#signal">訊號</a><a href="#solar">發電</a><a href="#thermal">散熱</a><a href="#scale">規模</a><a href="#launch">發射</a><a href="#players">玩家與時程</a><a href="#rank">台股排行</a><a href="#debate">分歧</a>
+  <a href="#story" data-st="net">總覽</a><a href="#story" data-st="s1">天空端</a><a href="#story" data-st="ut">地面端</a><a href="#story" data-st="d2c">手機直連</a><a href="#story" data-st="mesh">前沿技術</a><a href="#signal">訊號</a><a href="#solar">發電</a><a href="#thermal">散熱</a><a href="#ceramic">陶瓷</a><a href="#scale">規模</a><a href="#launch">發射</a><a href="#players">玩家與時程</a><a href="#rank">台股排行</a><a href="#debate">分歧</a>
   <a class="me" href="mailto:zh100g15@gmail.com" aria-label="posheng，聯絡信箱 zh100g15@gmail.com"><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4.2 19.6A11.6 4.6 -24 0 0 26.6 9.4" fill="none" stroke="#f4b648" stroke-width="1.3" stroke-dasharray="2.2 2.4"/><text x="15" y="20.6" text-anchor="middle" font-family="Noto Serif TC,serif" font-weight="900" font-size="16" fill="currentColor">P</text><circle cx="25.4" cy="7.6" r="2.6" fill="#f4b648"/></svg><span><b>posheng</b><small>zh100g15@gmail.com</small></span></a>
 </div>
 <div class="nnote"><p>若網頁無正常運作，請點擊 <a href="https://posheng28.github.io/LEO/">https://posheng28.github.io/LEO/</a></p></div>
@@ -1019,6 +1031,140 @@ details.fold summary{padding:7px 0}
     <div class="chips" data-codes="3324,3017,7965,5243,4912" style="margin-top:10px"></div></div>
 </div></section>
 
+<section id="ceramic"><div class="wrap">
+  <div class="kicker">關鍵材料：陶瓷</div>
+  <h2>晶片外殼、散熱片、濾波器，陶瓷常見在三個地方</h2>
+  <p class="sub">陶瓷耐熱又絕緣。衛星裡常見在晶片外殼、放大器底下的散熱片，還有濾波器和小天線。三個地方的走向不一樣。</p>
+  <div class="th3">
+    <div><b>4.35 對 1.45 毫米</b><span>太空數位晶片的基板厚度，陶瓷款對有機款。AMD 兩顆不同系列的晶片。</span></div>
+    <div><b>65–70°C</b><span>鑽石底材的放大器，通道溫度比碳化矽底材的低。封裝件比較，已裝上低軌衛星。</span></div>
+    <div><b>+30%</b><span>氮化鋁粉大廠德山的產能增幅，2028 年 4 月投產，為了 AI 與半導體。</span></div>
+  </div>
+  <div class="th-g dgs">
+    <div class="tcard"><h4>數位晶片外殼：有機款變多</h4>
+      <svg class="dg" viewBox="0 0 380 250" role="img" aria-label="示意：AMD 兩顆不同系列的太空晶片。陶瓷款基板 4.35 毫米、37 層，有機款基板 1.45 毫米、16 層">
+  <defs>
+   <radialGradient id="c1bg" cx="50%" cy="22%" r="90%"><stop offset="0" stop-color="#2a2430"/><stop offset=".55" stop-color="#121a2c"/><stop offset="1" stop-color="#070d18"/></radialGradient>
+   <linearGradient id="c1ce" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff6e2"/><stop offset=".55" stop-color="#e0cfae"/><stop offset="1" stop-color="#a08a66"/></linearGradient>
+   <linearGradient id="c1or" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fb28a"/><stop offset="1" stop-color="#1f5a46"/></linearGradient>
+   <linearGradient id="c1ch" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fa3ba"/><stop offset="1" stop-color="#3a4a5e"/></linearGradient>
+   <radialGradient id="c1ht" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffb35a" stop-opacity=".75"/><stop offset="1" stop-color="#ffb35a" stop-opacity="0"/></radialGradient>
+   <filter id="c1gl" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+   <pattern id="c1l37" width="8" height="2.81" patternUnits="userSpaceOnUse" y="86"><path d="M0 .5H8" stroke="#7d6a48" stroke-width=".7" stroke-opacity=".75"/></pattern>
+   <pattern id="c1l16" width="8" height="2.17" patternUnits="userSpaceOnUse" y="155"><path d="M0 .5H8" stroke="#0f3d2e" stroke-width=".7" stroke-opacity=".9"/></pattern>
+  </defs>
+  <rect width="380" height="250" rx="14" fill="url(#c1bg)"/>
+  <path d="M0 192H380" stroke="#8ea3b8" stroke-opacity=".25"/>
+  <!-- 陶瓷款：基板 104 高 -->
+  <ellipse cx="104" cy="74" rx="62" ry="26" fill="url(#c1ht)"/>
+  <rect x="68" y="66" width="72" height="20" rx="3" fill="url(#c1ch)"/>
+  <rect x="44" y="86" width="120" height="104" rx="3" fill="url(#c1ce)"/>
+  <rect x="44" y="86" width="120" height="104" rx="3" fill="url(#c1l37)"/>
+  <rect x="44" y="86" width="120" height="104" rx="3" fill="none" stroke="#fff6e2" stroke-opacity=".5"/>
+  <path d="M176 86V190M171 86H181M171 190H181" stroke="#f4b648" stroke-width="1.6" fill="none" filter="url(#c1gl)"/>
+  <text x="104" y="212" text-anchor="middle" font-size="15" font-weight="700" fill="#ffe9c4">陶瓷</text>
+  <text x="104" y="233" text-anchor="middle" font-size="13.5" fill="#d9c7a2">4.35 毫米・37 層</text>
+  <!-- 有機款：基板 35 高 -->
+  <ellipse cx="280" cy="140" rx="56" ry="22" fill="url(#c1ht)"/>
+  <rect x="246" y="134" width="68" height="20" rx="3" fill="url(#c1ch)"/>
+  <rect x="220" y="155" width="120" height="35" rx="3" fill="url(#c1or)"/>
+  <rect x="220" y="155" width="120" height="35" rx="3" fill="url(#c1l16)"/>
+  <rect x="220" y="155" width="120" height="35" rx="3" fill="none" stroke="#bff2da" stroke-opacity=".55"/>
+  <path d="M352 155V190M347 155H357M347 190H357" stroke="#62d8ff" stroke-width="1.6" fill="none" filter="url(#c1gl)"/>
+  <text x="280" y="212" text-anchor="middle" font-size="15" font-weight="700" fill="#bff2da">有機</text>
+  <text x="280" y="233" text-anchor="middle" font-size="13.5" fill="#9fd9bd">1.45 毫米・16 層</text>
+  <text x="104" y="58" text-anchor="middle" font-size="13.5" fill="#8ea3b8">晶片</text><text x="280" y="126" text-anchor="middle" font-size="13.5" fill="#8ea3b8">晶片</text>
+  <text x="18" y="28" font-size="13.5" fill="#c3d3e3">只有厚度照比例，兩顆晶片系列不同</text>
+      </svg>
+      <p class="sgtx">AMD 的有機款較輕、較薄，2025 年 3 月時認證到 7 年任務，更長的壽命還在評估。壽命要求更高的任務，仍有陶瓷款可用。</p>
+    </div>
+    <div class="tcard"><h4>放大器底下的散熱片：導熱差很多</h4>
+      <svg class="dg" viewBox="0 0 380 320" role="img" aria-label="各種基板的導熱能力，單位 W/mK，對數刻度：低溫共燒陶瓷 2 到 3，氧化鋁 14 到 24，氮化矽約 90，氮化鋁 150 到 240，鑽石最高 1,600">
+  <defs>
+   <radialGradient id="c2bg" cx="50%" cy="10%" r="95%"><stop offset="0" stop-color="#3a2420"/><stop offset=".5" stop-color="#141b2c"/><stop offset="1" stop-color="#070d18"/></radialGradient>
+   <linearGradient id="c2b" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a5326"/><stop offset="1" stop-color="#f4b648"/></linearGradient>
+   <linearGradient id="c2d" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2a6d92"/><stop offset="1" stop-color="#aef0ff"/></linearGradient>
+   <linearGradient id="c2c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6e2"/><stop offset="1" stop-color="#c7b188"/></linearGradient>
+   <linearGradient id="c2m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe8f1"/><stop offset="1" stop-color="#6b7f95"/></linearGradient>
+   <filter id="c2gl" x="-30%" y="-80%" width="160%" height="260%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="380" height="320" rx="14" fill="url(#c2bg)"/>
+  <!-- 熱從晶片往下走 -->
+  <g>
+   <rect x="156" y="18" width="68" height="12" rx="2" fill="#ff7a45" filter="url(#c2gl)"/>
+   <rect x="126" y="34" width="128" height="14" rx="2" fill="url(#c2c)"/>
+   <rect x="96" y="52" width="188" height="14" rx="2" fill="url(#c2m)"/>
+   <g stroke="#ff9a6b" stroke-width="1.8" fill="none" stroke-dasharray="4 5" filter="url(#c2gl)"><path class="pl" d="M170 30V64"/><path class="pl" d="M190 30V64"/><path class="pl" d="M210 30V64"/></g>
+   <text x="290" y="28" font-size="13.5" fill="#ffb38a">放大器晶片</text>
+   <text x="290" y="46" font-size="13.5" fill="#ffe9c4">陶瓷散熱片</text>
+   <text x="290" y="64" font-size="13.5" fill="#c3d3e3">外殼</text>
+  </g>
+  <text x="16" y="92" font-size="13.5" fill="#8ea3b8">導熱能力 W/mK，刻度每一格是十倍</text>
+  <!-- x0=112，每十倍 57.6 -->
+  <g stroke="#9fc0e0" stroke-opacity=".22" stroke-dasharray="2 4"><path d="M169.6 104V262M227.1 104V262M284.7 104V262"/></g>
+  <g font-size="14" fill="#d5e0ec">
+   <text x="16" y="122">低溫共燒陶瓷</text><text x="16" y="154">氧化鋁</text><text x="16" y="186">氮化矽</text><text x="16" y="218">氮化鋁</text><text x="16" y="250">鑽石</text>
+  </g>
+  <g>
+   <rect x="112" y="110" width="27.5" height="14" rx="3" fill="#f4b648" opacity=".38"/><rect x="112" y="110" width="17.3" height="14" rx="3" fill="url(#c2b)"/>
+   <rect x="112" y="142" width="79.4" height="14" rx="3" fill="#f4b648" opacity=".38"/><rect x="112" y="142" width="65.9" height="14" rx="3" fill="url(#c2b)"/>
+   <rect x="112" y="174" width="112.5" height="14" rx="3" fill="url(#c2b)"/>
+   <rect x="112" y="206" width="137" height="14" rx="3" fill="#f4b648" opacity=".38"/><rect x="112" y="206" width="125.2" height="14" rx="3" fill="url(#c2b)"/>
+   <rect x="112" y="238" width="184.4" height="14" rx="3" fill="url(#c2d)" filter="url(#c2gl)"/>
+  </g>
+  <g font-size="13.5" font-weight="700" fill="#fff">
+   <text x="146" y="122">2–3</text><text x="198" y="154">14–24</text><text x="231" y="186">約 90</text><text x="255" y="218">150–240</text><text x="303" y="250">最高 1,600</text>
+  </g>
+  <g font-size="12.5" fill="#8ea3b8" text-anchor="middle"><text x="112" y="276">1</text><text x="169.6" y="276">10</text><text x="227.1" y="276">100</text><text x="284.7" y="276">1,000</text></g>
+  <text x="16" y="294" font-size="13.5" fill="#9fe8ff">鑽石是放大器晶片自己的底材</text>
+  <text x="16" y="312" font-size="13.5" fill="#8ea3b8">數值是材料參考值，等級不同會有差</text>
+      </svg>
+      <p class="sgtx">放大器底下的散熱片常用陶瓷。鑽石底材的放大器已裝上低軌衛星；封裝件比較，通道溫度比碳化矽底材的低 65–70°C。</p>
+    </div>
+    <div class="tcard"><h4>濾波器和小天線：用陶瓷縮小</h4>
+      <svg class="dg" viewBox="0 0 380 250" role="img" aria-label="示意：金屬腔體濾波器與陶瓷濾波器的大小對比，以及璟德的 Ka 頻段低溫共燒陶瓷天線陣列（未出貨）：發射 8.8 毫米見方、接收 13.2 毫米見方">
+  <defs>
+   <radialGradient id="c3bg" cx="50%" cy="20%" r="90%"><stop offset="0" stop-color="#12324f"/><stop offset=".55" stop-color="#0b1a2f"/><stop offset="1" stop-color="#050b16"/></radialGradient>
+   <linearGradient id="c3m" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef4fa"/><stop offset="1" stop-color="#6b7f95"/></linearGradient>
+   <linearGradient id="c3c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff6e2"/><stop offset="1" stop-color="#b59a6a"/></linearGradient>
+   <filter id="c3gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="380" height="250" rx="14" fill="url(#c3bg)"/>
+  <!-- 金屬腔體濾波器：三格腔體 -->
+  <rect x="24" y="44" width="108" height="56" rx="5" fill="url(#c3m)"/>
+  <g fill="#22384f"><rect x="32" y="54" width="26" height="36" rx="3"/><rect x="65" y="54" width="26" height="36" rx="3"/><rect x="98" y="54" width="26" height="36" rx="3"/></g>
+  <text x="78" y="120" text-anchor="middle" font-size="13.5" fill="#c3d3e3">金屬腔體濾波器</text>
+  <!-- 箭頭 -->
+  <path d="M142 72H180" stroke="#62d8ff" stroke-width="2.4" stroke-dasharray="6 5" class="pl" fill="none"/><path d="M178 66L186 72L178 78" stroke="#62d8ff" stroke-width="2" fill="none"/>
+  <!-- 陶瓷濾波器 -->
+  <rect x="200" y="56" width="46" height="32" rx="4" fill="url(#c3c)" filter="url(#c3gl)"/>
+  <g fill="#8a6a3a" opacity=".55"><circle cx="212" cy="72" r="4.5"/><circle cx="223" cy="72" r="4.5"/><circle cx="234" cy="72" r="4.5"/></g>
+  <text x="223" y="120" text-anchor="middle" font-size="13.5" fill="#ffe9c4">陶瓷濾波器</text>
+  <text x="252" y="66" font-size="13.5" fill="#9fe8ff">更小、更輕</text>
+  <text x="252" y="84" font-size="13.5" fill="#8ea3b8">示意，非實際尺寸</text>
+  <path d="M20 140H360" stroke="#62d8ff" stroke-opacity=".2"/>
+  <!-- 天線陣列：發射 8.8、接收 13.2，等比例 -->
+  <g transform="translate(34 158)"><rect width="46" height="46" rx="3" fill="url(#c3c)"/><g fill="#7a5f35" opacity=".8"><rect x="6" y="6" width="9" height="9" rx="1"/><rect x="18.5" y="6" width="9" height="9" rx="1"/><rect x="31" y="6" width="9" height="9" rx="1"/><rect x="6" y="18.5" width="9" height="9" rx="1"/><rect x="18.5" y="18.5" width="9" height="9" rx="1"/><rect x="31" y="18.5" width="9" height="9" rx="1"/><rect x="6" y="31" width="9" height="9" rx="1"/><rect x="18.5" y="31" width="9" height="9" rx="1"/><rect x="31" y="31" width="9" height="9" rx="1"/></g></g>
+  <g transform="translate(104 152)"><rect width="69" height="69" rx="3" fill="url(#c3c)"/><g fill="#7a5f35" opacity=".8"><rect x="7" y="7" width="10" height="10" rx="1"/><rect x="22.5" y="7" width="10" height="10" rx="1"/><rect x="38" y="7" width="10" height="10" rx="1"/><rect x="53" y="7" width="10" height="10" rx="1"/><rect x="7" y="22.5" width="10" height="10" rx="1"/><rect x="22.5" y="22.5" width="10" height="10" rx="1"/><rect x="38" y="22.5" width="10" height="10" rx="1"/><rect x="53" y="22.5" width="10" height="10" rx="1"/><rect x="7" y="38" width="10" height="10" rx="1"/><rect x="22.5" y="38" width="10" height="10" rx="1"/><rect x="38" y="38" width="10" height="10" rx="1"/><rect x="53" y="38" width="10" height="10" rx="1"/><rect x="7" y="53" width="10" height="10" rx="1"/><rect x="22.5" y="53" width="10" height="10" rx="1"/><rect x="38" y="53" width="10" height="10" rx="1"/><rect x="53" y="53" width="10" height="10" rx="1"/></g></g>
+  <text x="196" y="178" font-size="14" font-weight="700" fill="#ffe9c4">璟德 Ka 陣列（未出貨）</text>
+  <text x="196" y="198" font-size="13.5" fill="#c3d3e3">發射 8.8 毫米見方</text>
+  <text x="196" y="218" font-size="13.5" fill="#c3d3e3">接收 13.2 毫米見方</text>
+  <text x="34" y="241" font-size="13.5" fill="#8ea3b8">兩片天線照比例畫，方格只是示意</text>
+      </svg>
+      <p class="sgtx">衛星要更小、更輕，濾波器和小天線用陶瓷能把尺寸縮小，但不是每種用途都能換。<br>陶瓷這類熔點高的零件，回大氣層時比較難燒完，設計衛星時可能會少用大塊的。</p>
+    </div>
+  </div>
+
+  <div class="th-tw"><h4>台股：誰做陶瓷</h4>
+    <p><b>璟德</b>：Ka、Ku 頻段射頻元件已出貨；Ka 頻段的發射、接收天線陣列（低溫共燒陶瓷）已開發完成，還沒出貨。</p>
+    <p><b>同欣電</b>：射頻模組封裝供衛星通訊，低軌約占營收 4–6%（估，2026 年第三季，算在射頻模組裡）；另外也做陶瓷電路板。</p>
+    <p><b>台嘉碩</b>：低軌產品有客製三工器、高功率陶瓷濾波器與地面站振盪器，低軌客戶約 5–6 家、約 3 家已量產；衛星用陶瓷濾波器已有設計採用，10 GHz 以下陸續獲客戶認可，14、20 GHz 還在開發。</p>
+    <p><b>華新科</b>：低軌衛星雙工器模組 2025 年研發成功並量產；用什麼製程、用在衛星還是地面沒有公布。</p>
+    <p><b>信昌電</b>：低軌衛星用低介電摻雜材料，開發中。</p>
+    <p><b>璦司柏</b>（光通訊、雷射）、<b>九豪</b>（電阻）、<b>立誠</b>（車用照明）：做陶瓷基板，括號是現在的主要用途。</p>
+    <div class="chips" data-codes="3152,6271,3221,2492" style="margin-top:10px"></div></div>
+</div></section>
+
 <main class="paper">
 <section class="ch" id="scale"><div class="wrap">
   <div class="ch-head"><span class="ch-no">1</span><h2>規模：錢在哪、衛星長多大</h2></div>
@@ -1175,7 +1321,8 @@ const CO=[
 {c:'2383',n:'台光電',m:'上市',p:6,lo:4,hi:8,per:'2026 年第三季',q:'c',seg:['s4','u2'],d:'衛星電路板用的銅箔基板',cu:'經板廠到 SpaceX',w:'天上板材料的主要供應商；低軌占「基礎設施」5–10%，基礎設施占營收 75–80%，換算全公司約 4–8%，第三季約 23–49 億元（推算）。估 2025 年低軌占營收 5–6%'},
 {c:'8289',n:'泰藝',m:'上櫃',p:3,lo:2,hi:4,lbl:'約 2–4%',per:'2026 年第三季',q:'a',seg:['u3'],d:'低軌衛星終端設備用的石英振盪器',cu:'美系低軌客戶',w:'2026 年 11 月的應用別是衛星定位占 2%，低軌沒有單獨列出；衛星定位加低軌可能約 2–4%。低軌用途是衛星終端設備。客戶要求非台灣製造；低軌訂單能見度已到 2027 年底'},
 {c:'2301',n:'光寶科',m:'上市',p:2,lo:2,hi:2.7,per:'2027 年預估',q:'c',seg:['u4','g2'],d:'終端與地面站電源',cu:'兩大低軌營運商',w:'低軌衛星電源放在「資訊及消費性電子」部門，這個部門 2026 年前三季只占全公司 29%（第三季 27%），而且隨 AI 電源放大一路下降；估 2027 年低軌占這個部門約一成，換算全公司約 2%（約 2.1–2.7%）。第三季低軌電源出貨倍增、第四季預計倍數成長，光寶是關鍵供應商，金額沒公布；市占估過半'},
-{c:'6271',n:'同欣電',m:'上市',p:4,lo:3,hi:7,lbl:'約 4%',per:'2026 年第三季',q:'c',seg:['s1'],d:'射頻模組封裝測試',cu:'射頻晶片客戶；低軌客戶可能是 SpaceX',w:'射頻模組合計占 12%，分給衛星與光通訊兩類；估 2025 年衛星約 6–7%，換算約 7–8 億元，占當年射頻模組 12.7 億元的五到六成（推算）；2026 年射頻模組成長主力換成光通訊'},
+{c:'2492',n:'華新科',m:'上市',p:1,lo:0,hi:17,nd:1,lbl:'未揭露',per:'2025 年射頻元件占營收 17%；低軌沒拆，排序暫放約 1%',q:'c',seg:['s2','g1'],mb:['s2','g1'],d:'低軌衛星雙工器模組（2025 年研發成功並量產）',cu:'',w:'年報列出低軌衛星雙工器模組，2025 年研發成功並量產；用在衛星還是地面站沒有公布；射頻元件占合併營收 17%（2025 年），其中低軌沒拆'},
+{c:'6271',n:'同欣電',m:'上市',p:5,lo:4,hi:6.5,lbl:'約 4–6%',per:'2026 年第三季（第二季約 6.5%，估）',q:'c',seg:['s1'],d:'射頻模組封裝測試；陶瓷電路板',cu:'射頻晶片客戶；低軌客戶可能是 SpaceX',w:'射頻模組 2025 年占營收 11%、2026 年第二季 13%、第三季 12%，含衛星與光通訊；2026 年第二季兩者估約各半，換算低軌約占營收 6.5%，第三季沒有拆開；2025 年光通訊略多於衛星，2026 年射頻模組成長主力換成光通訊；SpaceX 在德州自建封裝廠、美國政府專案要用美國國內供應鏈，公司用菲律賓廠因應'},
 {c:'5222',n:'全訊',m:'上市',p:3,lo:1,hi:10,per:'2025 年',q:'c',seg:['s1','u3'],d:'功率放大器、毫米波模組',cu:'主力是軍用',w:'產品用在國防、無人機干擾與低軌衛星通訊，衛星沒有金額或比重；4 月時在手訂單約 12.7 億元，主力是國防。低軌產品是 29GHz、14GHz 功率放大器晶片與模組，這兩個頻段是地面往衛星發射用的'},
 {c:'2332',n:'友訊',m:'上市',p:1.5,nd:1,lbl:'未揭露',per:'2027 年（單價沒公布，排序暫放約 1.5%）',q:'c',seg:['g2'],d:'Starlink 地面站網路交換器，一年出貨上看 2 萬台',cu:'SpaceX',w:'金額與單價都沒公開，算不出占比'},
 {c:'3624',n:'光頡',m:'上櫃',p:4,lo:1,hi:8,per:'2026 年 1–9 月',q:'c',seg:['s7'],d:'高規薄膜電阻',cu:'SpaceX',w:'應用別裡航空與軍用占 8%（2026 年 1–9 月，含通信系統、衛星系統）；SpaceX 目前約占 1%（估）。這裡取中間值'},
@@ -1185,7 +1332,7 @@ const CO=[
 {c:'6284',n:'佳邦',m:'上櫃',p:2,lo:0,hi:5,lbl:'<5%',per:'2026 年',q:'c',seg:['u3'],d:'低軌衛星產業用的一體成形電感（2025 年打入低軌衛星產業）；衛星通訊天線布局中',cu:'美系低軌業者',w:'2025 年一體成形電感打入低軌衛星產業；用在衛星本體還是地面終端、占比都沒公布'},
 {c:'6274',n:'台燿',m:'上櫃',p:2,lo:0,hi:5,lbl:'<5%',per:'2026 年',q:'c',seg:['u2'],d:'Starlink 地面終端板用的銅箔基板，台光電之後的第二供應商',cu:'SpaceX',w:'天上的衛星板還在送認證，最快 2027 上半年貢獻，並會逐步降低低階地面板比重；2025 年地面板估約占營收 3%'},
 {c:'6672',n:'騰輝電子-KY',m:'上市',p:2,lo:0,hi:5,lbl:'<5%',per:'2026 年',q:'c',seg:['l1'],d:'火箭用的高頻板材與耐高溫材料',cu:'',w:'是火箭材料，不是衛星本體。國防航天、火箭發動機主板的 PI 訂單超過雙位數成長，可能用在 SpaceX 火箭發動機。PI 加不流膠 PP 合計約占營收 14%（估），大部分是軍工'},
-{c:'3221',n:'台嘉碩',m:'上櫃',p:7,lo:5,hi:10,lbl:'5–10%',per:'2026 年',q:'a',seg:['g1'],d:'地面站用的濾波器、三工器、石英振盪器',cu:'低軌客戶約 5–6 家，約 3 家已量產（2026 年 11 月）',w:'2026 年 8 月時低軌衛星約占營收 5–10%（11 月的產品別把低軌包在網通 41% 裡）；2027 年目標低軌 10–15%。點名的產品用在地面站，衛星上用的波導濾波器還在成形'},
+{c:'3221',n:'台嘉碩',m:'上櫃',p:7,lo:5,hi:10,lbl:'5–10%',per:'2026 年',q:'a',seg:['g1'],d:'客製三工器、高功率陶瓷濾波器；地面站用石英振盪器',cu:'低軌客戶約 5–6 家，約 3 家已量產（2026 年 11 月）',w:'2026 年 8 月時低軌衛星約占營收 5–10%（11 月的產品別把低軌包在網通 41% 裡）；2027 年目標低軌 10–15%。衛星用的陶瓷濾波器已有設計採用（10 GHz 以下陸續獲客戶認可，14、20 GHz 開發中），2027 年預計是低軌主要放量年；產品定位從地面設備擴展到火箭與衛星本身'},
 {c:'8086',n:'宏捷科',m:'上櫃',p:1.5,lo:0,hi:3,lbl:'<3%',per:'2026 年',q:'c',seg:['s1','s6'],d:'砷化鎵功率放大器代工；砷化鎵太陽能電池',cu:'未點名',w:'太陽能電池：8 月時專案推遲、預計 2027 年回溫；9 月改成預計年底前開始量產；10 月客戶已正式下單、主要鎖定無人機。太陽能電池還沒看到用在衛星的出貨；功率放大器代工的應用可能含衛星通訊'},
 {c:'2455',n:'全新',m:'上市',p:1.5,lo:0,hi:3,lbl:'<3%',per:'2026 年',q:'c',seg:['s6'],d:'砷化鎵太陽能電池的磊晶片，用在衛星與高空無人機',cu:'',w:'低軌衛星是已邁入量產的太陽能電池應用之一（2026 年 3 月），占營收沒有揭露；低軌衛星也是 2027 年光電子的成長應用之一，衛星太陽能 3Q26 開始專案出貨'},
 {c:'6510',n:'精測',m:'上櫃',p:1.5,lo:0,hi:3,lbl:'<3%',per:'2026 年',q:'c',seg:['u3'],d:'太空用射頻晶片測試用的電路板',cu:'美國衛星客戶',w:'2026 年第三季新增美國衛星客戶；精測出測試板、日本 Yokowo 出插座與探針；金額沒揭露'},
@@ -1201,7 +1348,7 @@ const CO=[
 {c:'2412',n:'中華電',m:'上市',p:.4,lbl:'<1%',per:'2026 年',q:'c',seg:['o1'],d:'OneWeb 台灣代理、地面站營運',cu:'OneWeb、SES',w:'衛星是高、中、低軌合計：2026 年預計首度跨過 10 億元，約占營收 0.4%（推算）；低軌單獨更低'},
 {c:'5483',n:'中美晶',m:'上櫃',p:.3,lbl:'<1%',per:'2026 年',q:'c',seg:['s6'],d:'太空用 PERC 矽太陽能電池（自己設計電池結構降低輻射衰退），小量出貨',cu:'美系客戶',w:'低軌衛星是高成長布局（2026 年 3 月）；已小量出貨美國，金額沒揭露；客戶可能是 SpaceX'},
 // 還沒量產
-{c:'3152',n:'璟德',m:'上櫃',p:8,lo:5,hi:20,per:'2026 年',q:'c',seg:['s2'],d:'Ka、Ku 頻段射頻元件，已出貨',cu:'三大衛星營運商（未點名）',w:'公司只揭露含國防的「特殊應用」，衛星拆不出來，推算把握低'},
+{c:'3152',n:'璟德',m:'上櫃',p:1,lo:0,hi:54,nd:1,lbl:'未揭露',per:'2026 年第一季寬頻新應用占 54%；衛星沒拆，排序暫放約 1%',q:'c',seg:['s2','g1'],d:'Ka、Ku 頻段射頻元件，已出貨；Ka 低溫共燒陶瓷天線陣列已開發完成、還沒出貨',cu:'三大衛星營運商（未點名）',w:'衛星放在「寬頻新應用」，跟車載、國防等合計占營收 54%（2026 年第一季）；2026 年 1 月時低軌占比還不高'},
 {c:'6213',n:'聯茂',m:'上市',p:0,st:'dev',seg:['u2'],d:'低軌衛星電路板用的銅箔基板：先做地面設備板（M4 加 M7 混壓），太空端衛星板用的 M8 在送樣；2027 年開始貢獻',cu:'未點名（客戶要求非中國製造，由泰國廠供貨）',w:'2026 年還沒有衛星營收；公司初估 2027 年衛星占營收 5% 到高個位數（上半年小量、下半年放量），會受玻纖布供應影響'},
 {c:'6443',n:'元晶',m:'上市',p:0,st:'dev',seg:['s6'],d:'矽太陽能電池與模組；有澳洲、歐洲、日本的衛星業者來接洽，2027 下半年需求才上升',cu:'',w:'今明兩年量都很小；可能打進 SpaceX'},
 {c:'6426',n:'統新',m:'上市',p:2,lo:0,hi:5,lbl:'<5%',per:'2026 年第二季',q:'c',seg:['s3','s6'],d:'星間雷射終端用的濾光片；衛星太陽能電池鍍膜代工',cu:'',w:'濾光片已通過太空環境可靠性認證，2026 年 3 月拿到衛星間光通訊訂單；萊德的濾光片向統新、東典拿。占比只推算得到鍍膜代工那一塊（2Q26 在主動加其他 10% 裡），濾光片賣給衛星的金額沒揭露，實際可能更高'},
@@ -1557,16 +1704,16 @@ const CV={
 },
 '3152':{
   pc:[
-    {k:'chips',t:'產品',rows:[{items:['Ka、Ku 頻段射頻元件（LTCC 低溫共燒陶瓷濾波器等）','LTCC 雙頻雙極化天線陣列模組（驗證中）','手機直連用濾波元件']}]},
-    {k:'list',rows:[{label:'客戶',t:'Ka、Ku 頻段元件已經出貨，打進三大衛星營運商，沒有點名；可能是跟夥伴一起打進 SpaceX、OneWeb 的地面站'}]}
+    {k:'chips',t:'產品',rows:[{items:['Ka、Ku 頻段射頻元件（LTCC 低溫共燒陶瓷濾波器等）','Ka 頻段低溫共燒陶瓷天線陣列（已開發完成，還沒出貨）','手機直連用濾波元件']}]},
+    {k:'list',rows:[{label:'客戶',t:'Ka、Ku 頻段元件已經出貨，打進三大衛星營運商；可能是跟夥伴一起打進 SpaceX、OneWeb 的地面站'},{label:'天線陣列',t:'Ka 頻段發射 8.8 毫米、接收 13.2 毫米見方，已開發完成，還沒出貨'}]}
   ],
   q:[
-    {k:'stats',rows:[{label:'3Q25 特殊應用占營收',v:'43%',sub:'含國防、航太、低軌，衛星拆不出'}]},
-    {k:'mix',t:'1Q26 營收組成',rows:[['寬頻新應用（含國防、航太、衛星）',54],['無線網路',34],['手機',12]]}
+    {k:'stats',rows:[{label:'低軌占營收',v:'未揭露',sub:'放在寬頻新應用，占營收 54%（1Q26）'}]},
+    {k:'mix',t:'1Q26 營收組成',rows:[['寬頻新應用（含車載、國防、衛星等）',54],['無線網路',34],['手機',12]]}
   ],
   nr:[
     {k:'tl',t:'接下來看',rows:[{d:'2026 年底',t:'手機直連濾波元件有機會出貨'},{t:'下次法說的特殊應用或寬頻新應用比重'}]},
-    {k:'list',t:'風險',rows:[{t:'衛星占比是推算，把握低'},{t:'衛星和國防放在同一類'}]}
+    {k:'list',t:'風險',rows:[{t:'衛星放在寬頻新應用，跟車載、國防合計'},{t:'天線陣列還沒出貨'}]}
   ]
 },
 '6213':{
@@ -1735,19 +1882,31 @@ const CV={
     {k:'list',t:'風險',rows:[{t:'資訊消費部門比重隨 AI 電源放大持續下降，估 2027 年只剩約 21%；低軌就算倍增，占全公司還是個位數'},{t:'公司沒有揭露低軌金額，占比全部是推算'}]},
   ]
 },
+'2492':{
+  pc:[
+    {k:'chips',t:'產品',rows:[{items:['低軌衛星雙工器模組（2025 年研發成功並量產）','射頻元件：濾波器、雙工器、三工器']}]}
+  ],
+  q:[
+    {k:'stats',rows:[{label:'2025 年射頻元件占營收',v:'17%',sub:'合併口徑；低軌沒拆'},{label:'低軌占營收',v:'未揭露',sub:'衛星或地面站沒有公布'}]}
+  ],
+  nr:[
+    {k:'tl',t:'接下來看',rows:[{t:'低軌雙工器模組的客戶與用途'},{t:'7–24 GHz 射頻元件需求'}]},
+    {k:'list',t:'風險',rows:[{t:'低軌占比不明；用在衛星還是地面沒有公布'}]}
+  ]
+},
 '6271':{
   pc:[
     {k:'chips',t:'產品',rows:[{items:['高頻無線通訊模組（射頻模組）封裝測試：功率放大器、開關','陶瓷基板','光通訊 TIA（把光訊號轉成的微弱電流放大的晶片）、驅動晶片後段製程']}]},
-    {k:'list',rows:[{label:'客戶',t:'Skyworks 等射頻晶片客戶；低軌客戶可能是 SpaceX（衛星本體上的射頻模組）'},{label:'動態',t:'4 月時低軌客戶正在世代轉換'}]}
+    {k:'list',rows:[{label:'客戶',t:'Skyworks 等射頻晶片客戶；低軌客戶可能是 SpaceX（衛星本體上的射頻模組）'},{label:'陶瓷',t:'陶瓷電路板占 2025 年營收約 18%，射頻模組約 11%'},{label:'動態',t:'4 月時低軌客戶正在世代轉換'}]}
   ],
   q:[
-    {k:'stats',rows:[{label:'3Q26 射頻模組營收',v:'4.16 億元',sub:'占營收 12%，年增 54%；只分衛星與光通訊兩大類'},{label:'2025 年衛星營收（推算）',v:'約 7–8 億元',sub:'估計的 2025 年 6–7% × 營收 115.4 億元'},{label:'3Q26 衛星占營收（推算）',v:'約 4%',sub:'區間 3–7%；2026 年射頻模組成長主力是光通訊'}]},
-    {k:'series',t:'射頻模組季營收（億元）',unit:'',rows:[{label:'1Q25',v:3.22,k:'實績'},{label:'2Q25',v:3.68,k:'實績'},{label:'3Q25',v:2.7,k:'實績'},{label:'4Q25',v:3.08,k:'實績'},{label:'1Q26',v:3.48,k:'實績'},{label:'2Q26',v:4.07,k:'實績'},{label:'3Q26',v:4.16,k:'實績'}],note:'射頻模組含衛星與光通訊，2026 年沒拆。2024 年前三季射頻模組占營收 8.5%，估約八成是衛星；2025 年合計 12.7 億元，估衛星約 7–8 億元，大約五到六成'},
+    {k:'stats',rows:[{label:'3Q26 射頻模組營收',v:'4.16 億元',sub:'占營收 12%，年增 54%；只分衛星與光通訊兩大類'},{label:'2Q26 低軌占營收（估）',v:'約 6.5%',sub:'射頻模組占 13%，光通訊與低軌估約各半'},{label:'3Q26 低軌占營收（估）',v:'約 4–6%',sub:'射頻模組占 12%，沒有再拆'}]},
+    {k:'series',t:'射頻模組季營收（億元）',unit:'',rows:[{label:'1Q25',v:3.22,k:'實績'},{label:'2Q25',v:3.68,k:'實績'},{label:'3Q25',v:2.7,k:'實績'},{label:'4Q25',v:3.08,k:'實績'},{label:'1Q26',v:3.48,k:'實績'},{label:'2Q26',v:4.07,k:'實績'},{label:'3Q26',v:4.16,k:'實績'}],note:'射頻模組含衛星與光通訊。2024 年前三季占營收 8.5%，估約八成是衛星；2025 年合計 12.7 億元，光通訊略多於衛星；2026 年成長主力換成光通訊'},
     {k:'mix',t:'2026 年 1–9 月應用別',rows:[['車用',60],['工業',16],['通訊',12],['手機',8],['醫療',3],['其他',1]]}
   ],
   nr:[
     {k:'tl',t:'接下來看',rows:[{d:'4Q26',t:'射頻模組（光通訊與低軌）季增幅度最大'},{d:'2027',t:'動能以光通訊為主'},{t:'低軌客戶世代轉換後的出貨回溫'}]},
-    {k:'list',t:'風險',rows:[{t:'衛星產品單價下滑'},{t:'公司不揭露衛星，射頻模組裡衛星與光通訊的比例要靠推算'}]},
+    {k:'list',t:'風險',rows:[{t:'衛星產品單價下滑'},{t:'射頻模組裡衛星與光通訊沒有逐季拆開'},{t:'SpaceX 自建封裝廠、美國政府專案要用美國國內供應鏈'}]},
   ]
 },
 '5222':{
@@ -1862,8 +2021,8 @@ const CV={
 },
 '3221':{
   pc:[
-    {k:'chips',t:'產品',rows:[{label:'已出貨（地面站）',items:['客製化三工器','高功率陶瓷濾波器','地面站石英振盪器']},{label:'開發中（衛星上）',items:['結合波導的微波濾波器（漸漸成型）']}]},
-    {k:'list',rows:[{label:'客戶',t:'低軌客戶約 5–6 家，其中約 3 家已量產（2026 年 11 月），沒有點名'},{label:'天上還是地面',t:'已出貨的用在地面站；衛星改用較輕的濾波器已在發生，衛星本體的出貨沒公布'}]}
+    {k:'chips',t:'產品',rows:[{label:'低軌產品',items:['客製化三工器','高功率陶瓷濾波器','地面站石英振盪器']},{label:'衛星上',items:['陶瓷濾波器（已有設計採用；14、20 GHz 開發中）','結合波導的微波濾波器（漸漸成型）']}]},
+    {k:'list',rows:[{label:'客戶',t:'低軌客戶約 5–6 家，其中約 3 家已量產（2026 年 11 月），沒有點名'},{label:'天上還是地面',t:'石英振盪器用在地面站；衛星改用較輕的濾波器已在發生；衛星用陶瓷濾波器已有設計採用，出貨沒公布'}]}
   ],
   q:[
     {k:'stats',rows:[{label:'低軌占營收',v:'約 5–10%',sub:'2026 年 8 月'},{label:'2027 年目標',v:'10–15%',sub:'2027 年預計是低軌真正放量的一年'}]},
@@ -1871,8 +2030,8 @@ const CV={
     {k:'series',t:'網通占營收',unit:'%',rows:[{label:'2Q26',v:38,k:'實績'},{label:'3Q26',v:41,k:'實績'}],note:'網通同時含 Wi-Fi 與 AI，不能全算低軌'}
   ],
   nr:[
-    {k:'tl',t:'接下來看',rows:[{d:'2027',t:'低軌客戶家數再增加；占比能否到 10–15%'},{t:'衛星上用的波導濾波器何時出貨'}]},
-    {k:'list',t:'風險',rows:[{t:'低軌包在網通裡，沒有單獨數字'},{t:'已出貨品項在地面站，衛星本體還在開發'}]},
+    {k:'tl',t:'接下來看',rows:[{d:'2027',t:'低軌客戶家數再增加；占比能否到 10–15%'},{t:'衛星用陶瓷濾波器與波導濾波器何時出貨'}]},
+    {k:'list',t:'風險',rows:[{t:'低軌包在網通裡，沒有單獨數字'},{t:'衛星本體的出貨還沒有公布'}]},
   ]
 },
 '8086':{
@@ -2766,7 +2925,7 @@ const FT=[
    {t:'表面與保溫',ic:'coat',d:'朝外的面塗白漆或貼鏡面膜，少吸陽光、多放熱；怕冷的電池包隔熱毯、貼加熱片。',k:'10–20 層',ks:'隔熱毯的鍍鋁薄膜層數',no:'台股還沒看到太空出貨'},
   ];
   $('#hp').innerHTML=HP.map((h,i)=>`<div class="hs"><div class="box"><svg viewBox="0 0 240 64" aria-hidden="true">${IC[h.ic]}</svg><h4><em>${i+1}</em>${h.t}</h4><p>${h.d}</p>${h.k?`<div class="hk"><b>${h.k}</b><span>${h.ks}</span></div>`:''}${h.no?`<div class="fno">${h.no}</div>`:''}${h.co?`<div class="chips">${h.co.map(chip).join('')}</div>`:''}</div></div>`).join('');
-  $$('#thermal [data-codes]').forEach(el=>el.innerHTML=el.dataset.codes.split(',').map(chip).join(''));
+  $$('#thermal [data-codes],#ceramic [data-codes]').forEach(el=>el.innerHTML=el.dataset.codes.split(',').map(chip).join(''));
 })();
 
 /* ================= 衛星怎麼傳資料 ================= */
@@ -2975,7 +3134,7 @@ const HAN=/[\u3400-\u9fff\uf900-\ufaff\u3040-\u30ff]/;
 const CLOSE=/[，。、；：！？」』）〕】》〉…‥%％·・,.;:!?)\]}]/, OPEN=/[「『（〔【《〈([{]/;
 const NUMU=/(\d) (?=(?:[顆個倍年月日季億萬兆元美家條座台組次層度週天秒分時噸人位面道架艘公毫小戶片張支份項款種成%％°]|[kMGT]?(?:bps|Hz|W|B)\b|kg|km|mm|nm|dB))/g;
 // 模型偶爾把常見詞切開（低⏎軌、地面⏎站），這些詞中間不斷
-const KEEP=/低軌|高軌|衛星|營收|毛利率|毛利|淨利|星系|星座|雷射|天線|地面站|閘道站|閘道|砷化鎵|相位陣列|濾波器|多工器|放大器|交換器|波導|饋入件|終端|訂戶|軌道|入軌|推算|預估|估計|季增|季減|年增|年減|億元|萬顆|萬戶|供應商|出貨|量產|認證|頻段|頻譜|晶片|光纖|光模組|太陽能|電池|散熱|資料中心|伺服器|銅箔基板|基板|連接器|線束|模組|元件|零件|直連|用戶|訊號|電波|喇叭|回傳|審查|核准|期限|上一代|下一代|新一代|上半年|下半年|接住|前三季|第一季|第二季|第三季|第四季|美國|中國|台灣|太空|地面|手機/g;
+const KEEP=/已出貨|還沒出貨|有機款|陶瓷款|散熱片|低溫共燒陶瓷|陶瓷|低軌|高軌|衛星|營收|毛利率|毛利|淨利|星系|星座|雷射|天線|地面站|閘道站|閘道|砷化鎵|相位陣列|濾波器|多工器|放大器|交換器|波導|饋入件|終端|訂戶|軌道|入軌|推算|預估|估計|季增|季減|年增|年減|億元|萬顆|萬戶|供應商|出貨|量產|認證|頻段|頻譜|晶片|光纖|光模組|太陽能|電池|散熱|資料中心|伺服器|銅箔基板|基板|連接器|線束|模組|元件|零件|直連|用戶|訊號|電波|喇叭|回傳|審查|核准|期限|上一代|下一代|新一代|上半年|下半年|接住|前三季|第一季|第二季|第三季|第四季|美國|中國|台灣|太空|地面|手機/g;
 const ZW='\u200b', DONE=new WeakMap();
 let P=null;
 try{P=(await import('https://cdn.jsdelivr.net/npm/budoux@0.7.0/+esm')).loadDefaultTraditionalChineseParser();}catch(e){P=null;}
